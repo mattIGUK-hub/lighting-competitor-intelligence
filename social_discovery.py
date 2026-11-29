@@ -64,13 +64,36 @@ def publisher_matches(brand, url):
     match = re.fullmatch(r"/posts/([^_]+)_.+", path, re.I)
     return bool(match and match.group(1).casefold() == account.casefold())
 
+def date_estimate(url, day):
+    """Decode an activity ID locally; never treat it as verified publication."""
+    normalized = canonical_post(url)
+    if not normalized:
+        return None
+    match = re.search(r"-activity-(\d{19})(?:-|$)", urlsplit(normalized).path)
+    if not match:
+        return None
+    try:
+        value = datetime.fromtimestamp((int(match.group(1)) >> 22) / 1000, timezone.utc)
+        if value.date().isoformat() < "2003-05-05" or value.date().isoformat() > day:
+            return None
+        return value.isoformat(timespec="milliseconds")
+    except (ValueError, OverflowError, OSError):
+        return None
+
+def annotate_date(row, day):
+    estimated = date_estimate(row.get("source_url"), day)
+    row["estimated_created_at"] = estimated
+    row["date_method"] = "linkedin_activity_id_undocumented" if estimated else "unavailable"
+    row["date_verified"] = False
+    return row
+
 def candidate(brand, url, day):
     normalized = canonical_post(url)
     if not normalized or not publisher_matches(brand, normalized):
         return None
     activity = ACTIVITY.search(normalized)
     identity = activity.group(1) if activity else normalized
-    return {
+    return annotate_date({
         "id": hashlib.sha256((brand.casefold()+"|"+identity).encode()).hexdigest()[:24],
         "brand": brand,
         "platform": "LinkedIn",
@@ -81,7 +104,7 @@ def candidate(brand, url, day):
         "publisher_check": "official_account_url_prefix_match",
         "publisher_account": ACCOUNTS[brand],
         "discovery_method": "public_search",
-    }
+    }, day)
 
 def search(key, query):
     body = json.dumps({
@@ -124,7 +147,7 @@ def main():
             continue
         row["publisher_check"] = "official_account_url_prefix_match"
         row["publisher_account"] = ACCOUNTS[row["brand"]]
-        records[row["id"]] = row
+        records[row["id"]] = annotate_date(row, day)
     ledger = {d: int(n) for d,n in payload.get("search_attempts_by_day", {}).items() if d >= cutoff}
     health = []
     key = os.environ.get("TAVILY_API_KEY", "").strip()
@@ -136,6 +159,7 @@ def main():
               "candidates": sorted(records.values(), key=lambda r:(r["first_seen"],r["id"]), reverse=True),
               "total_retained": len(records),
               "publisher_filter": "exact_company_post_slug",
+              "date_estimation_version": 1,
               "prior_candidates_excluded_this_run": excluded})
     if not key:
         persist("missing_secret")
@@ -144,13 +168,14 @@ def main():
     # Do not repeat a daily search batch on pushes or reruns.
     if ledger.get(day, 0) > 0:
         # Apply the new filter to existing candidates without spending credits.
-        if excluded or payload.get("publisher_filter") != "exact_company_post_slug":
+        if excluded or payload.get("publisher_filter") != "exact_company_post_slug" or payload.get("date_estimation_version") != 1:
             payload.update({
                 "candidates": sorted(records.values(), key=lambda r:(r["first_seen"],r["id"]), reverse=True),
                 "total_retained": len(records),
                 "publisher_filter": "exact_company_post_slug",
                 "prior_candidates_excluded_this_run": excluded,
                 "publisher_filter_applied_at": now.isoformat(),
+                "date_estimation_version": 1,
             })
             save(payload)
         print("Social discovery already attempted today; retaining filtered previous results.")
