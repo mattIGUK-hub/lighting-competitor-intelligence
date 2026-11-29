@@ -11,14 +11,12 @@ from urllib.error import HTTPError, URLError
 
 OUT = Path(__file__).resolve().parent / "docs" / "social-discovery.json"
 BRANDS = ("iGuzzini", "ERCO", "Fagerhult", "Zumtobel", "XAL", "TRILUX", "Delta Light")
-DAILY_LIMIT = 21
-MONTHLY_LIMIT = 651
 RETENTION_DAYS = 400
 QUERIES = (
-    '{brand} LinkedIn UK London lighting project case study',
-    '{brand} LinkedIn United Kingdom lighting events exhibition showroom',
-    '{brand} LinkedIn UK British lighting design news sustainability',
+    '{brand} lighting LinkedIn UK United Kingdom recent posts about projects, events, products, design or sustainability',
 )
+DAILY_LIMIT = len(BRANDS) * len(QUERIES)
+MONTHLY_LIMIT = min(1000, DAILY_LIMIT * 31)
 ALLOWED = re.compile(r"^/(?:posts/[^/]+|feed/update/urn:li:activity:\d+|pulse/[^/]+)/?$", re.I)
 ACTIVITY = re.compile(r"(?:activity[-:])(\d{16,22})(?:[-/]|$)", re.I)
 

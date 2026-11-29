@@ -2,7 +2,10 @@ import unittest
 from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES
 class SocialDiscoveryTests(unittest.TestCase):
     def test_budget(self):
+        self.assertEqual(len(QUERIES), 1)
         self.assertEqual(len(BRANDS)*len(QUERIES),DAILY_LIMIT)
+        self.assertEqual(DAILY_LIMIT, len(BRANDS))
+        self.assertEqual(MONTHLY_LIMIT, min(1000, len(BRANDS)*31))
         self.assertLessEqual(DAILY_LIMIT*31,MONTHLY_LIMIT)
     def test_post_identity(self):
         a=candidate("ERCO","https://uk.linkedin.com/posts/erco_lighting-activity-1234567890123456789-abc?trk=foo","2026-11-29")
