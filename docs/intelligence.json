@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:06:10+00:00",
+  "generated_at": "2026-11-29T21:11:32+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -37,7 +37,7 @@
   ],
   "counts": {
     "found": 19,
-    "added": 0,
+    "added": 1,
     "retained": 56,
     "failures": 0
   },
@@ -57,6 +57,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-27"
+    },
+    {
+      "id": "fc44675a50c7b941",
+      "competitor": "Zumtobel",
+      "headline": "The investment driving data centre expansion - Data Centre Solutions",
+      "summary": "The investment driving data centre expansion Data Centre Solutions",
+      "published_at": "2026-11-27",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEhhb0pZa2xrc1B5S0pOUW1HOXoyRXliaHhfMGRFdHhzSzNvOXBoSThPc2hPRU1Vb1lDWlAyT29sbTd5LWZfOHlpR1dibXpxUEVjOGF1dkpCMy0zdWRKRmw0WXdqLUlNd0xIQkYyaU9jMV9mSzhtQXRkU1FqTkpGU2RhSk92QzRLT3daaUtR?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-11-29"
     },
     {
       "id": "2a4cda8ec77d048a",
