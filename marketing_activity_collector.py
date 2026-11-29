@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
 from uk_context import fetch_article_evidence
+from monitoring_dates import RETENTION_DAYS, retain_record
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "marketing-activity.json"
@@ -36,17 +37,12 @@ UK = re.compile(r"\b(?:UK|United Kingdom|London|British|Britain|England|"
                 r"Scotland|Wales|Birmingham|Manchester|Liverpool|Oxford|"
                 r"Clerkenwell|Glasgow|Leeds|Bristol|Surrey)\b", re.I)
 PATTERNS = {
-    "Events": r"\bevent\b|exhib|conference|festival|design week|"
-              r"architect.?work|clerk|light ?26|workshop|cpd|"
-              r"pavilion|orgatec|euroshop|networking|webinar|showroom",
-    "Content": r"case stud|project|guide|brochure|catalog|lookbook|"
-               r"insights|story|article|report|research|publication|"
-               r"download|white ?paper|interview|university|academy|"
-               r"museum|library|heritage|architecture",
-    "Messaging": r"launch|introduc|reveal|new |award|certif|"
-                 r"innovation|sustainab|circular|collaborat|partner|"
-                 r"campaign|future|strategy|product|collection|design|"
-                 r"social impact|technology",
+    "Events": r"\bevents?\b|exhib|conference|festival|design week|"
+              r"architect.?work|clerkenwell|light\s?[-]?\s?(?:20)?\d{2}|workshop|cpd|"
+              r"pavilion|networking|webinar",
+    "Content": r"case stud|/projects/|/references/|/cs/|brochure|catalog|lookbook|"
+               r"white\s?paper|research report|technical guide|application guide|"
+               r"project film|brand film|educational materials|cpd resources|campaign assets",
 }
 
 
@@ -89,9 +85,10 @@ def good_link(link, source):
 
 
 def categories(title, link):
-    combined = title + " " + link.split("/")[-1].replace("-", " ")
+    combined = title + " " + urlsplit(link).path.replace("-", " ")
     found = [kind for kind, pattern in PATTERNS.items() if re.search(pattern, combined, re.I)]
-    return found or ["Content"]
+    # Labels are discovery candidates, not scoring or participation decisions.
+    return ["Website"] + found
 
 
 EXCLUDED_WORDS = {
@@ -99,7 +96,7 @@ EXCLUDED_WORDS = {
     "deltalight", "delta", "light", "news", "event", "events",
     "press", "release", "company", "insights", "about", "more",
     "from", "this", "that", "with", "find", "read", "view", "the",
-    "and", "new", "for", "2026", "2025", "2024",
+    "and", "new", "for",
 }
 
 
@@ -129,17 +126,12 @@ def listing_publication_date(label):
 def matching_title_and_url(title, link):
     # Avoid headline/link mismatches caused by nested anchors or site menus.
     slug = unquote(urlsplit(link).path).strip("/").split("/")[-1]
-    words = lambda t: {w for w in re.findall(r"[a-z0-9]{4,}", t.lower()) if w not in EXCLUDED_WORDS}
+    words = lambda t: {w for w in re.findall(r"[a-z0-9]{4,}", t.lower()) if w not in EXCLUDED_WORDS and not re.fullmatch(r"20\d{2}", w)}
     title_words, slug_words = words(title), words(slug)
     if title_words and slug_words and not title_words.intersection(slug_words):
         return False
-    # Filter obviously old archives from first-time discovery; never label 2024 as new in 2026.
-    if re.search(r"/20(?:1\d|2[0-5])/", urlsplit(link).path):
-        return False
-    if re.match(r"^(?:20(?:1\d|2[0-5])|[0-3]?\d[./-][01]?\d[./-]20(?:1\d|2[0-5]))\b", title):
-        return False
-    if re.search(r"\b20(?:1\d|2[0-5])\b", title) and not re.search(r"\b2026\b", title):
-        return False
+    # A year in a URL or headline is not a verified publication date.
+    # The Hub applies rolling eligibility to actual dates, not archive labels.
     return True
 
 
@@ -157,7 +149,7 @@ def extract(page, source, day):
         title = clean_title(title)
         if not 15 <= len(title) <= 160 or not matching_title_and_url(title, target):
             continue
-        if re.search(r"\b(patent proceedings|leading employer 2025|light25|light 25)\b", title, re.I):
+        if re.search(r"\bpatent proceedings\b", title, re.I):
             continue
         if re.search(r"\b(privacy|cookies|careers?|login|imprint|"
                      r"terms and conditions|all news|product overview)\b", title, re.I):
@@ -177,6 +169,7 @@ def extract(page, source, day):
             "first_seen": day,
             "published_at": listing_publication_date(label),
             "date_type": "published" if listing_publication_date(label) else "first_seen",
+            "publication_date_source": "official_listing_date" if listing_publication_date(label) else None,
             "review_status": "source_discovery",
         }
         old = best.get(key)
@@ -239,9 +232,17 @@ def main():
                 if item.get("published_at") and not previous.get("published_at"):
                     previous["published_at"] = item["published_at"]
                     previous["date_type"] = "published"
-    # Preserve history for 180 days, even when a source temporarily fails.
-    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=180)).isoformat()
-    kept = [r for r in old.values() if r.get("first_seen", "") >= cutoff and not re.search(r"\b(patent proceedings|light25|light 25)\b", r.get("title", ""), re.I) and (r.get("origin") == "editorial_seed" or matching_title_and_url(r.get("title",""), r.get("source_url","")))]
+                    previous["publication_date_source"] = item["publication_date_source"]
+    # Keep at least the full scoring horizon, plus a buffer for leap years.
+    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)).isoformat()
+    kept = [r for r in old.values() if retain_record(r, cutoff)]
+    # Migrate retained discoveries as well as newly fetched links.
+    for row in kept:
+        labels = categories(row.get("title", ""), row.get("source_url", ""))
+        if row.get("origin") == "editorial_seed":
+            labels = list(dict.fromkeys(labels + [x for x in row.get("categories", []) if x in {"Website", "Content", "Events", "Social Media"}]))
+        row["categories"] = labels
+        row["category"] = labels[0]
     # Collapse duplicates when an editorially checked record and a scraped link share a URL.
     preferred = {}
     for row in kept:
@@ -262,9 +263,11 @@ def main():
         brand_rows = [row for row in kept if row["brand"] == brand]
         # Prefer more recent published articles; first-seen dates don't imply recency.
         brand_rows.sort(key=lambda row: (
-            row.get("published_at") or row.get("first_seen") or "",
-            row.get("first_seen") or ""
-        ), reverse=True)
+            not bool(row.get("uk_context_checked_at")),
+            # Prefer never-checked rows, then the least recently checked rows.
+            str(row.get("uk_context_checked_at") or "")
+        ))
+        brand_rows.sort(key=lambda row: str(row.get("uk_context_checked_at") or ""))
         selected.extend(brand_rows[:18])
     reviewed = {"articles_checked": 0, "uk_context_found": 0,
                 "no_uk_context": 0, "articles_unavailable": 0}
@@ -294,14 +297,15 @@ def main():
     payload = {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
+        "retention_days": RETENTION_DAYS,
         "description": (
             "Direct links discovered on official public news, event and press pages. "
             "First-seen date is when this system noticed a link, NOT a publication or event date. "
             "New links may be older publications. Selected article bodies are checked for explicit contextual UK place references; all extracted excerpts are source-linked and require review."
         ),
-        "counts": {**counts, **reviewed, "total_retained": min(len(kept), 900)},
+        "counts": {**counts, **reviewed, "total_retained": len(kept)},
         "source_status": status,
-        "records": kept[:900],
+        "records": kept,
     }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
