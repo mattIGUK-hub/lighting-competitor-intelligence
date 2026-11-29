@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:22:55+00:00",
+  "generated_at": "2026-11-29T19:31:17+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -11,13 +11,13 @@
     },
     {
       "competitor": "Fagerhult",
-      "status": "ok",
-      "items_discovered": 2
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "Zumtobel",
-      "status": "ok",
-      "items_discovered": 10
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "XAL",
@@ -26,8 +26,8 @@
     },
     {
       "competitor": "TRILUX",
-      "status": "ok",
-      "items_discovered": 3
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "Delta Light",
@@ -36,10 +36,10 @@
     }
   ],
   "counts": {
-    "found": 19,
+    "found": 4,
     "added": 0,
     "retained": 55,
-    "failures": 0
+    "failures": 3
   },
   "records": [
     {
