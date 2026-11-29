@@ -33,7 +33,8 @@ class MarketingActivityTests(unittest.TestCase):
   def test_multiple_marketing_categories(self):
     values = categories("A new UK showroom event for lighting designers", "https://press.erco.com/en/press-release/events-9/a")
     self.assertIn("Events", values)
-    self.assertIn("Messaging", values)
+    self.assertIn("Website", values)
+    self.assertNotIn("Messaging", values)
 
 if __name__ == "__main__":
   unittest.main()

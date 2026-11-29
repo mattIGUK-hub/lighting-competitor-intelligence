@@ -11,6 +11,7 @@ from html.parser import HTMLParser
 from html import unescape
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
+from monitoring_dates import publication_metadata
 
 UK_PLACE = re.compile(
     r"\b(?:U\.K\.|UK|United Kingdom|Great Britain|Britain|British|"
@@ -231,7 +232,20 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
             if "html" not in response.headers.get("Content-Type","").lower():
                 return None,"not_html"
             raw=response.read(700000)
-        result=uk_activity_evidence(raw.decode("utf-8","replace"),record.get("title") or "",source,checked_at)
+        page = raw.decode("utf-8", "replace")
+        day, date_source = publication_metadata(page)
+        if day:
+            existing = record.get("published_at")
+            if not existing:
+                record["published_at"] = day
+                record["date_type"] = "published"
+                record["publication_date_source"] = date_source
+            elif existing[:10] != day:
+                # Do not silently replace a previously recorded or reviewed date.
+                record["publication_date_conflict"] = {"existing": existing, "article": day}
+        elif date_source == "conflicting_publication_metadata":
+            record["publication_date_conflict"] = {"article": date_source}
+        result=uk_activity_evidence(page,record.get("title") or "",source,checked_at)
         return result, "uk_evidence_found" if result else "no_uk_context"
     except Exception as exc:
         return None,"unavailable_"+type(exc).__name__
