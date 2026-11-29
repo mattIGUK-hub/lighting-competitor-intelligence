@@ -63,7 +63,10 @@
       "review_status": "unverified_social_candidate",
       "discovery_method": "public_search",
       "publisher_check": "official_account_url_prefix_match",
-      "publisher_account": "xal"
+      "publisher_account": "xal",
+      "estimated_created_at": "2024-03-19T15:23:10.746+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false
     },
     {
       "id": "67a55ac51d4f12349c66c6d2",
@@ -75,7 +78,10 @@
       "review_status": "unverified_social_candidate",
       "discovery_method": "public_search",
       "publisher_check": "official_account_url_prefix_match",
-      "publisher_account": "trilux"
+      "publisher_account": "trilux",
+      "estimated_created_at": "2026-08-11T09:47:12.687+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false
     },
     {
       "id": "53744517b61dc5ab6738dd89",
@@ -87,7 +93,10 @@
       "review_status": "unverified_social_candidate",
       "discovery_method": "public_search",
       "publisher_check": "official_account_url_prefix_match",
-      "publisher_account": "zumtobel-lighting"
+      "publisher_account": "zumtobel-lighting",
+      "estimated_created_at": "2025-12-15T10:10:11.728+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false
     },
     {
       "id": "4d1fe13649cdd0ddeebc446b",
@@ -99,7 +108,10 @@
       "review_status": "unverified_social_candidate",
       "discovery_method": "public_search",
       "publisher_check": "official_account_url_prefix_match",
-      "publisher_account": "zumtobel-lighting"
+      "publisher_account": "zumtobel-lighting",
+      "estimated_created_at": "2026-03-12T08:00:48.089+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false
     },
     {
       "id": "19ab20922c9e2daf26e64c0d",
@@ -111,11 +123,15 @@
       "review_status": "unverified_social_candidate",
       "discovery_method": "public_search",
       "publisher_check": "official_account_url_prefix_match",
-      "publisher_account": "zumtobel-lighting"
+      "publisher_account": "zumtobel-lighting",
+      "estimated_created_at": "2026-01-20T08:16:15.117+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false
     }
   ],
   "total_retained": 5,
   "publisher_filter": "exact_company_post_slug",
-  "prior_candidates_excluded_this_run": 66,
-  "publisher_filter_applied_at": "2026-11-29T21:36:19.933299+00:00"
+  "prior_candidates_excluded_this_run": 0,
+  "publisher_filter_applied_at": "2026-11-29T21:42:33.887771+00:00",
+  "date_estimation_version": 1
 }
