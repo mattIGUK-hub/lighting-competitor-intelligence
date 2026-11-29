@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
 from uk_context import fetch_article_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
+from project_years import qualify_project
 from asset_discovery import discover_assets
 
 ROOT = Path(__file__).resolve().parent
@@ -339,6 +340,9 @@ def main():
             reviewed["no_uk_context"] += 1
         else:
             reviewed["articles_unavailable"] += 1
+    for row in kept:
+        if row.get("discovery_kind") == "project_portfolio" or "Content" in row.get("categories", []):
+            qualify_project(row, day)
     print("Official article UK context:", reviewed)
     kept.sort(key=lambda r: (r["first_seen"], r["brand"], r["title"]), reverse=True)
     payload = {
