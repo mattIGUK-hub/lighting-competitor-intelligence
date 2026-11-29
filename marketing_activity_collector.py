@@ -135,41 +135,72 @@ def matching_title_and_url(title, link):
     return True
 
 
+def project_detail(link, source, title):
+    """Constrain portfolio candidates to individual project links, not index/filter pages."""
+    path = unquote(urlsplit(link).path).lower()
+    if not re.fullmatch(source["project_path"], path, re.I):
+        return False
+    slug = path.rstrip("/").split("/")[-1]
+    if re.search(r"^(?:all[-_]|overview(?:[-_]|$)|index(?:[-_]|$)|list(?:[-_]|$))|(?:projects-listing|reference-list|search-results)$", slug):
+        return False
+    # A manufacturer's own showroom belongs to Website, not a client case study.
+    if "showroom" in slug or re.search(r"\bshowroom\b", title, re.I):
+        name = re.sub(r"[^a-z0-9]", "", source["brand"].lower())
+        identity = re.sub(r"[^a-z0-9]", "", slug + title.lower())
+        if name in identity:
+            return False
+    return True
+
+
 def extract(page, source, day):
     parser = Links()
     parser.feed(page)
     best = {}
+    portfolio = bool(source.get("project_path"))
     for href, label in parser.links:
         title = html.unescape(re.sub(r"\s+", " ", label)).strip()
-        if not 17 <= len(title) <= 200 or SKIP.fullmatch(title):
+        if portfolio:
+            # Portfolio cards often contain short project names or long credit lists.
+            title = re.split(r"\b(?:Architect|Lighting designer|Photographer)\s*:", title, maxsplit=1, flags=re.I)[0].strip()
+        if not (4 if portfolio else 17) <= len(title) <= (500 if portfolio else 200) or SKIP.fullmatch(title):
             continue
         target = urljoin(source["url"], href).split("#", 1)[0]
+        if portfolio:
+            target = target.split("?", 1)[0]
+            if not project_detail(target, source, title):
+                continue
         if not good_link(target, source):
             continue
         title = clean_title(title)
-        if not 15 <= len(title) <= 160 or not matching_title_and_url(title, target):
+        if not (4 if portfolio else 15) <= len(title) <= 160 or not matching_title_and_url(title, target):
             continue
         if re.search(r"\bpatent proceedings\b", title, re.I):
             continue
         if re.search(r"\b(privacy|cookies|careers?|login|imprint|"
                      r"terms and conditions|all news|product overview)\b", title, re.I):
             continue
+        # Portfolio cards may carry completion years or event dates, never assume
+        # these are publication dates. Only individual-page publication metadata
+        # may populate published_at for portfolio discoveries.
+        published = None if portfolio else listing_publication_date(label)
+        labels = ["Content"] if portfolio else categories(title, target)
         key = hashlib.sha256((source["brand"] + "|" + target).encode()).hexdigest()[:20]
         item = {
             "id": key,
             "brand": source["brand"],
             "title": title,
             "summary": "",
-            "category": categories(title, target)[0],
-            "categories": categories(title, target),
+            "category": labels[0],
+            "categories": labels,
+            "discovery_kind": "project_portfolio" if portfolio else "news_listing",
             "source_url": target,
             "source_name": source["name"],
             "source_type": "official_website",
             "scope": "UK mentioned" if UK.search(title) else source["scope"],
             "first_seen": day,
-            "published_at": listing_publication_date(label),
-            "date_type": "published" if listing_publication_date(label) else "first_seen",
-            "publication_date_source": "official_listing_date" if listing_publication_date(label) else None,
+            "published_at": published,
+            "date_type": "published" if published else "first_seen",
+            "publication_date_source": "official_listing_date" if published else None,
             "review_status": "source_discovery",
         }
         old = best.get(key)
@@ -187,6 +218,10 @@ def fetch_source(source, day):
                 raise ValueError("Expected an HTML listing")
             raw = response.read(1_200_000)
         discovered = extract(raw.decode("utf-8", "replace"), source, day)
+        if source.get("project_path"):
+            # Prioritise explicitly UK-labelled candidates within the bounded scan.
+            # This changes inspection priority only, not eligibility.
+            discovered.sort(key=lambda row: not bool(UK.search(row["title"])))
         return source, discovered[:85], {
             "brand": source["brand"], "name": source["name"],
             "url": source["url"], "status": "ok",
@@ -229,6 +264,8 @@ def main():
                 previous["categories"] = item["categories"]
                 previous["category"] = item["category"]
                 previous["scope"] = item["scope"]
+                if item.get("discovery_kind") == "project_portfolio":
+                    previous["discovery_kind"] = "project_portfolio"
                 if item.get("published_at") and not previous.get("published_at"):
                     previous["published_at"] = item["published_at"]
                     previous["date_type"] = "published"
@@ -238,7 +275,8 @@ def main():
     kept = [r for r in old.values() if retain_record(r, cutoff)]
     # Migrate retained discoveries as well as newly fetched links.
     for row in kept:
-        labels = categories(row.get("title", ""), row.get("source_url", ""))
+        labels = (["Content"] if row.get("discovery_kind") == "project_portfolio"
+                  else categories(row.get("title", ""), row.get("source_url", "")))
         if row.get("origin") == "editorial_seed":
             labels = list(dict.fromkeys(labels + [x for x in row.get("categories", []) if x in {"Website", "Content", "Events", "Social Media"}]))
         row["categories"] = labels
@@ -263,7 +301,8 @@ def main():
         brand_rows = [row for row in kept if row["brand"] == brand]
         # Rotate the bounded sample so older discoveries are not starved.
         # Empty timestamps (never checked) sort before previous checks.
-        brand_rows.sort(key=lambda row: str(row.get("uk_context_checked_at") or ""))
+        brand_rows.sort(key=lambda row: (str(row.get("uk_context_checked_at") or ""),
+                        not bool(UK.search(row.get("title", "")))))
         selected.extend(brand_rows[:18])
     reviewed = {"articles_checked": 0, "uk_context_found": 0,
                 "no_uk_context": 0, "articles_unavailable": 0}
