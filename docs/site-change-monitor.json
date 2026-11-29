@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T08:22:02.827095+00:00",
+  "generated_at": "2026-11-29T08:23:19.634335+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 14,
     "unavailable": 9,
-    "changed": 3,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -160,7 +160,7 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "f2f80efd78ca4ae3d75023fecc443278bdb506c672f134e7647b323239e3b7ff",
       "characters": 1824,
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "743cbc6e05378c4fc68c31c6491bc102338e823b027c26a1d61e18f196731e7e",
+      "digest": "3480d85c0807913849b927daf0593a77b2a09f4f8bc8f658fa893975ae6741d6",
       "characters": 2353,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-11-28T08:21:57.299971+00:00"
+      "last_changed_at": "2026-11-29T08:23:13.290667+00:00"
     },
     {
       "id": "source-12",
@@ -517,8 +517,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "40812a4cce75db54b1bf2a07e16485ec7cf2753928e2bfee70610d54a8a1d1db",
-      "characters": 2098,
+      "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
+      "characters": 2266,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -533,11 +533,10 @@
         "2000371891f70ea9",
         "374b360cf2d7f7f0",
         "2439489fa1dd5bc1",
-        "558585652e5ffc0a",
-        "24a0b5a4da022b24"
+        "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-11-28T08:22:02.575021+00:00"
+      "last_changed_at": "2026-11-29T08:23:19.057940+00:00"
     },
     {
       "id": "source-23",
