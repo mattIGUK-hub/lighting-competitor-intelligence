@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Public first-party marketing activity listing pages, UK-first where available. Link discoveries are not publication dates or confirmed new launches.",
+  "description": "Public first-party news, event and project portfolio sources. Discovery dates and project completion years are not publication dates; source locale alone does not establish UK relevance.",
   "sources": [
     {
       "brand": "iGuzzini",
@@ -97,6 +97,149 @@
         "/inspiration/"
       ],
       "scope": "UK website"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini culture projects",
+      "url": "https://www.iguzzini.com/en/inspiration/culture/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/culture/"
+      ],
+      "project_path": "^/en/inspiration/culture/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini retail projects",
+      "url": "https://www.iguzzini.com/en/inspiration/retail/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/retail/"
+      ],
+      "project_path": "^/en/inspiration/retail/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini hospitality--residential projects",
+      "url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/hospitality--residential/"
+      ],
+      "project_path": "^/en/inspiration/hospitality--residential/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini working projects",
+      "url": "https://www.iguzzini.com/en/inspiration/working/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/working/"
+      ],
+      "project_path": "^/en/inspiration/working/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini urban projects",
+      "url": "https://www.iguzzini.com/en/inspiration/urban/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/urban/"
+      ],
+      "project_path": "^/en/inspiration/urban/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini infrastructure projects",
+      "url": "https://www.iguzzini.com/en/inspiration/infrastructure/",
+      "domain": "iguzzini.com",
+      "paths": [
+        "/inspiration/infrastructure/"
+      ],
+      "project_path": "^/en/inspiration/infrastructure/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "ERCO",
+      "name": "ERCO reference projects",
+      "url": "https://www.erco.com/en/projects/projects-6200/",
+      "domain": "erco.com",
+      "paths": [
+        "/projects/"
+      ],
+      "project_path": "^/en/projects/[^/]+/[^/]+-[0-9]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "Fagerhult",
+      "name": "Fagerhult UK project references",
+      "url": "https://www.fagerhult.com/en-GB/References/",
+      "domain": "fagerhult.com",
+      "paths": [
+        "/references/"
+      ],
+      "project_path": "^/(?:en-gb/)?references/[^/]+/?$",
+      "scope": "Project portfolio; UK relevance requires evidence"
+    },
+    {
+      "brand": "Fagerhult",
+      "name": "Fagerhult international project references",
+      "url": "https://www.fagerhult.com/references/",
+      "domain": "fagerhult.com",
+      "paths": [
+        "/references/"
+      ],
+      "project_path": "^/(?:en-gb/)?references/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "Zumtobel",
+      "name": "Zumtobel case studies",
+      "url": "https://www.zumtobel.co.uk/en-gb/cs",
+      "domain": "zumtobel.co.uk",
+      "paths": [
+        "/cs/"
+      ],
+      "project_path": "^/en-gb/cs/[^/]+/?$",
+      "scope": "Project portfolio; UK relevance requires evidence"
+    },
+    {
+      "brand": "TRILUX",
+      "name": "TRILUX project references",
+      "url": "https://www.trilux.com/gb/applications/references/?view=list",
+      "domain": "trilux.com",
+      "paths": [
+        "/applications/references/"
+      ],
+      "project_path": "^/(?:gb|en)/applications/references/[^/]+/?$",
+      "scope": "Project portfolio; UK relevance requires evidence"
+    },
+    {
+      "brand": "XAL",
+      "name": "XAL projects",
+      "url": "https://www.xal.com/en/experience-light/projects",
+      "domain": "xal.com",
+      "paths": [
+        "/experience-light/projects/"
+      ],
+      "project_path": "^/en/experience-light/projects/[^/]+/?$",
+      "scope": "Global project portfolio"
+    },
+    {
+      "brand": "Delta Light",
+      "name": "Delta Light projects",
+      "url": "https://deltalight.com/en/projects",
+      "domain": "deltalight.com",
+      "paths": [
+        "/projects/"
+      ],
+      "project_path": "^/en(?:-gb|-us)?/projects/[^/]+/?$",
+      "scope": "Global project portfolio"
     }
   ]
 }
