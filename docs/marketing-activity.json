@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:31:36.500081+00:00",
+  "generated_at": "2026-11-29T19:40:04.240820+00:00",
   "retention_days": 400,
   "description": "Direct links discovered on official public news, event and press pages. First-seen date is when this system noticed a link, NOT a publication or event date. New links may be older publications. Selected article bodies are checked for explicit contextual UK place references; all extracted excerpts are source-linked and require review.",
   "counts": {
-    "checked_sources": 9,
-    "unavailable_sources": 0,
-    "newly_seen": 13,
-    "articles_checked": 69,
-    "uk_context_found": 2,
-    "no_uk_context": 60,
-    "articles_unavailable": 7,
-    "total_retained": 71
+    "checked_sources": 21,
+    "unavailable_sources": 1,
+    "newly_seen": 169,
+    "articles_checked": 102,
+    "uk_context_found": 3,
+    "no_uk_context": 85,
+    "articles_unavailable": 14,
+    "total_retained": 238
   },
   "source_status": [
     {
@@ -76,9 +76,140 @@
       "url": "https://deltalight.com/en-gb",
       "status": "ok",
       "items_found": 0
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini culture projects",
+      "url": "https://www.iguzzini.com/en/inspiration/culture/",
+      "status": "ok",
+      "items_found": 29
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini retail projects",
+      "url": "https://www.iguzzini.com/en/inspiration/retail/",
+      "status": "ok",
+      "items_found": 28
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini hospitality--residential projects",
+      "url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/",
+      "status": "ok",
+      "items_found": 17
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini working projects",
+      "url": "https://www.iguzzini.com/en/inspiration/working/",
+      "status": "ok",
+      "items_found": 16
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini urban projects",
+      "url": "https://www.iguzzini.com/en/inspiration/urban/",
+      "status": "ok",
+      "items_found": 19
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini infrastructure projects",
+      "url": "https://www.iguzzini.com/en/inspiration/infrastructure/",
+      "status": "ok",
+      "items_found": 14
+    },
+    {
+      "brand": "ERCO",
+      "name": "ERCO reference projects",
+      "url": "https://www.erco.com/en/projects/projects-6200/",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "brand": "Fagerhult",
+      "name": "Fagerhult UK project references",
+      "url": "https://www.fagerhult.com/en-GB/References/",
+      "status": "ok",
+      "items_found": 8
+    },
+    {
+      "brand": "Fagerhult",
+      "name": "Fagerhult international project references",
+      "url": "https://www.fagerhult.com/references/",
+      "status": "ok",
+      "items_found": 8
+    },
+    {
+      "brand": "Zumtobel",
+      "name": "Zumtobel case studies",
+      "url": "https://www.zumtobel.co.uk/en-gb/cs",
+      "status": "ok",
+      "items_found": 10
+    },
+    {
+      "brand": "TRILUX",
+      "name": "TRILUX project references",
+      "url": "https://www.trilux.com/gb/applications/references/?view=list",
+      "status": "ok",
+      "items_found": 12
+    },
+    {
+      "brand": "XAL",
+      "name": "XAL projects",
+      "url": "https://www.xal.com/en/experience-light/projects",
+      "status": "ok",
+      "items_found": 0
+    },
+    {
+      "brand": "Delta Light",
+      "name": "Delta Light projects",
+      "url": "https://deltalight.com/en/projects",
+      "status": "ok",
+      "items_found": 6
     }
   ],
   "records": [
+    {
+      "id": "e9b7d50a50f9247bd2f5",
+      "brand": "iGuzzini",
+      "title": "“Milano”, the Marmo Arredo Showroom Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/milano-lo-show-room-marmo-arredo/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "33c143b7a26faad302ba",
+      "brand": "iGuzzini",
+      "title": "Østbanehallen’s rebirth Oslo, Norway",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/ostbanehallen%E2%80%99s-rebirth/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
     {
       "id": "bb10d571ce2393356bb5",
       "brand": "iGuzzini",
@@ -124,6 +255,2389 @@
       "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
     },
     {
+      "id": "3ea0616d883ec3b43293",
+      "brand": "iGuzzini",
+      "title": "Zeiss Vision Center Zurigo, Switzerland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/zeiss-vision-center/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a0b1f5f5b799e8a21698",
+      "brand": "iGuzzini",
+      "title": "WineBank Cologne Cologne, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/winebank-colonia/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "29365de13e3130decb85",
+      "brand": "iGuzzini",
+      "title": "Wedding at Cana Venice, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/wedding-at-cana/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "0bd083ce75eb5f20a588",
+      "brand": "iGuzzini",
+      "title": "Vizium - Centre for Science and Innovation Ventspils, Latvia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/vizium---centre-for-science-and-innovation/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "5f4f3cdaf55819523382",
+      "brand": "iGuzzini",
+      "title": "Villa Brattlie Nesøya, Norway",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/villa-brattlie/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "b968f74645710e59878c",
+      "brand": "iGuzzini",
+      "title": "Venice Venice Hotel Venice, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/venice-venice-hotel/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "18888b406d847f531c2f",
+      "brand": "iGuzzini",
+      "title": "University of Macerata Macerata, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/universita-di-macerata/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "0f227bcc6e9095a71ec1",
+      "brand": "iGuzzini",
+      "title": "University Of Texas Dallas - Arts and Performance Center (UTD APC) Dallas, Texas, U.S.A",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/university-of-texas-dallas---arts-and-performance-center/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "3094a2b157cc136d36f5",
+      "brand": "iGuzzini",
+      "title": "Tunnel Učka Istria, Croazia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/tunnel-uka/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "885dd915a4f1f44cd49e",
+      "brand": "iGuzzini",
+      "title": "Tow. The Odd Wine Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/tow.-the-odd-wine",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "fdb283e2c29b0906f245",
+      "brand": "iGuzzini",
+      "title": "The “Staging Dunhuang” exhibition Dunhuang Contemporary Art Museum, Shanghai, China",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/la-mostra-staging-dunhuang/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "d35ec40d9230edd875b9",
+      "brand": "iGuzzini",
+      "title": "The Öschberghof hotel Donaueschingen, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/the-oschberghof-hotel/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "21684ef40e466a7feeef",
+      "brand": "iGuzzini",
+      "title": "The self-service area at UGC Bercy Village Parigi, Francia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/ugc_bercy-village/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "26343837da019f57158e",
+      "brand": "iGuzzini",
+      "title": "The new V&A Dundee Dundee, Scotland, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/il-nuovo-va-dundee/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "1c5174c141f9f10f6db6",
+      "brand": "iGuzzini",
+      "title": "The new Bros Manifatture headquarters Montegiorgio",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/the-new-bros-manifatture-headquarters/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "998208a00a348034e570",
+      "brand": "iGuzzini",
+      "title": "The lighting of the Passetto staircase Ancona, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/la-scalinata-del-passetto/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "8f52884d97cb535ba269",
+      "brand": "iGuzzini",
+      "title": "The lighting of the East wing of the Parliamentary District Ottawa, Canada",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/east-block_parlamento-di-ottawa/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "7c6222c75262eda505eb",
+      "brand": "iGuzzini",
+      "title": "The largest Primark store in the world Birmingham, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/primark/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "18b667791abc0a628a61",
+      "brand": "iGuzzini",
+      "title": "The illumination of the West Wing of the Parliamentary Precinct Ottawa, Canada",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/ottawa-west-block/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "8c64edc5ea0cbd796151",
+      "brand": "iGuzzini",
+      "title": "The bookshop of the Wolfsburg Art Museum Wolfsburg, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/bookshop_kunstmuseum/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "bcbb4bb7492113090b92",
+      "brand": "iGuzzini",
+      "title": "The Thracian Tomb of Sveshtari Sveshtar, Bulgaria",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/la-tomba-trace-di-sveshtari/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "b6634c2f79834a18e9a8",
+      "brand": "iGuzzini",
+      "title": "The St Fidelis spiritual centre Stuttgart, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/centro-spirituale-st-fidelis/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "5f41193af62d22253edc",
+      "brand": "iGuzzini",
+      "title": "The Scrovegni Chapel Padua, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/cappella-degli-scrovegni/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "2f2c2e131fc076aea650",
+      "brand": "iGuzzini",
+      "title": "The Schiess Wohntextil store Erlen, Switzerland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/the-schiess-wohntextil-store/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "35bd10916a6992911868",
+      "brand": "iGuzzini",
+      "title": "The San Rocco Complex San Giovanni Teatino, (Chieti), Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/the-san-rocco-complex/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "37083826a220a46bcf5a",
+      "brand": "iGuzzini",
+      "title": "The Ingres Bourdelle Museum Montauban, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/museo-ingres-bourdelle/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "418ef7a148eca1dfef7d",
+      "brand": "iGuzzini",
+      "title": "The Hall of the Months at Palazzo Schifanoia Ferrara, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/il-salone-dei-mesi-di-palazzo-schifanoia/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "73538c47709cabbf8463",
+      "brand": "iGuzzini",
+      "title": "The Globe-Trotter boutique in the Burlington Arcade London, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/la-boutique-globe-trotter-nella-burlington-arcade/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "525c05b4a7fabd0a0ee2",
+      "brand": "iGuzzini",
+      "title": "The Genoa Saint George Bridge Genova, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/ponte-genova-san-giorgio/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "ee395763f611c8876fea",
+      "brand": "iGuzzini",
+      "title": "The Fontanelle Cemetery Napoli, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/cimitero-delle-fontanelle/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "2fbb63bad02e3ea471c2",
+      "brand": "iGuzzini",
+      "title": "The Fold Dubai, UAE",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/the-fold/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "d79776fa02cd725108c8",
+      "brand": "iGuzzini",
+      "title": "The Fernand Cina winery tasting complex Salgesch, Switzerland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/the-fernand-cina-winery-tasting-complex/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a4cc726173b1799d1fd4",
+      "brand": "iGuzzini",
+      "title": "The Ethnographic Museum Budapest, Hungary",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/the-ethnographic-museum/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "30dab0d1eb6631907aa3",
+      "brand": "iGuzzini",
+      "title": "The Crego Hydroelectric Power Station Crego (Verbania), Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/the-crego-hydroelectric-power-station/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "852ed85e65647efea5d0",
+      "brand": "iGuzzini",
+      "title": "The Courtauld Gallery London, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/la-courtauld-gallery/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "3ecc12b356f4cb50e20f",
+      "brand": "iGuzzini",
+      "title": "The Cospea Village shopping centre Terni, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/the-cospea-village-shopping-centre/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "ddeb6e2661e67cff602a",
+      "brand": "iGuzzini",
+      "title": "The Compartir restaurant Barcelona, Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/the-compartir-restaurant/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "9ac3c46f432c8df65c1b",
+      "brand": "iGuzzini",
+      "title": "The Chambal Riverfront Kota (Rajasthan), India",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/the-chambal-riverfront/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "52f38a11247d29250842",
+      "brand": "iGuzzini",
+      "title": "The Central Seine building façade Paris, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/the-central-seine-building-facade/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "e2a1383813a3984f4784",
+      "brand": "iGuzzini",
+      "title": "The Central Market in Saragossa Saragossa, Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/the-central-market-in-saragossa/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "bef0264365c521aba5b2",
+      "brand": "iGuzzini",
+      "title": "The Cathedral in Ragusa Ragusa, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/cattedrale-di-ragusa/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "48ba0399c4b9cb8c6ee6",
+      "brand": "iGuzzini",
+      "title": "The Canal Turn - Island Quarter Nottingham, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/the-canal-turn---island-quarter/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "d98b966aef9b03ea6fb8",
+      "brand": "iGuzzini",
+      "title": "Terme di Sirmione Sirmione, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/terme-di-sirmione/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "fd1f0ba62ea5c52a0fde",
+      "brand": "iGuzzini",
+      "title": "Songyuan House Ancient Town of Zhujiajiao, China",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/songyuan-house/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "eb9fa48d71912c84ad84",
+      "brand": "iGuzzini",
+      "title": "Smriti Van Earthquake Museum & Memorial Bhuj, Kutch, India",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/smriti-van-earthquake-museum--memorial/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "c80d4bb2a63882428a47",
+      "brand": "iGuzzini",
+      "title": "Rome Metro Line C – San Giovanni Station Rome, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/rome-metro-line-c--san-giovanni-station/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "841ca4c2d4bc3bf85bba",
+      "brand": "iGuzzini",
+      "title": "Queen Sirikit National Convention Center Bangkok",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/queen-sirikit-national-convention-center/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "c3c3c829c0ec5bb56eff",
+      "brand": "iGuzzini",
+      "title": "Private residence in Wetherby Gardens Londra, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/residenza-in-wetherby-gardens/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "b3e0915196513edebd8c",
+      "brand": "iGuzzini",
+      "title": "Private residence in Neuilly-sur-Seine Neuilly-sur-Seine, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/private-residence-in-neuilly-sur-seine/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "4a2a33774a11356a3d41",
+      "brand": "iGuzzini",
+      "title": "Piazza Garibaldi Bevagna",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/piazza-garibaldi/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "d71fcac9814608d62eac",
+      "brand": "iGuzzini",
+      "title": "Perelada Wineries Peralada (Girona), Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/perelada-wineries/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "0d8fbb6055c6a26142e8",
+      "brand": "iGuzzini",
+      "title": "Pedrali Pavillon Mornico al Serio (Bergamo), Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/pedrali-pavillon/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "356f0a68ee3a17263cad",
+      "brand": "iGuzzini",
+      "title": "Palazzo Te Park Mantova, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/mantova-parco-di-palazzo-te/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a7fd75da31774678fa5d",
+      "brand": "iGuzzini",
+      "title": "Paddington Square London, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/paddington-square/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "f1a5d59cf9d4377eb461",
+      "brand": "iGuzzini",
+      "title": "Orientkaj Square Copenhagen, Denmark",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/orientkaj-square/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "db00ad156e28d8b364f4",
+      "brand": "iGuzzini",
+      "title": "One Aldwych hotel Londra, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/one-aldwych-hotel/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "UK activity evidenced",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "uk_evidence_found",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
+      "uk_evidence": {
+        "quote": "…owing excellent installation by SI Electrical, the resultant effect adds a very elegant presence to London’s ever evolving night time experience",
+        "place": "London",
+        "origin": "official_article_body",
+        "evidence_type": "uk_specific_activity",
+        "source_url": "https://www.iguzzini.com/en/inspiration/urban/one-aldwych-hotel/",
+        "checked_at": "2026-11-29T19:39:44.710958+00:00",
+        "review_status": "automatically_extracted"
+      }
+    },
+    {
+      "id": "88e2aa988e4de305f85d",
+      "brand": "iGuzzini",
+      "title": "Oman museum across ages Nizwa, Oman",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/oman-museum-across-ages/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "ce52b75e51308218ef5b",
+      "brand": "iGuzzini",
+      "title": "New headquarters of Santini Spa Bergamo, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/nuova-sede-di-santini-spa/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "febfa7652a401e808bde",
+      "brand": "iGuzzini",
+      "title": "New LUISS school building Rome, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/new-luiss-school-building/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "da5e1f5990fbfc08d338",
+      "brand": "iGuzzini",
+      "title": "National Portrait Gallery London, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/national-portrait-gallery/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "641ee8f58347c7d414ea",
+      "brand": "iGuzzini",
+      "title": "Mollymook Beach House Mollymook, New South Wales, Australia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/mollymook-beach-house/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "2ed7e921aa9d681c4952",
+      "brand": "iGuzzini",
+      "title": "Mercato Centrale Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/mercato-centrale/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "fdbd09f8ba6d6ab00dbd",
+      "brand": "iGuzzini",
+      "title": "Mayfield park Manchester, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/mayfield-park/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "923db9e18bc430ebee92",
+      "brand": "iGuzzini",
+      "title": "Marc-Antoine Barrois boutique Paris, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/marc-antoine-barrois-boutique/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "f2b6196e7f9f88b982fa",
+      "brand": "iGuzzini",
+      "title": "MOL Campus Budapest, Hungary",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/mol-campus/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "20b43a1a3036ee421cc3",
+      "brand": "iGuzzini",
+      "title": "MGallery Hotel Collection 5* Cagliari, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/mgallery-hotel-collection-5/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "88678424abf469b1a8e4",
+      "brand": "iGuzzini",
+      "title": "METAL 57 Boulogne-Billancourt, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/metal-57/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "fc0734d25e1e8fbb827c",
+      "brand": "iGuzzini",
+      "title": "Lounge Tokyo Lamborghini Tokyo, Japan",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/lounge-tokyo-lamborghini/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "67e1161af9dfb6305cea",
+      "brand": "iGuzzini",
+      "title": "Lighthinking space Recanati, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/lighthinking-space/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "9145e6deea64c52b239d",
+      "brand": "iGuzzini",
+      "title": "Le Stanze della fotografia Venice, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/le-stanze-della-fotografia/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "cd79d9880175db4c6bd6",
+      "brand": "iGuzzini",
+      "title": "Le Fucine Caffè & Bistrot Buttrio (Udine), Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/le-fucine-caffe--bistrot_buttrio/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "8d052c75f51687afed0b",
+      "brand": "iGuzzini",
+      "title": "Le Caveau du Château Ampuis, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/le-caveau-du-chateau/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "c990420cd21d4225676c",
+      "brand": "iGuzzini",
+      "title": "La Rinascente Rome, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/la-rinascente-roma/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "791765d835bc418b4af6",
+      "brand": "iGuzzini",
+      "title": "Karrinyup Shopping Centre Karrinyup, Australia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/karrinyup-shopping-centre/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "21d18bc19316f861448e",
+      "brand": "iGuzzini",
+      "title": "Kalba Ice Factory Khor Kalba - Sharjah, UAE",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/kalba-ice-factory/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "3623689a9b7083513224",
+      "brand": "iGuzzini",
+      "title": "Jesolo Lido Design District. Summer Houses Lido di Jesolo, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/jesolo-lido-design-district.-summer-houses",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "d9050160ff0c129a78bd",
+      "brand": "iGuzzini",
+      "title": "Istanbul Modern Museum Istanbul, Turkey",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/istanbul-modern-museum/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "922666053d6bd1928190",
+      "brand": "iGuzzini",
+      "title": "Ilulissat Icefjord Center Ilulissat, Greenland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/ilulissat-icefjord-center/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "63c4b7236be75b3846fb",
+      "brand": "iGuzzini",
+      "title": "Il Centro Arese, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/arese-shopping-center/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "d16ab9f480c62bfa9ba4",
+      "brand": "iGuzzini",
+      "title": "Icelandair Headquarters Hafnarfjordur, Iceland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/icelandair-hq/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "866e8c22129991fe8561",
+      "brand": "iGuzzini",
+      "title": "Hotel Torni Helsinki, Finland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/hotel-torni/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "5e9d6f4640edfc6a0baf",
+      "brand": "iGuzzini",
+      "title": "Hong Kong International Airport Hong Kong",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/hong-kong-international-airport/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "53a66078831c1ad01be4",
+      "brand": "iGuzzini",
+      "title": "HimmerLand Resort Farsø, Denmark",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/himmerland-resort/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "b1689c8a77ae11c04537",
+      "brand": "iGuzzini",
+      "title": "Hansgrohe InnovationParc Shanghai, China",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/hansgrohe-innovation-parc/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a670099077b0e9261f58",
+      "brand": "iGuzzini",
+      "title": "HOTA, Home of the Arts Gallery Gold Coast, Australia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/hota-home-of-the-arts-gallery/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "c2c5d5100c93a243ea31",
+      "brand": "iGuzzini",
+      "title": "Fiumicino Airport Fiumicino - Rome",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/fiumicino-airport/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "b06473f6df2c4e144d39",
+      "brand": "iGuzzini",
+      "title": "Farage concept Store Darlinghurst (Sydney), Australia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/farage-concept-store/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "50a8b3658ef097a302d7",
+      "brand": "iGuzzini",
+      "title": "Fairmont The Queen Elizabeth hotel Montréal, Canada",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/fairmont-the-queen-elizabeth-hotel/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "e3f7fab772cb4cd066c9",
+      "brand": "iGuzzini",
+      "title": "FAB - Fiandre Architectural Bureau Castellarano, Italia, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/fab---fiandre-architectural-bureau/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "14e8ed312133f78dd4d0",
+      "brand": "iGuzzini",
+      "title": "Ely Cathedral Ely, United Kingdom",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/ely-cathedral/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "700d341d64efdfe7df6b",
+      "brand": "iGuzzini",
+      "title": "Eataly Trieste Trieste, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/eataly-trieste/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "1e167ec6dab4a89b96a4",
+      "brand": "iGuzzini",
+      "title": "Doha Metro Doha, Qatar",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/doha-metro/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "fdd600e85870e27eb26c",
+      "brand": "iGuzzini",
+      "title": "De Longhi headquarters Treviso, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/de-longhi-headquarters/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a0702d9d27fef492d18e",
+      "brand": "iGuzzini",
+      "title": "D9-ARTSY OFFICE Vilnius, Lituania",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/d9-artsy-office/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "4646b17172e0874b018f",
+      "brand": "iGuzzini",
+      "title": "Cube Berlin Berlin, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/cube-berlin/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "5322c874fe7e239aac9e",
+      "brand": "iGuzzini",
+      "title": "Copenhill. A ski slope on the roof Copenhagen, Denmark",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/copenhill.-a-ski-slope-on-the-roof",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "a4863e65dfe8d598d84d",
+      "brand": "iGuzzini",
+      "title": "Club Virgin Active Milano Bocconi Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/club-virgin-active-milano-bocconi/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "2624f838ca6b86ea2303",
+      "brand": "iGuzzini",
+      "title": "Civic Maritime Museum Trieste, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/civic-maritime-museum/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "de85778ab7f14d18744e",
+      "brand": "iGuzzini",
+      "title": "Changi Airport Terminal 4 in Singapore Singapore",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/changi-airport-terminal-4-in-singapore/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "7b1c568dc6486804fa33",
+      "brand": "iGuzzini",
+      "title": "Casabianca Como, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/casabianca_como/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "53c4507bf179ec6c1c25",
+      "brand": "iGuzzini",
+      "title": "Campus Bocconi Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/campus-bocconi/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "62ac0ee62586dbbb7eb5",
+      "brand": "iGuzzini",
+      "title": "Campus Bahia Parigi, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/bahia-edificio-per-uffici/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "1cbcb5233cb9fc4cd9d7",
+      "brand": "iGuzzini",
+      "title": "Caixa Forum Valencia Valencia, Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/caixa-forum/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "5499fdaccb252b6ddd78",
+      "brand": "iGuzzini",
+      "title": "CERN Geneva, Switzerland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/cern/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "af65e770a1ea4736b386",
+      "brand": "iGuzzini",
+      "title": "Boutique Rabat Valencia, Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/boutique-rabat/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "4f8d303b00a1a75cf131",
+      "brand": "iGuzzini",
+      "title": "Bizkaia Tower Renovation Bilbao, Spain",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/bizkaia-tower-renovation/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "326a60a662a973d53c05",
+      "brand": "iGuzzini",
+      "title": "Be Green Benetton Florence, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/be-green-benetton/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "bb5903c2bcb25c88d81a",
+      "brand": "iGuzzini",
+      "title": "Base Milano Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/working/base-milano/",
+      "source_name": "iGuzzini working projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "f8d6aff15d9719fefc86",
+      "brand": "iGuzzini",
+      "title": "Baden-Württemberg Pavilion Expo Dubai",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/the-baden-wurttemberg-pavilion/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "7eb09e98feb77c5b2e39",
+      "brand": "iGuzzini",
+      "title": "Autogrill Villoresi Ovest Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/autogrill-villoresi-ovest/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "0268db0c2bd0dfbde8d8",
+      "brand": "iGuzzini",
+      "title": "Art Museum - Fondazione Luigi Rovati Milan, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/museo-d%E2%80%99arte---fondazione-luigi-rovati/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "61bdee6702a6955dcf50",
+      "brand": "iGuzzini",
+      "title": "Architecture Biennale 2023 Venice, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/biennale-architettura-2023/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "5299d3f3f4270c7ba971",
+      "brand": "iGuzzini",
+      "title": "Apropos Concept Store Gmund am Tegernsee, Germany",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/apropos-concept-store/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "c1d5364b47017d2de45d",
+      "brand": "iGuzzini",
+      "title": "Antonin's Bakery Praga, Czech Republic",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/retail/antonin's-bakery/",
+      "source_name": "iGuzzini retail projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "ef2d2a49ae0d1ee52b89",
+      "brand": "iGuzzini",
+      "title": "Amarbayasgalant Monastery Baruun Buren, (Selenge Province), Mongolia",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/amarbayasgalant-monastery/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "8808e0c1a6e203fecc47",
+      "brand": "iGuzzini",
+      "title": "Alma Station Bruxelles, Belgium",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/stazione-alma/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "3aac55a1860510a73995",
+      "brand": "iGuzzini",
+      "title": "Al Fay Park Abu Dhabi, UAE",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/urban/al-fay-park/",
+      "source_name": "iGuzzini urban projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
       "id": "da9084164b99baf5e348",
       "brand": "iGuzzini",
       "title": "Agorà, winner of the 2025 International Compasso d’Oro, takes center stage in Milan",
@@ -146,6 +2660,308 @@
       "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
     },
     {
+      "id": "e420eebde1386f82abac",
+      "brand": "iGuzzini",
+      "title": "Academy Museum of Motion Pictures Los Angeles, U.S.A",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/academy-museum-of-motion-pictures/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "ab6e0ab1e4466dbe6eb7",
+      "brand": "iGuzzini",
+      "title": "A plan for pedestrian underpasses in Lyon Lyon, France",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/infrastructure/a-plan-for-pedestrian-underpasses-in-lyon/",
+      "source_name": "iGuzzini infrastructure projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "4d10456bd5869684e251",
+      "brand": "iGuzzini",
+      "title": "A new lighting system for Michelangelo’s La Pietà Vatican City, Italy",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/culture/a-new-lighting-system-for-michelangelo%E2%80%99s-la-pieta/",
+      "source_name": "iGuzzini culture projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "ddfd319d5468c87092da",
+      "brand": "iGuzzini",
+      "title": "A new building for Hertihus Bülach, Switzerland",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.iguzzini.com/en/inspiration/hospitality--residential/a-new-building-for-hertihus/",
+      "source_name": "iGuzzini hospitality--residential projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery"
+    },
+    {
+      "id": "b964308e72af04772396",
+      "brand": "Zumtobel",
+      "title": "Whitecraig Primary School Whitecraig, Musselburgh, United Kingdom Education",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/white-craig-primary-school",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "4e8e7404182b9a01b37f",
+      "brand": "Zumtobel",
+      "title": "Weltmuseum Wien Vienna, Austria Art & Culture",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/welt-museum-wien",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "724128decea1595e1dda",
+      "brand": "Zumtobel",
+      "title": "Vatican Necropolis Rome, Italy Art & Culture",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/vatican-necropolis",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "72bd2ab5757097fc5491",
+      "brand": "Zumtobel",
+      "title": "SPAR Alberschwende Alberschwende, Austria Retail",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/spar-alberschwende",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "27c176d80d73835a4b1d",
+      "brand": "Zumtobel",
+      "title": "Porsche Spare Parts Center (TVZ) Wals-Siezenheim (Salzburg), Austria Logistics",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/porsche-parts-distribution-centre-tvz-",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "e4de5160e0e1ae09b841",
+      "brand": "Zumtobel",
+      "title": "Orelli Hall Zurich, Switzerland Education",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/orelli-saal",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "1be7713f385129248bcf",
+      "brand": "Zumtobel",
+      "title": "Lyde Green School Bristol, United Kingdom Education",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/lyde-green-school",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "9fca76afd192c0fefad4",
+      "brand": "Zumtobel",
+      "title": "Hundertwasser Forum Lindau on Lake Constance, Germany Art & Culture",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/hundertwasser-lindau",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "0aaedb668e53d327795c",
+      "brand": "Zumtobel",
+      "title": "Hadley Learning Community Secondary School Telford, United Kingdom Education",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/hadley-learning-community-secondary-school",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "UK mentioned",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "7d20d01677f762438d4e",
+      "brand": "Zumtobel",
+      "title": "FOUR Frankfurt Frankfurt am Main, Germany Art & Culture",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.zumtobel.co.uk/en-gb/cs/four-frankfurt",
+      "source_name": "Zumtobel case studies",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
       "id": "04f615613395b6fe14a4",
       "brand": "XAL",
       "title": "Leading Employer 2025",
@@ -164,7 +2980,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "7311cfd1afaba49d79d5",
@@ -185,7 +3001,623 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "c49d2a6ba79772e1d288",
+      "brand": "TRILUX",
+      "title": "VfL Wolfsburg",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/vfl-wolfsburg",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "cae71bc5a8edbf67d5d6",
+      "brand": "TRILUX",
+      "title": "Van Mossel One location, five applications",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/van-mossel-1",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "dc3b8c7a55c503bfb701",
+      "brand": "TRILUX",
+      "title": "University of Twente 4,000 luminaires replaced without bringing the campus to a standstill",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/university-of-twente",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "ec953642d51b4a8cbc93",
+      "brand": "TRILUX",
+      "title": "Stellantis Enhanced vehicle presentation through light",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/stellantis",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "b61e44c955048ba72799",
+      "brand": "TRILUX",
+      "title": "Novatec Leek",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/novatec-leek",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "35dfd1767540da4780ba",
+      "brand": "TRILUX",
+      "title": "Eurofins Analytico New Ultra-Modern Laboratory in Amersfoort",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/eurofins-analytico",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "732b0a067e1fb4ee2b68",
+      "brand": "TRILUX",
+      "title": "Douglas „House of Beauty“ Vienna",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/douglas-house-of-beauty",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "f762f39fbd6bdd218043",
+      "brand": "TRILUX",
+      "title": "Douglas Flagship Store",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/douglas-flagship-store",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "31421f72db260a67706a",
+      "brand": "TRILUX",
+      "title": "City of Buxtehude",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/city-of-buxtehude",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "81dc80268dc0565b0bb4",
+      "brand": "TRILUX",
+      "title": "Carport Rotterdam Carport Rotterdam with holistic lighting concept by TRILUX",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/carport-rotterdam-1",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "d503ff147e7f1a7c8f5d",
+      "brand": "TRILUX",
+      "title": "CHRIS sports AG New company headquarters in Eschlikon (Switzerland)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/chris-sports-ag",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "72196f481773a1ac1fdd",
+      "brand": "TRILUX",
+      "title": "Blättler Holzbau",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.trilux.com/gb/applications/references/blaettler-holzbau",
+      "source_name": "TRILUX project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "3c7846d37912fa0726d8",
+      "brand": "Fagerhult",
+      "title": "Smart Lighting at Humlegården Origo Creating inspiring workspaces for the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/origo/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "94b378abcd512492aa80",
+      "brand": "Fagerhult",
+      "title": "Smart Lighting at Humlegården Origo Creating inspiring workspaces for the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/origo/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "1245092a17dbaf7eaf2e",
+      "brand": "Fagerhult",
+      "title": "Slussen & Guldbron - Stockholm Putting the silver lining on a golden scene",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/slussen/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "26d99f989e259f78f5b5",
+      "brand": "Fagerhult",
+      "title": "Slussen & Guldbron - Stockholm Putting the silver lining on a golden scene",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/slussen/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "f9a4ce08bfdbdcc61127",
+      "brand": "Fagerhult",
+      "title": "Pelgulinna State Upper Secondary School Estonia’s largest wooden building - lights up the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/pelgulinna/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "c49a230feb44a07bae2c",
+      "brand": "Fagerhult",
+      "title": "Pelgulinna State Upper Secondary School Estonia’s largest wooden building - lights up the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/pelgulinna/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "7ae77ff248c77f51dd7d",
+      "brand": "Fagerhult",
+      "title": "Norwegian Property's Snarøyveien 30 Unique collaboration increases energy efficiency in Oslo office building",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/norwegian-property-snaroyveien-30/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "c06bad3eb554d8950235",
+      "brand": "Fagerhult",
+      "title": "Norwegian Property's Snarøyveien 30 Unique collaboration increases energy efficiency in Oslo office building",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/norwegian-property-snaroyveien-30/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "62f68165bf3c0d3d5181",
+      "brand": "Fagerhult",
+      "title": "Hufthamar ferry terminal Reducing energy consumption and light pollution in the Norwegian archipelago",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/hufthamar-ferry-terminal/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "29ecb35adf8e220c2032",
+      "brand": "Fagerhult",
+      "title": "Hufthamar ferry terminal Reducing energy consumption and light pollution in the Norwegian archipelago",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/hufthamar-ferry-terminal/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "18a45de9e4ecafb90d04",
+      "brand": "Fagerhult",
+      "title": "Habo Church - the wooden cathedral A unique historic environment – meeting the lighting of the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/habo-church/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "0cacbd9314dfe5fbb2b6",
+      "brand": "Fagerhult",
+      "title": "Habo Church - the wooden cathedral A unique historic environment – meeting the lighting of the future",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/habo-church/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "39e0053a80373ff20524",
+      "brand": "Fagerhult",
+      "title": "Fagerhult Production Office Forward-looking recycling",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/fagerhult-production-office/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "508222fe3afd0f46e97b",
+      "brand": "Fagerhult",
+      "title": "Fagerhult Production Office Forward-looking recycling",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/fagerhult-production-office/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "f5d2ae5f84a81966f725",
+      "brand": "Fagerhult",
+      "title": "BOL head office Smarter buildings for future business",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/en-GB/References/bol/",
+      "source_name": "Fagerhult UK project references",
+      "source_type": "official_website",
+      "scope": "Project portfolio; UK relevance requires evidence",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "7700b7c7d58ccb39ead8",
+      "brand": "Fagerhult",
+      "title": "BOL head office Smarter buildings for future business",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://www.fagerhult.com/references/bol/",
+      "source_name": "Fagerhult international project references",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "3114a11f382f38999a8c",
@@ -207,7 +3639,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "d0587d806f2dce0d6e01",
@@ -229,7 +3661,139 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "1f4b173f7890e3d7ecd7",
+      "brand": "Delta Light",
+      "title": "findOutMore about Studio 56 (BE)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/studio-56-be-003518",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "fd550c18358ceb6444f7",
+      "brand": "Delta Light",
+      "title": "findOutMore about SKY Office (BE)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/sky-office-be-003509",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "79b48814cadad4d5f49b",
+      "brand": "Delta Light",
+      "title": "findOutMore about Private Residence (CA)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/private-residence-ca-003510",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "d601a832937963dfea21",
+      "brand": "Delta Light",
+      "title": "findOutMore about Polaris Showroom (BG)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/polaris-showroom-bg-003517",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "48f5e5251114364595b0",
+      "brand": "Delta Light",
+      "title": "findOutMore about Notary Office (UA)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/notary-office-ua-003526",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
+    },
+    {
+      "id": "89a76ab7ba93835add5d",
+      "brand": "Delta Light",
+      "title": "findOutMore about Northbayshore Villa (USA)",
+      "summary": "",
+      "category": "Content",
+      "categories": [
+        "Content"
+      ],
+      "discovery_kind": "project_portfolio",
+      "source_url": "https://deltalight.com/en/projects/northbayshore-villa-usa-003528",
+      "source_name": "Delta Light projects",
+      "source_type": "official_website",
+      "scope": "Global project portfolio",
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "date_type": "first_seen",
+      "publication_date_source": null,
+      "review_status": "source_discovery",
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "4e5f32cd1efa21b84bda",
@@ -250,7 +3814,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "0a578bedc0320489527a",
@@ -271,7 +3835,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "e31a794bae91e01b0420",
@@ -292,7 +3856,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "ebfec0ae70abc6ebb01f",
@@ -313,7 +3877,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "dea6a2e061eb720ce309",
@@ -334,7 +3898,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "6dedd4150ef5cb3a60dc",
@@ -714,7 +4278,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "912f9e5df344d5044767",
@@ -735,7 +4299,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-008",
@@ -757,7 +4321,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "ecf83081b1fc839c877e",
@@ -778,7 +4342,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "7e53de4503eedbe9c432",
@@ -799,7 +4363,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "cdc55794f0b0df5a7870",
@@ -820,7 +4384,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "f567a6b7734c066642c0",
@@ -841,7 +4405,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "2fb1f5e8373790c5ff9e",
@@ -862,7 +4426,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "43ac71356a080f704679",
@@ -1030,7 +4594,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "c4c70f244a8f140177a6",
@@ -1050,7 +4614,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-009",
@@ -1072,7 +4636,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "e158f9e543fecd3a9150",
@@ -1092,7 +4656,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "d49589f5531586577e6c",
@@ -1112,7 +4676,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-011",
@@ -1134,7 +4698,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "49b5773f484424ad9e09",
@@ -1154,7 +4718,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-012",
@@ -1176,7 +4740,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-013",
@@ -1197,7 +4761,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "6f8ec69669b9cc0a311f",
@@ -1217,7 +4781,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
       "publication_date_source": "article_publication_meta"
     },
     {
@@ -1238,7 +4802,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "a5abfc4675508940e3d7",
@@ -1258,14 +4822,14 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
       "uk_evidence": {
         "quote": "We spoke with Professor Laura Ugolini , Director of the University of Wolverhampton’s Centre for the History of Retailing and Distribution (CHORD), to chart this history of retail stores and the role of lighting with in it",
         "place": "Wolverhampton",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.fagerhult.com/en-GB/news/2026/the-evolution-of-retail-experience-insights-from-professor-laura-ugolini/",
-        "checked_at": "2026-11-29T19:31:23.529334+00:00",
+        "checked_at": "2026-11-29T19:39:44.710958+00:00",
         "review_status": "automatically_extracted"
       }
     },
@@ -1309,14 +4873,14 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
       "uk_evidence": {
         "quote": "…-focused business towards a more specification-led, project-driven model – including creating a new London division focused on high-end residential developments",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.fagerhult.com/en-GB/news/2026/new-page/",
-        "checked_at": "2026-11-29T19:31:23.529334+00:00",
+        "checked_at": "2026-11-29T19:39:44.710958+00:00",
         "review_status": "automatically_extracted"
       }
     },
@@ -1402,7 +4966,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-004",
@@ -1423,7 +4987,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "editorial-003",
@@ -1445,7 +5009,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "7f60010e0b41fd14314a",
@@ -1466,7 +5030,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "cf01690160795e667ecc",
@@ -1486,7 +5050,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
       "publication_date_source": "publication_time_element"
     },
     {
@@ -1509,7 +5073,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "37c84011be96efff9d68",
@@ -1529,7 +5093,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00",
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00",
       "publication_date_source": "publication_time_element"
     },
     {
@@ -1552,7 +5116,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "c13ed8fecb1ea4140898",
@@ -1573,7 +5137,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     },
     {
       "id": "3537d117d16c61fb126b",
@@ -1594,7 +5158,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-11-29T19:31:23.529334+00:00"
+      "uk_context_checked_at": "2026-11-29T19:39:44.710958+00:00"
     }
   ]
 }

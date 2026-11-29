@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:31:17+00:00",
+  "generated_at": "2026-11-29T19:39:36+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -11,13 +11,13 @@
     },
     {
       "competitor": "Fagerhult",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 2
     },
     {
       "competitor": "Zumtobel",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 10
     },
     {
       "competitor": "XAL",
@@ -26,8 +26,8 @@
     },
     {
       "competitor": "TRILUX",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 3
     },
     {
       "competitor": "Delta Light",
@@ -36,10 +36,10 @@
     }
   ],
   "counts": {
-    "found": 4,
-    "added": 0,
+    "found": 19,
+    "added": 1,
     "retained": 55,
-    "failures": 3
+    "failures": 0
   },
   "records": [
     {
@@ -697,6 +697,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-27"
+    },
+    {
+      "id": "07e0de639cc508d2",
+      "competitor": "Zumtobel",
+      "headline": "Wesco Anixter on APAC Data Centre Growth, Infrastructure Challenges and Industry Collaboration - Data Centre Solutions",
+      "summary": "Wesco Anixter on APAC Data Centre Growth, Infrastructure Challenges and Industry Collaboration Data Centre Solutions",
+      "published_at": "2026-10-13",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR054QVAwMk5VY2QtRW00NWc4aWY4X2xURlJTTGZZakE0dG5zS1FydHZhR2hsNVMwS2R5bkI4ZVpYaElfOXY4RlRtS2VLeUtyckxYRzMyNEFfc3BpODJNX1lYdTlOOUpaWm9QM2hnMWY2T3ozMVAzNWdfWWtTVDQ2WmhOR2pRREMzRWFrSXlmRlh2WGJ2RXVTUDlPbUtXazVPV2tKZlhfSnJVcDhveXdEYVUycGthdHJWT19yQVNhZi04ZExRdHY5YlJGaUE1ZTg?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Partnerships",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-11-29"
     },
     {
       "id": "3912707f7875859b",
