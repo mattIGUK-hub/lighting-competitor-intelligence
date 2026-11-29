@@ -240,6 +240,66 @@
       ],
       "project_path": "^/en(?:-gb|-us)?/projects/[^/]+/?$",
       "scope": "Global project portfolio"
+    },
+    {
+      "brand": "ERCO",
+      "name": "ERCO UK marketing and educational assets",
+      "url": "https://www.erco.com/gb/erco-united-kingdom/",
+      "domain": "erco.com",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": true
+    },
+    {
+      "brand": "Fagerhult",
+      "name": "Fagerhult UK webinars and events",
+      "url": "https://www.fagerhult.com/en-GB/webinar-and-events/",
+      "domain": "fagerhult.com",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": true
+    },
+    {
+      "brand": "Zumtobel",
+      "name": "Zumtobel Partner Hub resources",
+      "url": "https://www.zumtobel.co.uk/en-gb/services/partnerhub",
+      "domain": "zumtobel.co.uk",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": true
+    },
+    {
+      "brand": "TRILUX",
+      "name": "TRILUX UK catalogues",
+      "url": "https://www.trilux.com/gb/service/downloads/catalogues/",
+      "domain": "trilux.com",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": false
+    },
+    {
+      "brand": "XAL",
+      "name": "XAL publications and downloads",
+      "url": "https://www.xal.com/en/services/downloads",
+      "domain": "xal.com",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": false
+    },
+    {
+      "brand": "iGuzzini",
+      "name": "iGuzzini publications and downloads",
+      "url": "https://www.iguzzini.com/en/about-us/downloads/",
+      "domain": "iguzzini.com",
+      "paths": [],
+      "scope": "Asset leads only; geography and publication date require verification",
+      "asset_only": true,
+      "asset_uk_focus": false
     }
   ]
 }

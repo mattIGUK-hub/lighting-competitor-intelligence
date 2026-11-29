@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
 from uk_context import fetch_article_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
+from asset_discovery import discover_assets
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "marketing-activity.json"
@@ -217,7 +218,11 @@ def fetch_source(source, day):
             if "html" not in ctype:
                 raise ValueError("Expected an HTML listing")
             raw = response.read(1_200_000)
-        discovered = extract(raw.decode("utf-8", "replace"), source, day)
+        page = raw.decode("utf-8", "replace")
+        parser = Links()
+        parser.feed(page)
+        candidates = discover_assets(parser.links, source, day)
+        discovered = [] if source.get("asset_only") else extract(page, source, day)
         if source.get("project_path"):
             # Prioritise explicitly UK-labelled candidates within the bounded scan.
             # This changes inspection priority only, not eligibility.
@@ -226,6 +231,8 @@ def fetch_source(source, day):
             "brand": source["brand"], "name": source["name"],
             "url": source["url"], "status": "ok",
             "items_found": len(discovered),
+            "asset_candidates_found": len(candidates),
+            "_asset_candidates": candidates[:85],
         }
     except Exception as exc:
         return source, [], {
@@ -239,9 +246,12 @@ def main():
     day = datetime.now(timezone.utc).date().isoformat()
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
     old = {}
+    previous_assets = {}
     if OUT.exists():
         try:
-            old = {r["id"]: r for r in json.loads(OUT.read_text(encoding="utf-8")).get("records", [])}
+            previous_payload = json.loads(OUT.read_text(encoding="utf-8"))
+            old = {r["id"]: r for r in previous_payload.get("records", [])}
+            previous_assets = {r["id"]: r for r in previous_payload.get("asset_candidates", [])}
         except (ValueError, KeyError):
             old = {}
     status = []
@@ -250,6 +260,8 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(lambda src: fetch_source(src, day), sources))
     for src, discovered, health in results:
+        for candidate in health.pop("_asset_candidates", []):
+            previous_assets.setdefault(candidate["id"], candidate)
         status.append(health)
         counts["checked_sources" if health["status"] == "ok" else "unavailable_sources"] += 1
         for item in discovered:
@@ -341,6 +353,10 @@ def main():
         "counts": {**counts, **reviewed, "total_retained": len(kept)},
         "source_status": status,
         "records": kept,
+        # Discovery leads never enter the scoring records by discovery alone.
+        "asset_candidates": sorted(
+            (r for r in previous_assets.values() if retain_record(r, cutoff)),
+            key=lambda r: (r["first_seen"], r["brand"], r["title"]), reverse=True),
     }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
