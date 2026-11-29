@@ -1,7 +1,7 @@
 """Conservative publication metadata extraction; never infer a date from discovery."""
 import json
 import re
-from datetime import date, datetime
+from datetime import date
 from html.parser import HTMLParser
 
 RETENTION_DAYS = 400

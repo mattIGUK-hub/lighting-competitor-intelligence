@@ -261,12 +261,8 @@ def main():
     selected = []
     for brand in sorted(allowed_domains):
         brand_rows = [row for row in kept if row["brand"] == brand]
-        # Prefer more recent published articles; first-seen dates don't imply recency.
-        brand_rows.sort(key=lambda row: (
-            not bool(row.get("uk_context_checked_at")),
-            # Prefer never-checked rows, then the least recently checked rows.
-            str(row.get("uk_context_checked_at") or "")
-        ))
+        # Rotate the bounded sample so older discoveries are not starved.
+        # Empty timestamps (never checked) sort before previous checks.
         brand_rows.sort(key=lambda row: str(row.get("uk_context_checked_at") or ""))
         selected.extend(brand_rows[:18])
     reviewed = {"articles_checked": 0, "uk_context_found": 0,
