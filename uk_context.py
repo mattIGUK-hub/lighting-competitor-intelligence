@@ -12,6 +12,7 @@ from html import unescape
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from monitoring_dates import publication_metadata
+from project_years import capture_project_year
 
 UK_PLACE = re.compile(
     r"\b(?:U\.K\.|UK|United Kingdom|Great Britain|Britain|British|"
@@ -233,6 +234,8 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
                 return None,"not_html"
             raw=response.read(700000)
         page = raw.decode("utf-8", "replace")
+        if record.get("discovery_kind") == "project_portfolio" or "Content" in record.get("categories", []):
+            capture_project_year(record, page)
         day, date_source = publication_metadata(page)
         if day:
             existing = record.get("published_at")
