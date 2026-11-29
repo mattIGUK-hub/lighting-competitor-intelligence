@@ -13,10 +13,17 @@ OUT = Path(__file__).resolve().parent / "docs" / "social-discovery.json"
 BRANDS = ("iGuzzini", "ERCO", "Fagerhult", "Zumtobel", "XAL", "TRILUX", "Delta Light")
 RETENTION_DAYS = 400
 QUERIES = (
-    '{brand} lighting LinkedIn UK United Kingdom recent posts about projects, events, products, design or sustainability',
+    '{brand} LinkedIn UK London lighting project case study',
+    '{brand} LinkedIn United Kingdom lighting events exhibition showroom',
+    '{brand} LinkedIn UK British lighting design news sustainability',
 )
-DAILY_LIMIT = len(BRANDS) * len(QUERIES)
-MONTHLY_LIMIT = min(1000, DAILY_LIMIT * 31)
+MONTHLY_LIMIT = 1000
+
+def searches_per_brand(brand_count):
+    """Equal daily coverage sized for a 31-day month."""
+    return min(len(QUERIES), MONTHLY_LIMIT // (31 * brand_count)) if brand_count > 0 else 0
+
+DAILY_LIMIT = len(BRANDS) * searches_per_brand(len(BRANDS))
 ALLOWED = re.compile(r"^/(?:posts/[^/]+|feed/update/urn:li:activity:\d+|pulse/[^/]+)/?$", re.I)
 ACTIVITY = re.compile(r"(?:activity[-:])(\d{16,22})(?:[-/]|$)", re.I)
 
@@ -104,6 +111,9 @@ def main():
     if ledger.get(day, 0) > 0:
         print("Social discovery already attempted today; retaining previous results.")
         return
+    if not DAILY_LIMIT:
+        persist("brand_capacity_exceeded")
+        return
     if sum(n for d,n in ledger.items() if d.startswith(month)) + DAILY_LIMIT > MONTHLY_LIMIT:
         persist("monthly_budget_reached")
         return
@@ -111,12 +121,17 @@ def main():
     # The workflow persists the ledger after collection.
     ledger[day] = DAILY_LIMIT
     persist("started")
+    # Rotate topic coverage when the budget requires fewer than three searches.
+    # Every brand receives the same topics and search count each day.
+    count = searches_per_brand(len(BRANDS))
+    offset = (now.date().toordinal() * count) % len(QUERIES)
+    daily_queries = tuple(QUERIES[(offset + i) % len(QUERIES)] for i in range(count))
     stop = False
     for brand in BRANDS:
         found = 0
         attempted = 0
         state = "ok"
-        for template in QUERIES:
+        for template in daily_queries:
             if stop:
                 state = "not_checked"
                 break

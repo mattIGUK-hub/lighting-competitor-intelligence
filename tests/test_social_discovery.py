@@ -1,12 +1,14 @@
 import unittest
-from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES
+from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES, searches_per_brand
 class SocialDiscoveryTests(unittest.TestCase):
     def test_budget(self):
-        self.assertEqual(len(QUERIES), 1)
-        self.assertEqual(len(BRANDS)*len(QUERIES),DAILY_LIMIT)
-        self.assertEqual(DAILY_LIMIT, len(BRANDS))
-        self.assertEqual(MONTHLY_LIMIT, min(1000, len(BRANDS)*31))
+        self.assertEqual(len(QUERIES), 3)
+        self.assertEqual(MONTHLY_LIMIT, 1000)
+        self.assertEqual(DAILY_LIMIT, len(BRANDS)*searches_per_brand(len(BRANDS)))
         self.assertLessEqual(DAILY_LIMIT*31,MONTHLY_LIMIT)
+        for count, expected in ((7,3),(10,3),(11,2),(16,2),(17,1),(32,1),(33,0),(0,0)):
+            self.assertEqual(searches_per_brand(count),expected)
+            self.assertLessEqual(count*expected*31,MONTHLY_LIMIT)
     def test_post_identity(self):
         a=candidate("ERCO","https://uk.linkedin.com/posts/erco_lighting-activity-1234567890123456789-abc?trk=foo","2026-11-29")
         b=candidate("ERCO","https://www.linkedin.com/feed/update/urn:li:activity:1234567890123456789/","2026-11-30")
