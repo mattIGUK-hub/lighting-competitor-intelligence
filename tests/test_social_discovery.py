@@ -1,5 +1,5 @@
 import unittest
-from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES, searches_per_brand, publisher_matches, ACCOUNTS
+from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES, searches_per_brand, publisher_matches, ACCOUNTS, date_estimate
 class SocialDiscoveryTests(unittest.TestCase):
     def test_budget(self):
         self.assertEqual(len(QUERIES), 3)
@@ -28,3 +28,14 @@ class SocialDiscoveryTests(unittest.TestCase):
                     "https://www.linkedin.com/pulse/erco-lighting"):
             self.assertIsNone(candidate("ERCO", url, "2026-11-29"))
         self.assertIsNone(candidate("Zumtobel", "https://www.linkedin.com/posts/thorn-lighting_zumtobel-activity-1234567890123456789-abc", "2026-11-29"))
+
+    def test_date_estimate(self):
+        url = "https://www.linkedin.com/posts/xal_xal-24-news-activity-7175874452373561344-gY4y"
+        self.assertEqual(date_estimate(url, "2026-11-29"), "2024-03-19T15:23:10.746+00:00")
+        self.assertIsNone(date_estimate(url, "2024-03-18"))
+        self.assertIsNone(date_estimate("https://www.linkedin.com/posts/xal_test-activity-123-abc", "2026-11-29"))
+        row = candidate("XAL", url, "2026-11-29")
+        self.assertFalse(row["date_verified"])
+        self.assertIsNone(row["published_at"])
+        self.assertEqual(row["first_seen"], "2026-11-29")
+        self.assertEqual(row["date_method"], "linkedin_activity_id_undocumented")
