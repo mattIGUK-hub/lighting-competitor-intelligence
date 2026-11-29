@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from social_uk_screen import screen_uk
 
 OUT = Path(__file__).resolve().parent / "docs" / "social-discovery.json"
 # Company account slugs verified against public LinkedIn company pages.
@@ -147,6 +148,8 @@ def main():
             continue
         row["publisher_check"] = "official_account_url_prefix_match"
         row["publisher_account"] = ACCOUNTS[row["brand"]]
+        if "uk_screen_status" not in row:
+            row.update(screen_uk())
         records[row["id"]] = annotate_date(row, day)
     ledger = {d: int(n) for d,n in payload.get("search_attempts_by_day", {}).items() if d >= cutoff}
     health = []
@@ -160,6 +163,7 @@ def main():
               "total_retained": len(records),
               "publisher_filter": "exact_company_post_slug",
               "date_estimation_version": 1,
+              "uk_screen_version": 1,
               "prior_candidates_excluded_this_run": excluded})
     if not key:
         persist("missing_secret")
@@ -168,7 +172,7 @@ def main():
     # Do not repeat a daily search batch on pushes or reruns.
     if ledger.get(day, 0) > 0:
         # Apply the new filter to existing candidates without spending credits.
-        if excluded or payload.get("publisher_filter") != "exact_company_post_slug" or payload.get("date_estimation_version") != 1:
+        if excluded or payload.get("publisher_filter") != "exact_company_post_slug" or payload.get("date_estimation_version") != 1 or payload.get("uk_screen_version") != 1:
             payload.update({
                 "candidates": sorted(records.values(), key=lambda r:(r["first_seen"],r["id"]), reverse=True),
                 "total_retained": len(records),
@@ -176,6 +180,7 @@ def main():
                 "prior_candidates_excluded_this_run": excluded,
                 "publisher_filter_applied_at": now.isoformat(),
                 "date_estimation_version": 1,
+                "uk_screen_version": 1,
             })
             save(payload)
         print("Social discovery already attempted today; retaining filtered previous results.")
@@ -214,9 +219,14 @@ def main():
                     item = candidate(brand, row.get("url"), day)
                     if not item:
                         rejected += 1
-                    if item and item["id"] not in records:
-                        records[item["id"]] = item
-                        found += 1
+                    if item:
+                        item.update(screen_uk(row.get("title"), row.get("content")))
+                        previous = records.get(item["id"])
+                        if previous is None:
+                            records[item["id"]] = item
+                            found += 1
+                        elif item["uk_screen_status"] == "possible_uk_activity" or previous.get("uk_screen_status") == "no_excerpt":
+                            previous.update({k:v for k,v in item.items() if k.startswith("uk_")})
             except HTTPError as exc:
                 state = "http_"+str(exc.code)
                 if exc.code in (401,403,429,432,433):
