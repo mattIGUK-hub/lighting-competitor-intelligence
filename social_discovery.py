@@ -10,12 +10,18 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 OUT = Path(__file__).resolve().parent / "docs" / "social-discovery.json"
-BRANDS = ("iGuzzini", "ERCO", "Fagerhult", "Zumtobel", "XAL", "TRILUX", "Delta Light")
+# Company account slugs verified against public LinkedIn company pages.
+ACCOUNTS = {
+    "iGuzzini": "iguzzini", "ERCO": "erco", "Fagerhult": "fagerhult",
+    "Zumtobel": "zumtobel-lighting", "XAL": "xal", "TRILUX": "trilux",
+    "Delta Light": "delta-light",
+}
+BRANDS = tuple(ACCOUNTS)
 RETENTION_DAYS = 400
 QUERIES = (
-    '{brand} LinkedIn UK London lighting project case study',
-    '{brand} LinkedIn United Kingdom lighting events exhibition showroom',
-    '{brand} LinkedIn UK British lighting design news sustainability',
+    'site:linkedin.com/posts/{account}_ "{brand}" UK London lighting project case study',
+    'site:linkedin.com/posts/{account}_ "{brand}" United Kingdom lighting events exhibition showroom',
+    'site:linkedin.com/posts/{account}_ "{brand}" UK British lighting design news sustainability',
 )
 MONTHLY_LIMIT = 1000
 
@@ -44,9 +50,23 @@ def canonical_post(value):
     except ValueError:
         return None
 
+def publisher_matches(brand, url):
+    """Exact public post author slug; a brand mention is not authorship.
+
+    Generic activity URLs and Pulse articles lack an unambiguous author
+    prefix and remain outside this narrowly scoped pilot.
+    """
+    account = ACCOUNTS.get(brand)
+    normalized = canonical_post(url)
+    if not account or not normalized:
+        return False
+    path = urlsplit(normalized).path
+    match = re.fullmatch(r"/posts/([^_]+)_.+", path, re.I)
+    return bool(match and match.group(1).casefold() == account.casefold())
+
 def candidate(brand, url, day):
     normalized = canonical_post(url)
-    if not normalized:
+    if not normalized or not publisher_matches(brand, normalized):
         return None
     activity = ACTIVITY.search(normalized)
     identity = activity.group(1) if activity else normalized
@@ -58,6 +78,8 @@ def candidate(brand, url, day):
         "first_seen": day,
         "published_at": None,
         "review_status": "unverified_social_candidate",
+        "publisher_check": "official_account_url_prefix_match",
+        "publisher_account": ACCOUNTS[brand],
         "discovery_method": "public_search",
     }
 
@@ -92,7 +114,17 @@ def main():
     month = day[:7]
     cutoff = (now.date()-timedelta(days=RETENTION_DAYS)).isoformat()
     payload = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    records = {r["id"]: r for r in payload.get("candidates", []) if r.get("first_seen", "") >= cutoff}
+    records = {}
+    excluded = 0
+    for row in payload.get("candidates", []):
+        if row.get("first_seen", "") < cutoff:
+            continue
+        if not publisher_matches(row.get("brand"), row.get("source_url")):
+            excluded += 1
+            continue
+        row["publisher_check"] = "official_account_url_prefix_match"
+        row["publisher_account"] = ACCOUNTS[row["brand"]]
+        records[row["id"]] = row
     ledger = {d: int(n) for d,n in payload.get("search_attempts_by_day", {}).items() if d >= cutoff}
     health = []
     key = os.environ.get("TAVILY_API_KEY", "").strip()
@@ -102,14 +134,26 @@ def main():
               "search_attempts_by_day": ledger, "daily_limit": DAILY_LIMIT,
               "monthly_limit": MONTHLY_LIMIT, "source_status": health,
               "candidates": sorted(records.values(), key=lambda r:(r["first_seen"],r["id"]), reverse=True),
-              "total_retained": len(records)})
+              "total_retained": len(records),
+              "publisher_filter": "exact_company_post_slug",
+              "prior_candidates_excluded_this_run": excluded})
     if not key:
         persist("missing_secret")
         print("Social discovery skipped: secret unavailable.")
         return
     # Do not repeat a daily search batch on pushes or reruns.
     if ledger.get(day, 0) > 0:
-        print("Social discovery already attempted today; retaining previous results.")
+        # Apply the new filter to existing candidates without spending credits.
+        if excluded or payload.get("publisher_filter") != "exact_company_post_slug":
+            payload.update({
+                "candidates": sorted(records.values(), key=lambda r:(r["first_seen"],r["id"]), reverse=True),
+                "total_retained": len(records),
+                "publisher_filter": "exact_company_post_slug",
+                "prior_candidates_excluded_this_run": excluded,
+                "publisher_filter_applied_at": now.isoformat(),
+            })
+            save(payload)
+        print("Social discovery already attempted today; retaining filtered previous results.")
         return
     if not DAILY_LIMIT:
         persist("brand_capacity_exceeded")
@@ -130,6 +174,7 @@ def main():
     for brand in BRANDS:
         found = 0
         attempted = 0
+        rejected = 0
         state = "ok"
         for template in daily_queries:
             if stop:
@@ -137,11 +182,13 @@ def main():
                 break
             attempted += 1
             try:
-                rows = search(key, template.format(brand=brand))
+                rows = search(key, template.format(brand=brand, account=ACCOUNTS[brand]))
                 for row in rows:
                     if not isinstance(row, dict):
                         continue
                     item = candidate(brand, row.get("url"), day)
+                    if not item:
+                        rejected += 1
                     if item and item["id"] not in records:
                         records[item["id"]] = item
                         found += 1
@@ -153,7 +200,7 @@ def main():
             except (URLError, TimeoutError, ValueError, OSError):
                 state = "request_error"
             # No provider responses, snippets, credentials or headers are logged.
-        health.append({"brand":brand,"status":state,"searches_attempted":attempted,"new_candidates":found})
+        health.append({"brand":brand,"status":state,"searches_attempted":attempted,"new_candidates":found,"rejected_results":rejected})
     persist("partial" if any(h["status"]!="ok" for h in health) else "ok")
     print("Social discovery finished. Retained public URL candidates:", len(records))
 
