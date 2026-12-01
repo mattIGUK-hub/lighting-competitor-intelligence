@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:57:58.590249+00:00",
+  "generated_at": "2026-12-01T09:58:35.012823+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
     "2026-11-29": 21,
-    "2026-11-30": 21
+    "2026-11-30": 21,
+    "2026-12-01": 21
   },
   "daily_limit": 21,
   "monthly_limit": 1000,
@@ -14,8 +15,8 @@
       "brand": "iGuzzini",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 18
+      "new_candidates": 1,
+      "rejected_results": 12
     },
     {
       "brand": "ERCO",
@@ -29,38 +30,57 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 28
+      "rejected_results": 17
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 1,
-      "rejected_results": 22
+      "new_candidates": 0,
+      "rejected_results": 17
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 19
+      "rejected_results": 20
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 22
+      "rejected_results": 24
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 29
+      "rejected_results": 27
     }
   ],
   "candidates": [
+    {
+      "id": "dd79ab06e426e6c2cec8ecc3",
+      "brand": "iGuzzini",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/iguzzini_iguzzini-lightthatmoves-epbd-activity-7530671236511580162-Oh-j",
+      "first_seen": "2026-12-01",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "iguzzini",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-11-23T16:38:55.890+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "c887de3d4271acac29080788",
       "brand": "Zumtobel",
@@ -151,7 +171,7 @@
       "estimated_created_at": "2026-03-12T08:00:48.089+00:00",
       "date_method": "linkedin_activity_id_undocumented",
       "date_verified": false,
-      "uk_screen_status": "no_excerpt",
+      "uk_screen_status": "no_clear_uk_context",
       "uk_location_terms": [],
       "uk_activity_terms": [],
       "uk_relevance_verified": false
@@ -170,13 +190,13 @@
       "estimated_created_at": "2026-01-20T08:16:15.117+00:00",
       "date_method": "linkedin_activity_id_undocumented",
       "date_verified": false,
-      "uk_screen_status": "no_excerpt",
+      "uk_screen_status": "no_clear_uk_context",
       "uk_location_terms": [],
       "uk_activity_terms": [],
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 6,
+  "total_retained": 7,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
