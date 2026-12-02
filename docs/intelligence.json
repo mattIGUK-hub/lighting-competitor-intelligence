@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:58:04+00:00",
+  "generated_at": "2026-12-02T09:46:23+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -17,7 +17,7 @@
     {
       "competitor": "Zumtobel",
       "status": "ok",
-      "items_discovered": 10
+      "items_discovered": 9
     },
     {
       "competitor": "XAL",
@@ -32,12 +32,12 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 2
     }
   ],
   "counts": {
-    "found": 20,
-    "added": 0,
+    "found": 18,
+    "added": 2,
     "retained": 57,
     "failures": 0
   },
@@ -73,6 +73,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-29"
+    },
+    {
+      "id": "c83648ce903f935d",
+      "competitor": "Zumtobel",
+      "headline": "The investment driving data centre expansion - Data Centre Solutions",
+      "summary": "The investment driving data centre expansion Data Centre Solutions",
+      "published_at": "2026-11-27",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWJRLUNKUTktVDBBRDhWSFoyVlRib2Q4Rmxzd25IeWk5S0FGN2I5RHR5YjVuVmFERDVJNVdrZnhwUnYtRlk4TDllTDRRT0lDNlNCQ3VlWDV4QmRvYTBnbWg3cDJUN21GdFByZ013VHFSbUl5Yy1hUXZOdnpFNUxNTV9xbWdkNzBkcFBqS2RXQm9GNnBjUGM3d2NmMA?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-02"
     },
     {
       "id": "2a4cda8ec77d048a",
@@ -505,6 +521,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-28"
+    },
+    {
+      "id": "9ca30b62fa314888",
+      "competitor": "Zumtobel",
+      "headline": "Smart Lighting Market Size, Forecasts Report 2026-2035 - Global Market Insights Inc.",
+      "summary": "Smart Lighting Market Size, Forecasts Report 2026-2035 Global Market Insights Inc.",
+      "published_at": "2026-11-10",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Vd2FoMnNzbFl1VHBpZjJPelhvTWctNmJkT0Vucy1zQ2Y0TXE5UW1pejFvR0RiRXhEakZrdmppczNEV0xDUWRLc3BIdmNiRThJZjFUaS1LNFItTXJjel9ES3pTQ0V6Q2l3Zy1xX1hBR2FfS09Q?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-02"
     },
     {
       "id": "6edfd982588e035b",
