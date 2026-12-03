@@ -24,6 +24,36 @@ QUERIES = (
     'site:linkedin.com/posts/{account}_ "{brand}" United Kingdom lighting events exhibition showroom',
     'site:linkedin.com/posts/{account}_ "{brand}" UK British lighting design news sustainability',
 )
+COMPANY_QUERY = 'site:linkedin.com/company/{account} "{brand}" UK projects events exhibitions updates'
+PILOT_START = "2026-12-04"
+PILOT_END = "2026-12-07"
+
+def company_page_screen(brand, row):
+    """Record a page-level observation only, without retaining excerpts."""
+    url = row.get("url")
+    if not isinstance(url, str):
+        return None
+    try:
+        page = urlsplit(url)
+        host = page.hostname or ""
+        if (page.scheme != "https" or not (host == "linkedin.com" or host.endswith(".linkedin.com"))
+                or page.username or page.password or page.port not in (None, 443)):
+            return None
+    except ValueError:
+        return None
+    path = page.path.lower().rstrip("/")
+    account_path = "/company/" + ACCOUNTS[brand]
+    if path not in (account_path, account_path + "/posts"):
+        return None
+    content = row.get("content")
+    screen = screen_uk(content=content)
+    # Use the known recap as a benchmark after retrieval, never as a search term.
+    recap_match = (brand == "iGuzzini" and isinstance(content, str)
+                   and bool(re.search(r"wrap on LiGHT26", content, re.I))
+                   and "business design centre" in content.lower())
+    return {"source_url": "https://www.linkedin.com" + path,
+            "recap_benchmark_match": recap_match, **screen}
+
 MONTHLY_LIMIT = 1000
 
 def searches_per_brand(brand_count):
@@ -200,11 +230,16 @@ def main():
     count = searches_per_brand(len(BRANDS))
     offset = (now.date().toordinal() * count) % len(QUERIES)
     daily_queries = tuple(QUERIES[(offset + i) % len(QUERIES)] for i in range(count))
+    pilot = PILOT_START <= day <= PILOT_END
+    if pilot:
+        daily_queries = (*daily_queries[:-1], COMPANY_QUERY)
     stop = False
     for brand in BRANDS:
         found = 0
         attempted = 0
         rejected = 0
+        page_checks = []
+        posts_by_route = {"company_page": set(), "direct_post": set()}
         state = "ok"
         for template in daily_queries:
             if stop:
@@ -216,10 +251,17 @@ def main():
                 for row in rows:
                     if not isinstance(row, dict):
                         continue
+                    if template == COMPANY_QUERY:
+                        observation = company_page_screen(brand, row)
+                        if observation is not None:
+                            page_checks.append(observation)
+                            continue
                     item = candidate(brand, row.get("url"), day)
                     if not item:
                         rejected += 1
                     if item:
+                        route = "company_page" if template == COMPANY_QUERY else "direct_post"
+                        posts_by_route[route].add(item["id"])
                         item.update(screen_uk(row.get("title"), row.get("content")))
                         previous = records.get(item["id"])
                         if previous is None:
@@ -236,6 +278,11 @@ def main():
                 state = "request_error"
             # No provider responses, snippets, credentials or headers are logged.
         health.append({"brand":brand,"status":state,"searches_attempted":attempted,"new_candidates":found,"rejected_results":rejected})
+        if pilot:
+            health[-1]["company_page_observations"] = page_checks
+            health[-1]["post_ids_by_search_route"] = {
+                route: sorted(ids) for route, ids in posts_by_route.items()
+            }
     persist("partial" if any(h["status"]!="ok" for h in health) else "ok")
     print("Social discovery finished. Retained public URL candidates:", len(records))
 
