@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:46:23+00:00",
+  "generated_at": "2026-12-03T09:57:28+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,12 +12,12 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 4
     },
     {
       "competitor": "Zumtobel",
       "status": "ok",
-      "items_discovered": 9
+      "items_discovered": 10
     },
     {
       "competitor": "XAL",
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 2
     },
     {
       "competitor": "Delta Light",
@@ -36,12 +36,44 @@
     }
   ],
   "counts": {
-    "found": 18,
-    "added": 2,
-    "retained": 57,
+    "found": 19,
+    "added": 3,
+    "retained": 59,
     "failures": 0
   },
   "records": [
+    {
+      "id": "bea20fddc90e9c67",
+      "competitor": "Zumtobel",
+      "headline": "Lighting manufacturer Zumtobel H1 profit falls on higher material costs - TradingView",
+      "summary": "Lighting manufacturer Zumtobel H1 profit falls on higher material costs TradingView",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLU85d0FaNTIzYTk3eWFKNV9tU0VQUldKZDVLdkpGdDRKV0VSeDl5eHZiS0pSal9jQkVTcTE3aXBOdXBCU3BpUjN5aFN5OEVhenRkU25CZUpwcXRxTFZFdG1QUEtUdkYyUUZpbFo4UEJBODdvYy1HemdmVXFiaG5iRW9sVlZwVU1oYlNwWXdVa3VBdnpQTFE0WTVwQVBwYmNBT2ctbURNczdScS1NcVI3UEJ5NndGNi1oYXlFUWZORWZlcl9jMWxMc2E5d3ZVY0ZKSElWWUtaREQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-03"
+    },
+    {
+      "id": "6ac84252a454adc9",
+      "competitor": "Zumtobel",
+      "headline": "ZAG: Lower revenue and material-cost pressure cut H1 adjusted EBIT; FY margin guidance is 3–5% - TradingView",
+      "summary": "ZAG: Lower revenue and material-cost pressure cut H1 adjusted EBIT; FY margin guidance is 3–5% TradingView",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmdPMTdxQ1J5a3FXcGdCWGpTVXFrczlvbW9iQnh5ZU42LWM2ZFdiUzRiSVNwbTZmT2dNWDhQV2MwaW85UWJLS0daUE01elBOX2pTUm5pdnVESmQzUnlzTVdRbE5ubXR4UEFSSERmbC1qb0NwdUpsdU1VMncyMGQ3U2g2ZnB1NFU3ZEFZSGdrNmNjR1hHem81VWQ4V3dlY2J3cFQ5djhSd0RfUDI4RzFrTHU5aGJIeFdsTGxWck9oSUcxMnIweTVTLXBwQW1IRnA5bTZXazV4LXFZZWxPYmUyVHgtcU9JLWhqaU1PMGlIeTVLa1JwVEtwS1dvWmRPQk9vWUp6cQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Business",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-03"
+    },
     {
       "id": "4695e6b8ff3ac8b1",
       "competitor": "Zumtobel",
@@ -617,6 +649,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-15"
+    },
+    {
+      "id": "e170fc3ecc3fa738",
+      "competitor": "Fagerhult",
+      "headline": "Honorary Doctors 2025 - Jönköping University",
+      "summary": "Honorary Doctors 2025 Jönköping University",
+      "published_at": "2026-11-06",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUdlekhKcTdFYVMwNHdLdFM1RkJZdkVsOXZfU1MxX1VubmtHZDZzOXZSUGw5Rkt3Y1k4cS1vMUtjYWhxbU9XVUtKR2lmZE9QdG02TFV5TGUydmwxVzFNdkNFaUhKQkd0Q2hvSEM2Y1BPVGxaeFA0S1dhbnJIOWpkOUtiZmxmckxhaHFRNExBRTUtRm43THVoZlZJRnB4eVkwZ1RkckRtUk8?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Projects",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-03"
     },
     {
       "id": "3682fb5e25e37087",
