@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T09:57:28+00:00",
+  "generated_at": "2026-12-03T23:13:39+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -32,13 +32,13 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 3
     }
   ],
   "counts": {
-    "found": 19,
+    "found": 20,
     "added": 3,
-    "retained": 59,
+    "retained": 62,
     "failures": 0
   },
   "records": [
@@ -68,6 +68,54 @@
       "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmdPMTdxQ1J5a3FXcGdCWGpTVXFrczlvbW9iQnh5ZU42LWM2ZFdiUzRiSVNwbTZmT2dNWDhQV2MwaW85UWJLS0daUE01elBOX2pTUm5pdnVESmQzUnlzTVdRbE5ubXR4UEFSSERmbC1qb0NwdUpsdU1VMncyMGQ3U2g2ZnB1NFU3ZEFZSGdrNmNjR1hHem81VWQ4V3dlY2J3cFQ5djhSd0RfUDI4RzFrTHU5aGJIeFdsTGxWck9oSUcxMnIweTVTLXBwQW1IRnA5bTZXazV4LXFZZWxPYmUyVHgtcU9JLWhqaU1PMGlIeTVLa1JwVEtwS1dvWmRPQk9vWUp6cQ?oc=5",
       "source_name": "Google News RSS: Zumtobel",
       "category": "Business",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-03"
+    },
+    {
+      "id": "0eec199adfe6d666",
+      "competitor": "Zumtobel",
+      "headline": "Zumtobel Group profits fall as lighting market remains under pressure - InteriorDaily",
+      "summary": "Zumtobel Group profits fall as lighting market remains under pressure InteriorDaily",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd255OHZOQnVjaUUxZENJc2hEUUVJc2V2RVIxWUhMemVBeDBtVjdNUzJQTDJUS2M4MGhPWE9BeVBQYWZIWWh6LTEtalJEQTE5WnR0MHQ2cWtCaEl0QUozTzJZcXNnUlZMOVBFRURuRmZwSFJqc0hiR2pOanRYdW5xR1N5bG02a0QydHUwYWdaYUY0blpzODBMMHhObkNpSzY5SDdYRWNIT2xWSUpGUlJiSWNrdG9TRVE?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-03"
+    },
+    {
+      "id": "612c9d15d8d9eef6",
+      "competitor": "Zumtobel",
+      "headline": "Zumtobel’s New CEO Inherits a Profit Problem - Inside Lighting",
+      "summary": "Zumtobel’s New CEO Inherits a Profit Problem Inside Lighting",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZExmTXAwOUFXRzdnTmJVdGc0LWtlR25XMWhTb3V1QWNOM0ctU3pwQ1oxZE92OEpONlFGTk9RLU1kXzI4VkJUWTBfNVBKSEs3ejhJYUVrMmdoSFdWNmlqRWFrQUkxUUZoQk51Z0M4TmcyaThPSWNaYUtuWkx5QnJMNQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-03"
+    },
+    {
+      "id": "df3fc10bfedb53b8",
+      "competitor": "Delta Light",
+      "headline": "Meet the Winners of ArchDaily’s Top Brands by Architects 2026 - ArchDaily",
+      "summary": "Meet the Winners of ArchDaily’s Top Brands by Architects 2026 ArchDaily",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDVIRmhuaV9mSVN1eG94SDhLVUVXdlJzSWtYTjFwZTRsQjlLV1NDb1pmSy1PVU5YT3Z3LWNocDN5YnVmQlBvWG1uWTVRcUNsNm9XTG92SDRJVG5KZ0daaWVua3FMcGg3YWdyOU1kV1pCYlhTdHducGxIeEJTVnBYQVhVRm04akZlNXhqU2lITV9paE9yM2ZjOEl3?oc=5",
+      "source_name": "Google News RSS: Delta Light",
+      "category": "Other",
       "geography": "Unconfirmed",
       "origin": "automated_discovery",
       "verification": "needs_review",

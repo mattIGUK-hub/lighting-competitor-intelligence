@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T09:58:09.109883+00:00",
+  "generated_at": "2026-12-03T23:14:15.997165+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 14,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 3,
     "new_baselines": 0
   },
   "sources": [
@@ -160,9 +160,9 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "1976fe96f99a8f674d5ebf082abe88761b20ff5e243dba2df0dfd7e1faa10bfa",
+      "digest": "f713945b2ba6a0dc9de65e1a93118a60a82fdbd99d9d949a4c7e25f2a75f75f1",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-01T09:58:30.917403+00:00"
+      "last_changed_at": "2026-12-03T23:14:10.620920+00:00"
     },
     {
       "id": "source-10",
@@ -225,17 +225,19 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "579b9cbeb423d56027abd2b796639dd778f1f85379ce866743811a3fa48b73c1",
-      "characters": 2353,
+      "digest": "873f08338b88d1d3ecf8be2adc49879fe6e9a2260a0253e4ac062e291932da87",
+      "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
+        "95275c458cbec058",
         "1472144643c1c68a",
         "97856960509f6770",
-        "581dd3518721755c",
         "1a346c3ea7139313"
       ],
-      "change_snippets": [],
-      "last_changed_at": "2026-12-03T09:58:03.621207+00:00"
+      "change_snippets": [
+        "The electric Advent candelabra - A Swedish lighting phenomenon"
+      ],
+      "last_changed_at": "2026-12-03T23:14:11.130696+00:00"
     },
     {
       "id": "source-12",
@@ -411,7 +413,7 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "9087879d4da3736a8ae61625819b0776cd255da03c0bfe9f4ac562c7e1ad159d",
       "characters": 8299,
@@ -515,10 +517,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
-      "characters": 2266,
+      "digest": "c3c9a6073e2ce94d2041be4cd7f979c61c642e6c1457d759ef8e51fec710d1b9",
+      "characters": 2044,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +538,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-01T09:58:34.698994+00:00"
+      "last_changed_at": "2026-12-03T23:14:15.594673+00:00"
     },
     {
       "id": "source-23",
