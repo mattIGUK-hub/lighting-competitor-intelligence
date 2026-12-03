@@ -1,4 +1,5 @@
 import unittest
+from social_discovery import company_page_screen
 from social_discovery import candidate, canonical_post, DAILY_LIMIT, MONTHLY_LIMIT, BRANDS, QUERIES, searches_per_brand, publisher_matches, ACCOUNTS, date_estimate
 class SocialDiscoveryTests(unittest.TestCase):
     def test_budget(self):
@@ -39,3 +40,14 @@ class SocialDiscoveryTests(unittest.TestCase):
         self.assertIsNone(row["published_at"])
         self.assertEqual(row["first_seen"], "2026-11-29")
         self.assertEqual(row["date_method"], "linkedin_activity_id_undocumented")
+
+    def test_company_page_benchmark(self):
+        row = {"url": "https://it.linkedin.com/company/iguzzini",
+               "content": "That's a wrap on LiGHT26. Two days at the Business Design Centre."}
+        result = company_page_screen("iGuzzini", row)
+        self.assertTrue(result["recap_benchmark_match"])
+        self.assertFalse(result["uk_relevance_verified"])
+        self.assertNotIn("content", result)
+        self.assertIsNone(company_page_screen("ERCO", row))
+        row["content"] = "Architectural lighting manufacturer."
+        self.assertFalse(company_page_screen("iGuzzini", row)["recap_benchmark_match"])
