@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:14:15.997165+00:00",
+  "generated_at": "2026-12-04T08:41:11.369406+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 14,
     "unavailable": 9,
-    "changed": 3,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -160,7 +160,7 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "f713945b2ba6a0dc9de65e1a93118a60a82fdbd99d9d949a4c7e25f2a75f75f1",
       "characters": 1824,
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "873f08338b88d1d3ecf8be2adc49879fe6e9a2260a0253e4ac062e291932da87",
+      "digest": "bdf77a90fa892c7c7d10e3eeccb0ec1ae34d38a1119bf37fa267e4802822d99e",
       "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -234,10 +234,8 @@
         "97856960509f6770",
         "1a346c3ea7139313"
       ],
-      "change_snippets": [
-        "The electric Advent candelabra - A Swedish lighting phenomenon"
-      ],
-      "last_changed_at": "2026-12-03T23:14:11.130696+00:00"
+      "change_snippets": [],
+      "last_changed_at": "2026-12-04T08:41:06.700800+00:00"
     },
     {
       "id": "source-12",
@@ -519,8 +517,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "c3c9a6073e2ce94d2041be4cd7f979c61c642e6c1457d759ef8e51fec710d1b9",
-      "characters": 2044,
+      "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
+      "characters": 2266,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -538,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-03T23:14:15.594673+00:00"
+      "last_changed_at": "2026-12-04T08:41:11.037345+00:00"
     },
     {
       "id": "source-23",

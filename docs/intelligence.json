@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:13:39+00:00",
+  "generated_at": "2026-12-04T08:40:36+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -32,13 +32,13 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 2
     }
   ],
   "counts": {
-    "found": 20,
-    "added": 3,
-    "retained": 62,
+    "found": 19,
+    "added": 0,
+    "retained": 65,
     "failures": 0
   },
   "records": [

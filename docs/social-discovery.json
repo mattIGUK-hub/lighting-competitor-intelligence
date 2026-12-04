@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T09:58:09.220391+00:00",
+  "generated_at": "2026-12-04T08:41:11.445842+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -8,7 +8,8 @@
     "2026-11-30": 21,
     "2026-12-01": 21,
     "2026-12-02": 21,
-    "2026-12-03": 21
+    "2026-12-03": 21,
+    "2026-12-04": 21
   },
   "daily_limit": 21,
   "monthly_limit": 1000,
@@ -18,52 +19,182 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 18
+      "rejected_results": 11,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [
+          "dd79ab06e426e6c2cec8ecc3"
+        ],
+        "direct_post": [
+          "dd79ab06e426e6c2cec8ecc3"
+        ]
+      }
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 17
+      "new_candidates": 1,
+      "rejected_results": 13,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [],
+        "direct_post": [
+          "6ca24241b6beb187d99c6e14"
+        ]
+      }
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 1,
-      "rejected_results": 25
+      "new_candidates": 0,
+      "rejected_results": 25,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [],
+        "direct_post": [
+          "c4f63e3c751e7635c28ac5c5"
+        ]
+      }
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 19
+      "new_candidates": 1,
+      "rejected_results": 18,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [],
+        "direct_post": [
+          "c334833eefe27babd924c843",
+          "c887de3d4271acac29080788"
+        ]
+      }
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 16
+      "new_candidates": 1,
+      "rejected_results": 11,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [],
+        "direct_post": [
+          "3bd73c0397fd1ae93d8621d2"
+        ]
+      }
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 19
+      "new_candidates": 1,
+      "rejected_results": 17,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [
+          "d98a1b2a8e8e29a387a04f05"
+        ],
+        "direct_post": []
+      }
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 26
+      "rejected_results": 26,
+      "company_page_observations": [],
+      "post_ids_by_search_route": {
+        "company_page": [],
+        "direct_post": []
+      }
     }
   ],
   "candidates": [
+    {
+      "id": "d98a1b2a8e8e29a387a04f05",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_teamtrilux-activity-7440751333915258880-S89K",
+      "first_seen": "2026-12-04",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-20T13:29:20.480+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "c334833eefe27babd924c843",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_zumtobel-atelieroflight-customisedlighting-activity-7525541475477176320-i9Th",
+      "first_seen": "2026-12-04",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-11-09T12:55:05.553+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "6ca24241b6beb187d99c6e14",
+      "brand": "ERCO",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/erco_erco-lightingdesign-inspiration-activity-7513240228199911425-DIHU",
+      "first_seen": "2026-12-04",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "erco",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-10-06T14:14:19.656+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "3bd73c0397fd1ae93d8621d2",
+      "brand": "XAL",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/xal_where-light-meets-atmosphere-for-the-past-activity-7473330258679795712-C7qw",
+      "first_seen": "2026-12-04",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "xal",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-18T11:06:21.431+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "possible_uk_activity",
+      "uk_location_terms": [
+        "london"
+      ],
+      "uk_activity_terms": [
+        "showroom"
+      ],
+      "uk_relevance_verified": false
+    },
     {
       "id": "c4f63e3c751e7635c28ac5c5",
       "brand": "Fagerhult",
@@ -217,7 +348,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 8,
+  "total_retained": 12,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
