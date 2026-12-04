@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from concurrent.futures import ThreadPoolExecutor
 
+from social_uk_screen import LOCATIONS
 from social_discovery import ACCOUNTS, ACTIVITY, canonical_post, publisher_matches
 
 DOCS = Path(__file__).resolve().parent / "docs"
@@ -42,6 +43,17 @@ class PostMetadata(HTMLParser):
                 self.blocks.append(value)
 
 
+# The place must describe the activity, rather than the author's location.
+PLACE = "|".join(re.escape(p) for p in (*LOCATIONS, "Shoreditch", "Clerkenwell", "Business Design Centre"))
+ACTIVITY_AT_PLACE = re.compile(
+    r"\b(?:our(?: new| latest)? (?=(?:{place})\s+(?:showroom|installation|project|workshop|exhibition|seminar|launch|conference|event)\b)|"
+    r"(?:our|the|a) (?:new |latest )?(?:showroom|installation|project|workshop|exhibition|event|seminar|conference|launch|case study) (?:in|at|across) (?:the )?|"
+    r"(?:join us|visit us|we exhibited|we are exhibiting|we’re exhibiting|our stand) at [^,;.!?]{{1,65}}? (?:in|at) (?:the )?|"
+    r"we (?:hosted|opened|completed|launched|delivered|installed|showcased|presented) [^,;.!?]{{1,65}}? (?:in|at|across) (?:the )?)"
+    r"(?P<place>{place})\b".format(place=PLACE), re.I)
+EXCLUDE = re.compile(r"\b(?:not|never|contact us|contact our|email our|cancelled|canceled|unable|won['’]t|Ontario|Canada|USA|United States|Alabama|Australia|Connecticut|New South Wales|Massachusetts)\b|,\s*(?:ON|AL|CT|MA|NSW)\b", re.I)
+
+
 def verify(brand, link, blocks):
     account = ACCOUNTS[brand]
     for post in blocks:
@@ -62,21 +74,24 @@ def verify(brand, link, blocks):
         body = post.get("articleBody", "")
         if not isinstance(body, str):
             continue
-        # Narrow automated route: an explicit first-person participation statement
-        # for a known London event, with venue or city in that same sentence.
-        for sentence in re.split(r"[.!?\n]+", body):
+        for sentence in re.split(r"[.!?\n;]+", body):
+            sentence = sentence.strip()
+            if len(sentence) > 260 or EXCLUDE.search(sentence):
+                continue
+            match = ACTIVITY_AT_PLACE.search(sentence)
+            if not match:
+                continue
+            place = match.group("place")
             event = re.search(r"\bLiGHT\s?(2[0-9])\b", sentence, re.I)
-            if not event or not re.search(r"\b(?:London|Business Design Centre)\b", sentence, re.I):
-                continue
-            if not re.search(r"\b(?:we(?:'re|’re| are| were) (?:exhibiting|hosting|showcasing)|we exhibited|visit us at|join us at|our stand at)\b", sentence, re.I):
-                continue
-            if re.search(r"\b(?:not|cancelled|canceled|unable|won't|won’t)\b", sentence, re.I) or len(sentence.strip()) > 260:
-                continue
-            year = "20" + event[1]
-            if abs(int(year) - published.year) > 1:
-                continue
-            return (published.isoformat(), f"{brand} at LiGHT{event[1]} in London",
-                    sentence.strip(), "London", "light"+event[1]+"-"+year)
+            headline = post.get("headline")
+            title = headline.strip()[:160] if isinstance(headline, str) and headline.strip() else sentence[:160]
+            campaign = "post-" + ACTIVITY.search(link)[1]
+            if event:
+                year = "20" + event[1]
+                if abs(int(year) - published.year) > 1:
+                    continue
+                campaign = "light" + event[1] + "-" + year
+            return published.isoformat(), title, sentence, place, campaign
     return None
 
 
@@ -105,7 +120,7 @@ def integrate(feed, discoveries, today, reader=read_post):
         result = REVIEWED.get(link)
         if not result and link in previous:
             return previous[link]
-        if not result and candidate.get("uk_screen_status") == "possible_uk_activity":
+        if not result:
             result = verify(brand, link, reader(link))
         if result:
             pub, title, quote, place, campaign = result
