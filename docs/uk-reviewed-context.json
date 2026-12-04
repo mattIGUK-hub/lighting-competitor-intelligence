@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-15",
+  "reviewed_at": "2026-12-04",
   "description": "Editorially verified UK location context from official published activity pages. These records supplement automated article extraction when the HTML page text is inaccessible to the daily collector. All facts are public; event dates are distinct from publication dates.",
   "items": [
     {
@@ -38,6 +38,17 @@
       "published_at": "2026-06-11",
       "quote": "newly opened Light Studios in London and Madrid",
       "place": "London"
+    },
+    {
+      "brand": "XAL",
+      "category": "Social Media",
+      "source_url": "https://www.linkedin.com/posts/xal_where-light-meets-atmosphere-for-the-past-activity-7473330258679795712-C7qw",
+      "published_at": "2026-06-18",
+      "title": "XAL welcomes visitors to its Shoreditch showroom",
+      "quote": "our London showroom has been a place for inspiration",
+      "place": "London",
+      "campaign": "summer-nights-london-2026",
+      "discovery_method": "verified_tavily_social"
     }
   ]
 }
