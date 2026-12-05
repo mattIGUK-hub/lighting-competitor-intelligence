@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T17:55:09.651482+00:00",
+  "generated_at": "2026-12-05T08:25:16.420155+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 14,
     "unavailable": 9,
-    "changed": 1,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -160,9 +160,9 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "f713945b2ba6a0dc9de65e1a93118a60a82fdbd99d9d949a4c7e25f2a75f75f1",
+      "digest": "1976fe96f99a8f674d5ebf082abe88761b20ff5e243dba2df0dfd7e1faa10bfa",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-03T23:14:10.620920+00:00"
+      "last_changed_at": "2026-12-05T08:25:12.362940+00:00"
     },
     {
       "id": "source-10",
@@ -225,15 +225,20 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "690ab0c7b201773e52e15627b3a07b7cb50bd56c8a0a05129eb11412515ac987",
-      "characters": 1846,
+      "digest": "3147e4df9d53e3c11774866b0b56c09106e9de1014b0c277c8c336871b0b72d4",
+      "characters": 2355,
       "block_hashes": [
+        "d852737eb2d33f4e",
         "95275c458cbec058",
         "1472144643c1c68a",
-        "97856960509f6770"
+        "97856960509f6770",
+        "1a346c3ea7139313"
       ],
-      "change_snippets": [],
-      "last_changed_at": "2026-12-04T17:55:04.859962+00:00"
+      "change_snippets": [
+        "By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy ,",
+        "Create your free account or sign in to continue your search"
+      ],
+      "last_changed_at": "2026-12-05T08:25:12.551306+00:00"
     },
     {
       "id": "source-12",

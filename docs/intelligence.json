@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T17:54:36+00:00",
+  "generated_at": "2026-12-05T08:24:47+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -37,7 +37,7 @@
   ],
   "counts": {
     "found": 19,
-    "added": 0,
+    "added": 1,
     "retained": 65,
     "failures": 0
   },
@@ -969,6 +969,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-14"
+    },
+    {
+      "id": "4182c178539d875f",
+      "competitor": "Zumtobel",
+      "headline": "Zumtobel Group appoints Saurabh Pandhi as Tridonic CEO - InteriorDaily",
+      "summary": "Zumtobel Group appoints Saurabh Pandhi as Tridonic CEO InteriorDaily",
+      "published_at": "2026-09-18",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTDhtOExqSnJxZ3U0cHJnN3A2eG1WYmFUdUlKWkNtRTU1eDNycDZTb0EtUUF6aXlRZXZBOW5yTW54WGMtemFtR1g4RFVvcXR4TTE3SmxzRGNzOXlGVDNwQ216QklVZ2R0NXl1TjhoVW1rZmRUdDNSbHFKN2pFbFBjSkExeFBxVE9hQ24zZVR5OGlSSWxkaHdPYTJibzV0MVFQUHEw?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-05"
     },
     {
       "id": "cf4575b3efc99310",
