@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T08:25:16.488785+00:00",
+  "generated_at": "2026-12-06T08:23:01.174489+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -10,7 +10,8 @@
     "2026-12-02": 21,
     "2026-12-03": 21,
     "2026-12-04": 21,
-    "2026-12-05": 21
+    "2026-12-05": 21,
+    "2026-12-06": 21
   },
   "daily_limit": 21,
   "monthly_limit": 1000,
@@ -34,7 +35,7 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 29,
+      "rejected_results": 19,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [],
@@ -46,7 +47,7 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 16,
+      "rejected_results": 24,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [],
@@ -57,14 +58,15 @@
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 1,
-      "rejected_results": 16,
+      "new_candidates": 0,
+      "rejected_results": 19,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [
           "e9e9ce7ba1e8dd5fc6fe5bc8"
         ],
         "direct_post": [
+          "c334833eefe27babd924c843",
           "c887de3d4271acac29080788"
         ]
       }
@@ -74,10 +76,12 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 11,
+      "rejected_results": 22,
       "company_page_observations": [],
       "post_ids_by_search_route": {
-        "company_page": [],
+        "company_page": [
+          "3bd73c0397fd1ae93d8621d2"
+        ],
         "direct_post": [
           "3bd73c0397fd1ae93d8621d2"
         ]
@@ -87,18 +91,18 @@
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 3,
-      "rejected_results": 24,
+      "new_candidates": 2,
+      "rejected_results": 21,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [
           "624df8997418f84f8a3daced",
-          "d1334f9e332ba61425b4eafd"
+          "b37da4242a055a66140c52ad",
+          "d98a1b2a8e8e29a387a04f05"
         ],
         "direct_post": [
-          "624df8997418f84f8a3daced",
-          "9dfc607c9475c32695995f06",
-          "d1334f9e332ba61425b4eafd"
+          "245ac639e1ebcb41e8330b44",
+          "624df8997418f84f8a3daced"
         ]
       }
     },
@@ -116,6 +120,44 @@
     }
   ],
   "candidates": [
+    {
+      "id": "b37da4242a055a66140c52ad",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_something-exciting-is-on-the-way-weve-activity-7442118110150828032-ABBJ",
+      "first_seen": "2026-12-06",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-24T08:00:25.328+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "245ac639e1ebcb41e8330b44",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_lightingdesignchallenge-interiordesign-activity-7482426191900135424-SizM",
+      "first_seen": "2026-12-06",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-13T13:30:20.905+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "e9e9ce7ba1e8dd5fc6fe5bc8",
       "brand": "Zumtobel",
@@ -425,7 +467,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 16,
+  "total_retained": 18,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,

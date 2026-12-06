@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T08:24:47+00:00",
+  "generated_at": "2026-12-06T08:22:27+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 3
     },
     {
       "competitor": "Zumtobel",
@@ -32,16 +32,32 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 3
     }
   ],
   "counts": {
     "found": 19,
-    "added": 1,
-    "retained": 65,
+    "added": 2,
+    "retained": 66,
     "failures": 0
   },
   "records": [
+    {
+      "id": "89bb3cb253eec57c",
+      "competitor": "Zumtobel",
+      "headline": "Zumtobel Group Earnings Call Signals Caution Amid Recovery Plans - TipRanks",
+      "summary": "Zumtobel Group Earnings Call Signals Caution Amid Recovery Plans TipRanks",
+      "published_at": "2026-12-06",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEk2ZzV3cUdWMFdDMWo1Vy1ieTRrb2tGdDZBYXRWcFNrYVBpTktQZ1NXNnVfaXlNWUNISHF1eVREQ3pnNWVPZ0tBNVNiUUY5UHV3V2dlRGh6M3NnUnBiLXlaZW9JSXY4bUVaVXVnSWQwUHFXdTJKcEZxQWNrSTNOSFFwN3FKMkIwaEktcEhqd3VSdmM0SHRDS2ZUcEQ4R0ZWTEtha3piZlR2ZFB0Yms1S19QM0FFMWM?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-06"
+    },
     {
       "id": "bea20fddc90e9c67",
       "competitor": "Zumtobel",
@@ -505,6 +521,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-14"
+    },
+    {
+      "id": "e3419e37b858e5c0",
+      "competitor": "Delta Light",
+      "headline": "Belgian Design Makes Its U.S. Debut in California, Nov. 11–13 - Gaston Gazette",
+      "summary": "Belgian Design Makes Its U.S. Debut in California, Nov. 11–13 Gaston Gazette",
+      "published_at": "2026-11-11",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1NMTWx3NnpfOWNYYmI5OXMyejA3QWQ0Ym1JVjdHczRwOG5BMlVtbW9rWlpqeG9nZHhlTDRSLS11aUZxRmhXeFVjUlFtUi1KRUdSOWJvZVFVNDZuSjNUS2R2Zl9qd09HdGowbktvNUhEUENWTWREVURZVkMzejhSUlQ4WlFPTHJHN3RQTXgtajlqR3pXdGt2MkdhUXJzTENUVkhQWW9JRmhDcV9Da1dKbjRyaVVfcGM?oc=5",
+      "source_name": "Google News RSS: Delta Light",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-06"
     },
     {
       "id": "cc0e012d03fd6a9d",
