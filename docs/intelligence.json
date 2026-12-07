@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:22:27+00:00",
+  "generated_at": "2026-12-07T08:57:00+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 4
     },
     {
       "competitor": "Zumtobel",
@@ -36,9 +36,9 @@
     }
   ],
   "counts": {
-    "found": 19,
-    "added": 2,
-    "retained": 66,
+    "found": 20,
+    "added": 1,
+    "retained": 68,
     "failures": 0
   },
   "records": [
@@ -57,6 +57,22 @@
       "verification": "needs_review",
       "brand_match": true,
       "collected_at": "2026-12-06"
+    },
+    {
+      "id": "69a19c27d4080bbe",
+      "competitor": "Fagerhult",
+      "headline": "Pricey power in the south – what a shower, laundry and Christmas lights cost on Monday - Metro Mode",
+      "summary": "Pricey power in the south – what a shower, laundry and Christmas lights cost on Monday Metro Mode",
+      "published_at": "2026-12-06",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXNGMlJQM1JuNnhmQmRtZ2gxWTBqbWV3ZEhGTWlBUWp5ZlNvOVV2Z2xha2xHcTNfU0ExZUNjN0ZGU1oxOXctYUdncm94R1cwUm1pSG5GMlR2dDMzcmN6RGJ3OXVsajhDc2M0cV94Z1ZVVS1MejUzTEV5TXkwUGU3bEpRY0tWWkdRQTFKTkYyMU5mbkdTU0FPOWZJcG5SOEM5cFhn?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-07"
     },
     {
       "id": "bea20fddc90e9c67",

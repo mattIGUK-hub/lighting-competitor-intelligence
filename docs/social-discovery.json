@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:23:01.174489+00:00",
+  "generated_at": "2026-12-07T08:57:38.500032+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -11,7 +11,8 @@
     "2026-12-03": 21,
     "2026-12-04": 21,
     "2026-12-05": 21,
-    "2026-12-06": 21
+    "2026-12-06": 21,
+    "2026-12-07": 21
   },
   "daily_limit": 21,
   "monthly_limit": 1000,
@@ -34,12 +35,19 @@
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 19,
+      "new_candidates": 3,
+      "rejected_results": 18,
       "company_page_observations": [],
       "post_ids_by_search_route": {
-        "company_page": [],
-        "direct_post": []
+        "company_page": [
+          "b952202b8a547096273d3cba",
+          "f3f7aad558e6e55b44c391b0"
+        ],
+        "direct_post": [
+          "6ca24241b6beb187d99c6e14",
+          "9d52d91d4fd5c49f62254969",
+          "b952202b8a547096273d3cba"
+        ]
       }
     },
     {
@@ -47,22 +55,25 @@
       "status": "ok",
       "searches_attempted": 3,
       "new_candidates": 0,
-      "rejected_results": 24,
+      "rejected_results": 19,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [],
-        "direct_post": []
+        "direct_post": [
+          "c4f63e3c751e7635c28ac5c5"
+        ]
       }
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
+      "new_candidates": 1,
       "rejected_results": 19,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [
+          "4b857c41ac07cd489c7e3165",
           "e9e9ce7ba1e8dd5fc6fe5bc8"
         ],
         "direct_post": [
@@ -75,15 +86,16 @@
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 22,
+      "new_candidates": 1,
+      "rejected_results": 21,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [
           "3bd73c0397fd1ae93d8621d2"
         ],
         "direct_post": [
-          "3bd73c0397fd1ae93d8621d2"
+          "3bd73c0397fd1ae93d8621d2",
+          "52512ad00bb653fa7e381a7a"
         ]
       }
     },
@@ -91,35 +103,211 @@
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 2,
-      "rejected_results": 21,
+      "new_candidates": 0,
+      "rejected_results": 17,
       "company_page_observations": [],
       "post_ids_by_search_route": {
         "company_page": [
-          "624df8997418f84f8a3daced",
-          "b37da4242a055a66140c52ad",
           "d98a1b2a8e8e29a387a04f05"
         ],
-        "direct_post": [
-          "245ac639e1ebcb41e8330b44",
-          "624df8997418f84f8a3daced"
-        ]
+        "direct_post": []
       }
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 3,
-      "new_candidates": 0,
-      "rejected_results": 30,
+      "new_candidates": 4,
+      "rejected_results": 23,
       "company_page_observations": [],
       "post_ids_by_search_route": {
-        "company_page": [],
-        "direct_post": []
+        "company_page": [
+          "28205ac7f8272cc23d67684d"
+        ],
+        "direct_post": [
+          "af2bcc31929301bd9d11c8d9",
+          "c5a8dc440537761d6e2e4174",
+          "c9d7ec741c9a2a5c45eac26c"
+        ]
       }
     }
   ],
   "candidates": [
+    {
+      "id": "f3f7aad558e6e55b44c391b0",
+      "brand": "ERCO",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/erco_ercolighting-illuminatingart-lightinggalleries-activity-7419694590896738304-mJSU",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "erco",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-01-21T10:57:21.729+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "possible_uk_activity",
+      "uk_location_terms": [
+        "london"
+      ],
+      "uk_activity_terms": [
+        "project"
+      ],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "c9d7ec741c9a2a5c45eac26c",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_deltalight-architecturallighting-lightingdesign-activity-7488503700353679361-1AFL",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-30T08:00:11.835+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "c5a8dc440537761d6e2e4174",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_deltalight-architecturallighting-design-activity-7476165552043032576-FbQ0",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-26T06:52:48.046+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "b952202b8a547096273d3cba",
+      "brand": "ERCO",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/erco_world-earth-day-activity-7452756901949497344-ZAJh",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "erco",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-04-22T16:35:10.952+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "af2bcc31929301bd9d11c8d9",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_deltalight-architecturallighting-residentiallighting-activity-7480244314032484370-58S3",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-07T13:00:20.684+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "9d52d91d4fd5c49f62254969",
+      "brand": "ERCO",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/erco_erco-ercolighting-inspiration-activity-7517966651187806208-LKb0",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "erco",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-10-19T15:15:26.709+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "52512ad00bb653fa7e381a7a",
+      "brand": "XAL",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/xal_we-think-about-what-should-last-from-the-activity-7508087827960627200-yVPN",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "xal",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-22T09:00:31.712+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "4b857c41ac07cd489c7e3165",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_huge-congratulations-to-the-zumtobel-group-activity-7436772439306493954-UemP",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-09T13:58:38.081+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "28205ac7f8272cc23d67684d",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_deltalight-architecturallighting-lightingdesign-activity-7487786529105502208--58Q",
+      "first_seen": "2026-12-07",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-28T08:30:24.885+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "b37da4242a055a66140c52ad",
       "brand": "TRILUX",
@@ -467,7 +655,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 18,
+  "total_retained": 27,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
