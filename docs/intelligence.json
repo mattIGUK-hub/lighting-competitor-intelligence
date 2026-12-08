@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:57:00+00:00",
+  "generated_at": "2026-12-08T08:38:39+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 3
     },
     {
       "competitor": "Delta Light",
@@ -36,12 +36,28 @@
     }
   ],
   "counts": {
-    "found": 20,
+    "found": 21,
     "added": 1,
-    "retained": 68,
+    "retained": 69,
     "failures": 0
   },
   "records": [
+    {
+      "id": "bdc1211e09bc6096",
+      "competitor": "TRILUX",
+      "headline": "TRILUX lights 6 More London, the capital’s latest premium workspace - Workplace Insight",
+      "summary": "TRILUX lights 6 More London, the capital’s latest premium workspace Workplace Insight",
+      "published_at": "2026-12-07",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS016bkx0X2c5aml1eWxpVF9TdnpoMllObXd5X2d4QTFpbEVnY291a0x4Y0pUWGpIZVZfYzN3dGlQaVBDLTJrT0R3YURvSDkzVVVna1RuM0lEVWFtY3ZYRm0xSExXcUMwakF0OWxOZkl6VUNFTE9GTS1ZYWxyTk9Mcm1hc3AtNXZvRUZ4cEx2NHo5ZjNyUV93NDdkaw?oc=5",
+      "source_name": "Google News RSS: TRILUX",
+      "category": "Projects",
+      "geography": "UK",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-08"
+    },
     {
       "id": "89bb3cb253eec57c",
       "competitor": "Zumtobel",
