@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:38:39+00:00",
+  "generated_at": "2026-12-09T09:18:04+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -38,10 +38,26 @@
   "counts": {
     "found": 21,
     "added": 1,
-    "retained": 69,
+    "retained": 70,
     "failures": 0
   },
   "records": [
+    {
+      "id": "03636074a7f24e9b",
+      "competitor": "Zumtobel",
+      "headline": "Zumtobel Group wins top Austrian award for digital transformation - Interior Daily",
+      "summary": "Zumtobel Group wins top Austrian award for digital transformation Interior Daily",
+      "published_at": "2026-12-08",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGF2dENvWkduOHVPV2tYb29mWENNUTFZTVgwUWFSWEdKY0pmX3FPMURkZ2VUcTNLRDlaREF0WGpkanlwNkdZZzNXdnZfQVRkeVFxTFZLOTBhZEZQWTFaWXNBQ1ZvbTdIYzJoZVhrUUtpSmo0SURWSjBLQ2pMNmVCY2pwUHdQTkZGN1JhQ0FTeXRfcWVOMzRiZlJ0bm1MVUxFWm0xZXVjZC1BVjJvU3BlRjdn?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-09"
+    },
     {
       "id": "bdc1211e09bc6096",
       "competitor": "TRILUX",
