@@ -4,7 +4,7 @@ Public, source-linked background data for the **Competitors** section of the iGu
 
 ## Current features
 
-- **Reviewed marketing comparisons:** \`docs/marketing-assessments.json\` contains six competitors versus iGuzzini across Messaging, Branding, Social Media, Events, Website and Content. Each assessment includes a source link, geographic scope and editorial comparison.
+- **Reviewed marketing comparisons:** \`docs/marketing-assessments.json\` contains ten competitors versus iGuzzini across Messaging, Branding, Social Media, Events, Website and Content. Each assessment includes a source link, geographic scope and editorial comparison.
 - **Conservative website-change monitoring:** \`monitor_sources.json\` defines selected public URLs. \`website_monitor.py\` checks their readable server HTML. \`docs/site-change-monitor.json\` publishes successes, access failures, initial baselines and subsequent changed-text signals.
 - **Existing exploratory news feed:** \`collector.py\`, \`sources.json\` and \`docs/intelligence.json\` remain available for technical research, but are not part of the V89 comparison interface.
 - **Automation:** GitHub Actions validates the collector, refreshes the news feed, checks selected public webpages and publishes the \`docs\` directory to GitHub Pages daily at 07:15 UTC. Manual execution is also available from Actions.

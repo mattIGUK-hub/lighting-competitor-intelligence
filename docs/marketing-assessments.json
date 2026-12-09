@@ -958,6 +958,623 @@
         "difference": "Delta Light turns a thematic downloadable asset into six individual learning moments; iGuzzini’s Forward 2026 is more comprehensive and project-led.",
         "consider": "Consider turning one existing iGuzzini guide or UK project resource into a coordinated educational release."
       }
+    },
+    "Phos": {
+      "Messaging": {
+        "competitor": {
+          "headline": "British architectural lighting and modular luminaires",
+          "summary": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Phos official website",
+              "url": "https://www.phos.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "LIGHT THAT MOVES / people, culture and spaces",
+          "summary": "The global proposition connects lighting to social innovation, design, connectivity and sustainability. Current product communications translate this into visual comfort, choice and architectural possibility.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / main website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Branding": {
+        "competitor": {
+          "headline": "British architectural lighting and modular luminaires",
+          "summary": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Phos official website",
+              "url": "https://www.phos.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "A flexible design-led identity",
+          "summary": "The LIGHT THAT MOVES platform is carried through distinctive typography, architectural imagery and product-led presentations. Forward 2026 gives the brand a consistent editorial vocabulary.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Forward 2026",
+              "url": "https://www.iguzzini.com/en/about-us/downloads/"
+            }
+          ]
+        },
+        "difference": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Social Media": {
+        "competitor": {
+          "headline": "Company LinkedIn presence",
+          "summary": "Phos has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Phos company profile",
+              "url": "https://www.linkedin.com/company/phoslondon/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Product narratives under one global brand",
+          "summary": "The global LinkedIn account runs multiple Laser Evo posts explaining optical design, configurations and visual comfort; it has also promoted the upcoming London LiGHT26 experience. This is a content observation, not a performance claim.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / LinkedIn posts",
+              "url": "https://uk.linkedin.com/company/iguzzini"
+            }
+          ]
+        },
+        "difference": "Phos has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Events": {
+        "competitor": {
+          "headline": "LiGHT26 exhibitor",
+          "summary": "The 2026 London showguide lists PHOS among its exhibitors.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "LiGHT Expo London 2026 showguide",
+              "url": "https://embed-rech-01.dialog.cm/messefrankfurtuk/docs/light_expo_london_2026_showguide"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "LiGHT26: immersive experience plus welcome area",
+          "summary": "The UK activation announced for 18–19 November includes an updated walk-in lighting container and hands-on introductions to Laser Evo and Newfo InOut at the Business Design Centre.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "iGuzzini / LiGHT26 announcement",
+              "url": "https://www.iguzzini.com/en/news--events/iguzzini-at-light-26/"
+            }
+          ]
+        },
+        "difference": "The 2026 London showguide lists PHOS among its exhibitors.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Website": {
+        "competitor": {
+          "headline": "British architectural lighting and modular luminaires",
+          "summary": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Phos official website",
+              "url": "https://www.phos.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Global site with broad project and product journeys",
+          "summary": "The English-language website leads with LIGHT THAT MOVES, product launches and sector navigation, supported by technical services and UK project pages, including Paddington Square.",
+          "scope": "Global + UK proof",
+          "evidence": [
+            {
+              "label": "iGuzzini / website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Phos presents its architectural lighting ranges, finishes and UK project work.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Content": {
+        "competitor": {
+          "headline": "Published project and product material",
+          "summary": "The Savile Row Offices project describes a lighting scheme developed with Susan Lake Lighting Design in London.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Phos publication",
+              "url": "https://www.phos.co.uk/projects/savile-row-offices"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Forward 2026 plus project-specific evidence",
+          "summary": "Forward 2026 combines brand narrative, innovation and sectors. UK reference stories such as Paddington Square add design-team credits, location and products used.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Paddington Square project",
+              "url": "https://www.iguzzini.com/en/inspiration/infrastructure/paddington-square/"
+            }
+          ]
+        },
+        "difference": "The Savile Row Offices project describes a lighting scheme developed with Susan Lake Lighting Design in London.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      }
+    },
+    "Signify": {
+      "Messaging": {
+        "competitor": {
+          "headline": "UK lighting news and enquiries",
+          "summary": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Signify official website",
+              "url": "https://www.signify.com/en-gb"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "LIGHT THAT MOVES / people, culture and spaces",
+          "summary": "The global proposition connects lighting to social innovation, design, connectivity and sustainability. Current product communications translate this into visual comfort, choice and architectural possibility.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / main website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Branding": {
+        "competitor": {
+          "headline": "UK lighting news and enquiries",
+          "summary": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Signify official website",
+              "url": "https://www.signify.com/en-gb"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "A flexible design-led identity",
+          "summary": "The LIGHT THAT MOVES platform is carried through distinctive typography, architectural imagery and product-led presentations. Forward 2026 gives the brand a consistent editorial vocabulary.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Forward 2026",
+              "url": "https://www.iguzzini.com/en/about-us/downloads/"
+            }
+          ]
+        },
+        "difference": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Social Media": {
+        "competitor": {
+          "headline": "Company LinkedIn presence",
+          "summary": "Signify uses a global company account. Individual posts need UK evidence.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "Signify company profile",
+              "url": "https://www.linkedin.com/company/signifycompany/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Product narratives under one global brand",
+          "summary": "The global LinkedIn account runs multiple Laser Evo posts explaining optical design, configurations and visual comfort; it has also promoted the upcoming London LiGHT26 experience. This is a content observation, not a performance claim.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / LinkedIn posts",
+              "url": "https://uk.linkedin.com/company/iguzzini"
+            }
+          ]
+        },
+        "difference": "Signify uses a global company account. Individual posts need UK evidence.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Events": {
+        "competitor": {
+          "headline": "UK participation awaiting verification",
+          "summary": "No dated UK event participation has been verified for this initial assessment.",
+          "scope": "UK",
+          "evidence": []
+        },
+        "iguzzini": {
+          "headline": "LiGHT26: immersive experience plus welcome area",
+          "summary": "The UK activation announced for 18–19 November includes an updated walk-in lighting container and hands-on introductions to Laser Evo and Newfo InOut at the Business Design Centre.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "iGuzzini / LiGHT26 announcement",
+              "url": "https://www.iguzzini.com/en/news--events/iguzzini-at-light-26/"
+            }
+          ]
+        },
+        "difference": "No dated UK event participation has been verified for this initial assessment.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Website": {
+        "competitor": {
+          "headline": "UK lighting news and enquiries",
+          "summary": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Signify official website",
+              "url": "https://www.signify.com/en-gb"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Global site with broad project and product journeys",
+          "summary": "The English-language website leads with LIGHT THAT MOVES, product launches and sector navigation, supported by technical services and UK project pages, including Paddington Square.",
+          "scope": "Global + UK proof",
+          "evidence": [
+            {
+              "label": "iGuzzini / website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Signify has a dedicated UK site and a UK lighting enquiries team in Guildford.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Content": {
+        "competitor": {
+          "headline": "Published project and product material",
+          "summary": "Signify published its London Aquatics Centre lighting upgrade on 9 September 2026.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Signify publication",
+              "url": "https://www.signify.com/en-gb/our-company/news/press-releases/2026/20260909-london-aquatics-centre"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Forward 2026 plus project-specific evidence",
+          "summary": "Forward 2026 combines brand narrative, innovation and sectors. UK reference stories such as Paddington Square add design-team credits, location and products used.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Paddington Square project",
+              "url": "https://www.iguzzini.com/en/inspiration/infrastructure/paddington-square/"
+            }
+          ]
+        },
+        "difference": "Signify published its London Aquatics Centre lighting upgrade on 9 September 2026.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      }
+    },
+    "Dextra": {
+      "Messaging": {
+        "competitor": {
+          "headline": "UK commercial lighting manufacture",
+          "summary": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Dextra official website",
+              "url": "https://www.dextragroup.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "LIGHT THAT MOVES / people, culture and spaces",
+          "summary": "The global proposition connects lighting to social innovation, design, connectivity and sustainability. Current product communications translate this into visual comfort, choice and architectural possibility.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / main website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Branding": {
+        "competitor": {
+          "headline": "UK commercial lighting manufacture",
+          "summary": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Dextra official website",
+              "url": "https://www.dextragroup.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "A flexible design-led identity",
+          "summary": "The LIGHT THAT MOVES platform is carried through distinctive typography, architectural imagery and product-led presentations. Forward 2026 gives the brand a consistent editorial vocabulary.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Forward 2026",
+              "url": "https://www.iguzzini.com/en/about-us/downloads/"
+            }
+          ]
+        },
+        "difference": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Social Media": {
+        "competitor": {
+          "headline": "Company LinkedIn presence",
+          "summary": "Dextra has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Dextra company profile",
+              "url": "https://www.linkedin.com/company/dextra-group-plc/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Product narratives under one global brand",
+          "summary": "The global LinkedIn account runs multiple Laser Evo posts explaining optical design, configurations and visual comfort; it has also promoted the upcoming London LiGHT26 experience. This is a content observation, not a performance claim.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / LinkedIn posts",
+              "url": "https://uk.linkedin.com/company/iguzzini"
+            }
+          ]
+        },
+        "difference": "Dextra has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Events": {
+        "competitor": {
+          "headline": "UK participation awaiting verification",
+          "summary": "No dated UK event participation has been verified for this initial assessment.",
+          "scope": "UK",
+          "evidence": []
+        },
+        "iguzzini": {
+          "headline": "LiGHT26: immersive experience plus welcome area",
+          "summary": "The UK activation announced for 18–19 November includes an updated walk-in lighting container and hands-on introductions to Laser Evo and Newfo InOut at the Business Design Centre.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "iGuzzini / LiGHT26 announcement",
+              "url": "https://www.iguzzini.com/en/news--events/iguzzini-at-light-26/"
+            }
+          ]
+        },
+        "difference": "No dated UK event participation has been verified for this initial assessment.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Website": {
+        "competitor": {
+          "headline": "UK commercial lighting manufacture",
+          "summary": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Dextra official website",
+              "url": "https://www.dextragroup.co.uk/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Global site with broad project and product journeys",
+          "summary": "The English-language website leads with LIGHT THAT MOVES, product launches and sector navigation, supported by technical services and UK project pages, including Paddington Square.",
+          "scope": "Global + UK proof",
+          "evidence": [
+            {
+              "label": "iGuzzini / website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Dextra Group presents UK lighting products, case studies and a local contact route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Content": {
+        "competitor": {
+          "headline": "Published project and product material",
+          "summary": "The corporate brochure describes luminaire design, testing and manufacturing in Gillingham, Dorset.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Dextra publication",
+              "url": "https://www.dextragroup.co.uk/ebook/dextra-corporate-brochure-2026.pdf"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Forward 2026 plus project-specific evidence",
+          "summary": "Forward 2026 combines brand narrative, innovation and sectors. UK reference stories such as Paddington Square add design-team credits, location and products used.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Paddington Square project",
+              "url": "https://www.iguzzini.com/en/inspiration/infrastructure/paddington-square/"
+            }
+          ]
+        },
+        "difference": "The corporate brochure describes luminaire design, testing and manufacturing in Gillingham, Dorset.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      }
+    },
+    "Formation": {
+      "Messaging": {
+        "competitor": {
+          "headline": "Architectural lighting for project teams",
+          "summary": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Formation official website",
+              "url": "https://formationlighting.com/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "LIGHT THAT MOVES / people, culture and spaces",
+          "summary": "The global proposition connects lighting to social innovation, design, connectivity and sustainability. Current product communications translate this into visual comfort, choice and architectural possibility.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / main website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Branding": {
+        "competitor": {
+          "headline": "Architectural lighting for project teams",
+          "summary": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Formation official website",
+              "url": "https://formationlighting.com/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "A flexible design-led identity",
+          "summary": "The LIGHT THAT MOVES platform is carried through distinctive typography, architectural imagery and product-led presentations. Forward 2026 gives the brand a consistent editorial vocabulary.",
+          "scope": "Global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Forward 2026",
+              "url": "https://www.iguzzini.com/en/about-us/downloads/"
+            }
+          ]
+        },
+        "difference": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Social Media": {
+        "competitor": {
+          "headline": "Company LinkedIn presence",
+          "summary": "Formation has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Formation company profile",
+              "url": "https://www.linkedin.com/company/formation-lighting/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Product narratives under one global brand",
+          "summary": "The global LinkedIn account runs multiple Laser Evo posts explaining optical design, configurations and visual comfort; it has also promoted the upcoming London LiGHT26 experience. This is a content observation, not a performance claim.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / LinkedIn posts",
+              "url": "https://uk.linkedin.com/company/iguzzini"
+            }
+          ]
+        },
+        "difference": "Formation has a company LinkedIn profile. Individual posts are assessed separately for UK relevance.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Events": {
+        "competitor": {
+          "headline": "UK participation awaiting verification",
+          "summary": "No dated UK event participation has been verified for this initial assessment.",
+          "scope": "UK",
+          "evidence": []
+        },
+        "iguzzini": {
+          "headline": "LiGHT26: immersive experience plus welcome area",
+          "summary": "The UK activation announced for 18–19 November includes an updated walk-in lighting container and hands-on introductions to Laser Evo and Newfo InOut at the Business Design Centre.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "iGuzzini / LiGHT26 announcement",
+              "url": "https://www.iguzzini.com/en/news--events/iguzzini-at-light-26/"
+            }
+          ]
+        },
+        "difference": "No dated UK event participation has been verified for this initial assessment.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Website": {
+        "competitor": {
+          "headline": "Architectural lighting for project teams",
+          "summary": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Formation official website",
+              "url": "https://formationlighting.com/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Global site with broad project and product journeys",
+          "summary": "The English-language website leads with LIGHT THAT MOVES, product launches and sector navigation, supported by technical services and UK project pages, including Paddington Square.",
+          "scope": "Global + UK proof",
+          "evidence": [
+            {
+              "label": "iGuzzini / website",
+              "url": "https://www.iguzzini.com/en/"
+            }
+          ]
+        },
+        "difference": "Formation presents its architectural lighting projects and provides a local enquiry route.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      },
+      "Content": {
+        "competitor": {
+          "headline": "Published project and product material",
+          "summary": "Formation publishes a project portfolio with entries for Arup, HFW and Broadgate Tower.",
+          "scope": "UK",
+          "evidence": [
+            {
+              "label": "Formation publication",
+              "url": "https://formationlighting.com/projects/"
+            }
+          ]
+        },
+        "iguzzini": {
+          "headline": "Forward 2026 plus project-specific evidence",
+          "summary": "Forward 2026 combines brand narrative, innovation and sectors. UK reference stories such as Paddington Square add design-team credits, location and products used.",
+          "scope": "UK + global",
+          "evidence": [
+            {
+              "label": "iGuzzini / Paddington Square project",
+              "url": "https://www.iguzzini.com/en/inspiration/infrastructure/paddington-square/"
+            }
+          ]
+        },
+        "difference": "Formation publishes a project portfolio with entries for Arup, HFW and Broadgate Tower.",
+        "consider": "Review the linked evidence alongside iGuzzini’s activity in this category."
+      }
     }
   }
 }
