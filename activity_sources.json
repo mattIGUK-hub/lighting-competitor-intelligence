@@ -227,7 +227,7 @@
       "paths": [
         "/experience-light/projects/"
       ],
-      "project_path": "^/en/experience-light/projects/[^/]+/?$",
+      "project_path": "^/en/experience-light/projects/(?:pr/)?[^/]+/?$",
       "scope": "Global project portfolio"
     },
     {
@@ -310,7 +310,9 @@
         "/projects/"
       ],
       "scope": "UK when identified",
-      "project_path": "/projects/[^/]+/?"
+      "project_path": "/projects/[^/]+/?",
+      "list_format": "phos",
+      "listing_feed": "https://www.phos.co.uk/handlers/getProjects.ashx?parent=9&current=0&viewall=false&sort=0&s=0&category=0&exactprodid=0&lightenginecode=&sector=0&downloadFam=&downloadType="
     },
     {
       "brand": "Signify",
@@ -328,10 +330,11 @@
       "url": "https://www.dextragroup.co.uk/case-studies/",
       "domain": "dextragroup.co.uk",
       "paths": [
+        "/case-studies/",
         "/project/"
       ],
       "scope": "UK when identified",
-      "project_path": "/project/[^/]+/?"
+      "project_path": "^/(?:case-studies|project)/[^/]+/?$"
     },
     {
       "brand": "Dextra",
@@ -363,6 +366,19 @@
         "/news/"
       ],
       "scope": "UK when identified"
+    },
+    {
+      "brand": "Signify",
+      "name": "Signify UK case studies",
+      "url": "https://www.signify.com/en-gb/case-studies",
+      "domain": "signify.com",
+      "paths": [
+        "/en-gb/case-studies/"
+      ],
+      "project_path": "^/en-gb/case-studies/[^/]+/?$",
+      "scope": "UK when identified",
+      "list_format": "signify",
+      "listing_feed": "https://www.signify.com/content/signify/en_GB/case-studies/n13-case-studies.feeds.json"
     }
   ]
 }

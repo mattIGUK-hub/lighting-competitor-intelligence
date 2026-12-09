@@ -51,7 +51,10 @@ def qualify_project(record,day):
     if not record.get("project_year_source") or record.get("project_year")!=int(day[:4]):
         return
     # Require actual UK evidence, not the source locale.
-    if not record.get("uk_evidence"):
+    # Some official cards explicitly give the project country alongside the title.
+    card_location = (record.get("discovery_kind") == "project_portfolio" and
+                     re.search(r",\s*United Kingdom\b", record.get("title", ""), re.I))
+    if not record.get("uk_evidence") and not card_location:
         return
     anchor=valid_day(record.get("published_at") or record.get("first_seen"))
     if anchor and anchor[:4]==day[:4] and anchor<=day:

@@ -219,7 +219,9 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
     ):
         return None, "untrusted_source"
     path=urlsplit(source).path.strip("/")
-    if len(path.split("/"))<3:
+    short_project = record.get("discovery_kind") == "project_portfolio" and re.fullmatch(
+        r"(?:project|projects|case-studies)/[^/]+", path, re.I)
+    if len(path.split("/"))<3 and not short_project:
         return None, "listing_page"
     try:
         req=Request(source,headers={
