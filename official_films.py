@@ -79,7 +79,9 @@ def scan_channel(task, today):
 
 def scan(previous, today):
     channels=json.loads(CHANNELS.read_text())
-    tasks=[(brand,platform,owner) for brand,entries in channels.items() for platform,owner in entries.items()]
+    tasks = [(brand, platform, owner) for brand, entries in channels.items()
+             for platform, configured in entries.items()
+             for owner in (configured if isinstance(configured, list) else [configured])]
     active=set(tasks)
     cutoff=(today-timedelta(days=400)).isoformat()
     films={r['url']:r for r in previous.get('films',[]) if (r['brand'],r['platform'],r['owner']) in active and r['published_at']>=cutoff}
