@@ -300,6 +300,69 @@
       "scope": "Asset leads only; geography and publication date require verification",
       "asset_only": true,
       "asset_uk_focus": false
+    },
+    {
+      "brand": "Phos",
+      "name": "Phos project portfolio",
+      "url": "https://www.phos.co.uk/projects",
+      "domain": "phos.co.uk",
+      "paths": [
+        "/projects/"
+      ],
+      "scope": "UK when identified",
+      "project_path": "/projects/[^/]+/?"
+    },
+    {
+      "brand": "Signify",
+      "name": "Signify official news",
+      "url": "https://www.signify.com/en-gb/our-company/news",
+      "domain": "signify.com",
+      "paths": [
+        "/press-releases/"
+      ],
+      "scope": "UK when identified"
+    },
+    {
+      "brand": "Dextra",
+      "name": "Dextra project portfolio",
+      "url": "https://www.dextragroup.co.uk/case-studies/",
+      "domain": "dextragroup.co.uk",
+      "paths": [
+        "/project/"
+      ],
+      "scope": "UK when identified",
+      "project_path": "/project/[^/]+/?"
+    },
+    {
+      "brand": "Dextra",
+      "name": "Dextra official news",
+      "url": "https://www.dextragroup.co.uk/latest-news/",
+      "domain": "dextragroup.co.uk",
+      "paths": [
+        "/latest-news/"
+      ],
+      "scope": "UK when identified"
+    },
+    {
+      "brand": "Formation",
+      "name": "Formation project portfolio",
+      "url": "https://formationlighting.com/projects/",
+      "domain": "formationlighting.com",
+      "paths": [
+        "/project/"
+      ],
+      "scope": "UK when identified",
+      "project_path": "/project/[^/]+/?"
+    },
+    {
+      "brand": "Formation",
+      "name": "Formation official news",
+      "url": "https://formationlighting.com/news/",
+      "domain": "formationlighting.com",
+      "paths": [
+        "/news/"
+      ],
+      "scope": "UK when identified"
     }
   ]
 }

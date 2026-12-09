@@ -122,7 +122,7 @@ jobs:
                           assert cors in ('*', origin), 'Browser origin not allowed'
                           assert payload.get('schema_version') == 1, 'Unexpected published schema'
                           if filename == 'marketing-assessments.json':
-                              assert len(payload.get('competitors', {})) == 6
+                              assert {'ERCO','Fagerhult','Zumtobel','XAL','TRILUX','Delta Light','Phos','Signify','Dextra','Formation'} <= set(payload.get('competitors', {}))
                           elif filename == 'site-change-monitor.json':
                               assert len(payload.get('sources', [])) >= 20
                           else:

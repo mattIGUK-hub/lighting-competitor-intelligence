@@ -16,6 +16,8 @@ ACCOUNTS = {
     "iGuzzini": "iguzzini", "ERCO": "erco", "Fagerhult": "fagerhult",
     "Zumtobel": "zumtobel-lighting", "XAL": "xal", "TRILUX": "trilux",
     "Delta Light": "delta-light",
+    "Phos": "phoslondon", "Signify": "signifycompany",
+    "Dextra": "dextra-group-plc", "Formation": "formation-lighting",
 }
 BRANDS = tuple(ACCOUNTS)
 RETENTION_DAYS = 400
