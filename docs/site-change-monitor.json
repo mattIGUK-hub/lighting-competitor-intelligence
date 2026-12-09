@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:18:35.687974+00:00",
+  "generated_at": "2026-12-09T15:36:20.602615+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
-    "checked": 14,
+    "checked": 18,
     "unavailable": 9,
     "changed": 3,
-    "new_baselines": 0
+    "new_baselines": 4
   },
   "sources": [
     {
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "a07261906338363c0f2c112e2618909ac3938a946587dc84744e599ddc50a64b",
+      "digest": "28a3d73a75487b955f143145c0b0baf8a414ee2f30f5768e9e402f9ab914a15e",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-09T09:18:31.037976+00:00"
+      "last_changed_at": "2026-12-09T15:36:11.764995+00:00"
     },
     {
       "id": "source-10",
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "196c3084a1629ebc3402c921d7368a270f173b80c77a064cddc736c809c060fc",
+      "digest": "dc808a7104a0f1d1978ed1f30af85569459e9dace952585ff9ff526d65e2384a",
       "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-09T09:18:31.207514+00:00"
+      "last_changed_at": "2026-12-09T15:36:11.926463+00:00"
     },
     {
       "id": "source-12",
@@ -517,8 +517,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "c3c9a6073e2ce94d2041be4cd7f979c61c642e6c1457d759ef8e51fec710d1b9",
-      "characters": 2044,
+      "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
+      "characters": 2266,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-09T09:18:35.037436+00:00"
+      "last_changed_at": "2026-12-09T15:36:16.163394+00:00"
     },
     {
       "id": "source-23",
@@ -559,6 +559,125 @@
       ],
       "change_snippets": [],
       "last_changed_at": "2026-11-20T08:29:13.372715+00:00"
+    },
+    {
+      "id": "website-phos",
+      "brand": "Phos",
+      "url": "https://www.phos.co.uk/",
+      "categories": [
+        "Website"
+      ],
+      "status": "ok",
+      "changed_in_latest_scan": false,
+      "baseline": true,
+      "digest": "117362726ab17da3dc898c5e9c7e3028455b8a01c94434a13eb2e9f06fd4e6d7",
+      "characters": 530,
+      "block_hashes": [
+        "e78be01a704ef213",
+        "7bdb823d94e776e0",
+        "8adedc46f40c76a8",
+        "8d9340c0f86d82b7",
+        "8311276995b344eb",
+        "30a0873d10015498",
+        "3fb7e520844457f9",
+        "355481d049971a4a",
+        "705c05ce8a77bfea",
+        "27bb383433a00334",
+        "0c881edbe334e88f",
+        "6bfd08a432b32795"
+      ],
+      "change_snippets": [],
+      "last_changed_at": null
+    },
+    {
+      "id": "website-signify",
+      "brand": "Signify",
+      "url": "https://www.signify.com/en-gb",
+      "categories": [
+        "Website"
+      ],
+      "status": "ok",
+      "changed_in_latest_scan": false,
+      "baseline": true,
+      "digest": "f506e8b552bee7d500b857c97d762d63ed4d402ac61df7a061a5a508aa06ba16",
+      "characters": 1983,
+      "block_hashes": [
+        "ab8ba0c905dcb99a",
+        "315a0a258491d6d8",
+        "a62507bf11253edf",
+        "766f1b9834eec7fa",
+        "d8f944c0fa30909b",
+        "555ed72bc7fabed0",
+        "43abe32f853e6ab0",
+        "7fcacb0845caa05e",
+        "5294b614cd69a445",
+        "e2accf77d8ddbda7",
+        "1ea652b9af554cda",
+        "3d2a648fe049070b"
+      ],
+      "change_snippets": [],
+      "last_changed_at": null
+    },
+    {
+      "id": "website-dextra",
+      "brand": "Dextra",
+      "url": "https://www.dextragroup.co.uk/",
+      "categories": [
+        "Website"
+      ],
+      "status": "ok",
+      "changed_in_latest_scan": false,
+      "baseline": true,
+      "digest": "20362ff4376e1f339e5d639d23cd346d477b06a1c7f5a904df257f8458ebd74f",
+      "characters": 2187,
+      "block_hashes": [
+        "4c9bdd66772cbd8d",
+        "407ccb1696547f34",
+        "d9b85649520f1fab",
+        "4c735f7cfcd34b86",
+        "3a66a472f29024e5",
+        "d9f94878a7732f78",
+        "5503acec87b8e8fe",
+        "442fca61f0bf52f3",
+        "12922b4a220e4cc6",
+        "2e0f4fe53d517ce1",
+        "43ab41e9845ba07e",
+        "f4800f410aed7f29",
+        "e587e8a4fe959ab8",
+        "0884ce2d5875f761",
+        "4e6e83f3561e2c02",
+        "49d51823c8493333",
+        "dea471e5d626e963",
+        "0fa216456f619158"
+      ],
+      "change_snippets": [],
+      "last_changed_at": null
+    },
+    {
+      "id": "website-formation",
+      "brand": "Formation",
+      "url": "https://formationlighting.com/",
+      "categories": [
+        "Website"
+      ],
+      "status": "ok",
+      "changed_in_latest_scan": false,
+      "baseline": true,
+      "digest": "faa4e86dd47be7dbaddd12d0fb32a0181fc53a59fc23b2613668d1bbfce05b24",
+      "characters": 2604,
+      "block_hashes": [
+        "254658b155f7bd42",
+        "cd5fe79169ba051d",
+        "651f6b58806a662d",
+        "b6d0056c8ef1ed35",
+        "e5a279766e333ae5",
+        "95a2235b64477c2f",
+        "7ef825deaad72bfd",
+        "9e8121485442b952",
+        "a42154345f229a0f"
+      ],
+      "change_snippets": [],
+      "last_changed_at": null
     }
   ]
 }

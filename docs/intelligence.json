@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:18:04+00:00",
+  "generated_at": "2026-12-09T15:35:32+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 3
     },
     {
       "competitor": "Zumtobel",
@@ -36,9 +36,9 @@
     }
   ],
   "counts": {
-    "found": 21,
-    "added": 1,
-    "retained": 70,
+    "found": 20,
+    "added": 0,
+    "retained": 71,
     "failures": 0
   },
   "records": [
