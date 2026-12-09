@@ -14,6 +14,7 @@ import json
 import re
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
@@ -158,9 +159,13 @@ def project_detail(link, source, title):
 def extract(page, source, day):
     parser = Links()
     parser.feed(page)
+    return extract_links(parser.links, source, day)
+
+
+def extract_links(links, source, day):
     best = {}
     portfolio = bool(source.get("project_path"))
-    for href, label in parser.links:
+    for href, label in links:
         title = html.unescape(re.sub(r"\s+", " ", label)).strip()
         if portfolio:
             # Portfolio cards often contain short project names or long credit lists.
@@ -214,17 +219,42 @@ def extract(page, source, day):
 
 def fetch_source(source, day):
     try:
-        req = Request(source["url"], headers=HEADERS)
+        structured = source.get("list_format")
+        req = Request(source.get("listing_feed", source["url"]), headers=HEADERS)
         with urlopen(req, timeout=15) as response:
             ctype = response.headers.get("Content-Type", "").lower()
-            if "html" not in ctype:
+            if not structured and "html" not in ctype:
                 raise ValueError("Expected an HTML listing")
             raw = response.read(1_200_000)
-        page = raw.decode("utf-8", "replace")
-        parser = Links()
-        parser.feed(page)
-        candidates = discover_assets(parser.links, source, day)
-        discovered = [] if source.get("asset_only") else extract(page, source, day)
+        publication_dates = {}
+        if structured:
+            items = json.loads(raw)
+            if not isinstance(items, list):
+                raise ValueError("Expected a list of project cards")
+            links = []
+            for item in items:
+                if structured == "phos":
+                    links.append((item["URL"], item["PageTitle"]))
+                else:
+                    title = item["title"]
+                    if "Country/United Kingdom" in item.get("tags", []):
+                        title += ", United Kingdom"
+                    links.append((item["link"], title))
+                    try:
+                        publication_dates[item["link"]] = parsedate_to_datetime(item["publishedDate"]).date().isoformat()
+                    except (KeyError, ValueError, TypeError, OverflowError):
+                        pass
+        else:
+            parser = Links()
+            parser.feed(raw.decode("utf-8", "replace"))
+            links = parser.links
+        candidates = discover_assets(links, source, day)
+        discovered = [] if source.get("asset_only") else extract_links(links, source, day)
+        for row in discovered:
+            publication = publication_dates.get(row["source_url"])
+            if publication and publication <= day:
+                row.update(published_at=publication, date_type="published",
+                           publication_date_source="official_portfolio_publication_field")
         if source.get("project_path"):
             # Prioritise explicitly UK-labelled candidates within the bounded scan.
             # This changes inspection priority only, not eligibility.
@@ -233,6 +263,7 @@ def fetch_source(source, day):
             "brand": source["brand"], "name": source["name"],
             "url": source["url"], "status": "ok",
             "items_found": len(discovered),
+            **({"project_portfolio": True} if source.get("project_path") else {}),
             "asset_candidates_found": len(candidates),
             "_asset_candidates": candidates[:85],
         }
