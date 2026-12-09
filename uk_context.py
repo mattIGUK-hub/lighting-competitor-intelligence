@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from monitoring_dates import publication_metadata
 from project_years import capture_project_year
+from case_video import record_video_date
 
 UK_PLACE = re.compile(
     r"\b(?:U\.K\.|UK|United Kingdom|Great Britain|Britain|British|"
@@ -250,6 +251,7 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
                 record["publication_date_conflict"] = {"existing": existing, "article": day}
         elif date_source == "conflicting_publication_metadata":
             record["publication_date_conflict"] = {"article": date_source}
+        record_video_date(record, page, checked_at[:10])
         result=uk_activity_evidence(page,record.get("title") or "",source,checked_at)
         return result, "uk_evidence_found" if result else "no_uk_context"
     except Exception as exc:
