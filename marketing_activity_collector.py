@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
 from uk_context import fetch_article_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
+from official_films import scan as scan_official_films
 from project_years import qualify_project
 from asset_discovery import discover_assets
 
@@ -247,6 +248,7 @@ def main():
     day = datetime.now(timezone.utc).date().isoformat()
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
     old = {}
+    previous_payload = {}
     previous_assets = {}
     if OUT.exists():
         try:
@@ -355,6 +357,7 @@ def main():
             "New links may be older publications. Selected article bodies are checked for explicit contextual UK place references; all extracted excerpts are source-linked and require review."
         ),
         "counts": {**counts, **reviewed, "total_retained": len(kept)},
+        "official_video": scan_official_films(previous_payload.get("official_video", {}), datetime.now(timezone.utc).date()),
         "source_status": status,
         "records": kept,
         # Discovery leads never enter the scoring records by discovery alone.
