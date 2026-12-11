@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:25:25+00:00",
+  "generated_at": "2026-12-11T09:06:51+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 2
     },
     {
       "competitor": "Zumtobel",
@@ -32,7 +32,7 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 3
     }
   ],
   "counts": {

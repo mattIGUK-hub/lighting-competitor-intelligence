@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:26:18.134583+00:00",
+  "generated_at": "2026-12-11T09:07:31.800348+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -15,7 +15,8 @@
     "2026-12-07": 21,
     "2026-12-08": 21,
     "2026-12-09": 21,
-    "2026-12-10": 22
+    "2026-12-10": 22,
+    "2026-12-11": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -25,80 +26,217 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 8
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 18
+      "rejected_results": 13
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 3,
-      "rejected_results": 17
+      "new_candidates": 0,
+      "rejected_results": 13
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 8
+      "rejected_results": 12
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 12
+      "new_candidates": 1,
+      "rejected_results": 10
     },
     {
       "brand": "TRILUX",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 1,
+      "rejected_results": 3
+    },
+    {
+      "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
       "rejected_results": 9
     },
     {
-      "brand": "Delta Light",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 15
-    },
-    {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 17
+      "new_candidates": 1,
+      "rejected_results": 13
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 5,
-      "rejected_results": 15
+      "new_candidates": 1,
+      "rejected_results": 18
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 6,
-      "rejected_results": 14
+      "new_candidates": 3,
+      "rejected_results": 6
     },
     {
       "brand": "Formation",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 19
+      "new_candidates": 0,
+      "rejected_results": 20
     }
   ],
   "candidates": [
+    {
+      "id": "d4a1b7f0f1ac786e4b3ca05c",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_it-is-vital-that-when-considering-a-design-activity-7366031019562397696-xi0p",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2025-08-26T08:57:29.302+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "c263e2086234a4f1c6bf9c26",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_as-part-of-its-ongoing-commitment-to-sustainability-activity-7335939747913125888-ZyJ8",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2025-06-04T08:05:31.072+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "possible_uk_activity",
+      "uk_location_terms": [
+        "bristol"
+      ],
+      "uk_activity_terms": [
+        "office"
+      ],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "b160f9d9b7fda7c70d932a2b",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_natureconnect-smartbuildings-activity-7470403918523695104-HPMq",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-10T09:18:07.569+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "a834911da269862ed0766726",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_how-can-aluminium-from-old-luminaires-be-activity-7501262866314948608-yMqw",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-03T13:00:34.054+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "84a1dff12c385451c69cd152",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_madeinbritain-retaillighting-retail-activity-7376592083056377856-u8Dk",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2025-09-24T12:23:23.054+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "405a3de731623dc2b08ad39a",
+      "brand": "Phos",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/phoslondon_enrichingmindsandspaces-phos-lighttribe-activity-7394365819620855808-DU4m",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "phoslondon",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2025-11-12T13:29:52.071+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "216f14058efb28a77eb441fa",
+      "brand": "XAL",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/xal_one-material-many-spaces-across-different-activity-7460626272952528896-qIJq",
+      "first_seen": "2026-12-11",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "xal",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-14T09:45:15.205+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "ee846ea7415d41c2320950f2",
       "brand": "Signify",
@@ -1067,7 +1205,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 50,
+  "total_retained": 57,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
