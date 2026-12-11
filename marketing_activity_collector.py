@@ -18,7 +18,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request, urlopen
-from uk_context import fetch_article_evidence
+from uk_context import fetch_article_evidence, extract_blocks, uk_activity_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
 from official_films import scan as scan_official_films
 from project_years import qualify_project
@@ -217,6 +217,41 @@ def extract_links(links, source, day):
     return list(best.values())
 
 
+def trade_press_rows(posts, source, day):
+    """Independent UK coverage is a dated review lead, not a first-party claim."""
+    brand = source["brand"]
+    named = re.compile(r"\b" + re.escape(brand) + r"\b", re.I)
+    cutoff = (datetime.fromisoformat(day).date() - timedelta(days=RETENTION_DAYS)).isoformat()
+    rows = []
+    for post in posts:
+        link = post["link"]
+        title = html.unescape(post["title"]["rendered"])
+        published = datetime.fromisoformat(post["date_gmt"]).date().isoformat()
+        if not good_link(link, source) or not cutoff <= published <= day:
+            continue
+        article = "<article>" + post["content"]["rendered"] + "</article>"
+        blocks = extract_blocks(article)
+        # A search hit alone can be a substring, metadata or an unrelated mention.
+        for i, block in enumerate(blocks):
+            if not (named.search(title) or named.search(block)):
+                continue
+            context = " ".join(blocks[max(0, i-1):i+2])
+            local = "<article><p>" + html.escape(title + ". " + context) + "</p></article>"
+            proof = uk_activity_evidence(local, title, link, day)
+            if proof:
+                rows.append({
+                    "id": hashlib.sha256((brand + "|" + link).encode()).hexdigest()[:20],
+                    "brand": brand, "title": title, "summary": proof["quote"],
+                    "category": "Trade press", "categories": ["Trade press"],
+                    "discovery_kind": "trade_press", "source_type": "trade_press",
+                    "source_url": link, "source_name": source["name"], "scope": source["scope"],
+                    "first_seen": day, "published_at": published, "date_type": "published",
+                    "publication_date_source": "publisher_article_date", "review_status": "needs_review",
+                })
+                break
+    return rows
+
+
 def fetch_source(source, day):
     try:
         structured = source.get("list_format")
@@ -231,6 +266,11 @@ def fetch_source(source, day):
             items = json.loads(raw)
             if not isinstance(items, list):
                 raise ValueError("Expected a list of project cards")
+            if structured == "trade_press":
+                rows = trade_press_rows(items, source, day)
+                return source, rows, {"brand": source["brand"], "name": source["name"],
+                    "url": source["url"], "status": "ok", "items_found": len(rows),
+                    "asset_candidates_found": 0}
             links = []
             for item in items:
                 if structured == "phos":
@@ -321,6 +361,8 @@ def main():
     kept = [r for r in old.values() if retain_record(r, cutoff)]
     # Migrate retained discoveries as well as newly fetched links.
     for row in kept:
+        if row.get("source_type") == "trade_press":
+            continue
         labels = (["Content"] if row.get("discovery_kind") == "project_portfolio"
                   else categories(row.get("title", ""), row.get("source_url", "")))
         if row.get("origin") == "editorial_seed":
@@ -340,11 +382,13 @@ def main():
     # Use a bounded, fair sample per brand so no competitor monopolises the scan.
     allowed_domains = {}
     for source in sources:
+        if source.get("list_format") == "trade_press":
+            continue
         allowed_domains.setdefault(source["brand"], set()).add(source["domain"])
     allowed_domains.setdefault("ERCO", set()).add("erco.com")
     selected = []
     for brand in sorted(allowed_domains):
-        brand_rows = [row for row in kept if row["brand"] == brand]
+        brand_rows = [row for row in kept if row["brand"] == brand and row.get("source_type") != "trade_press"]
         # Rotate the bounded sample so older discoveries are not starved.
         # Empty timestamps (never checked) sort before previous checks.
         brand_rows.sort(key=lambda row: (str(row.get("uk_context_checked_at") or ""),
@@ -383,7 +427,7 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "retention_days": RETENTION_DAYS,
         "description": (
-            "Direct links discovered on official public news, event and press pages. "
+            "Direct links from official sources and separately labelled UK trade press leads for review. "
             "First-seen date is when this system noticed a link, NOT a publication or event date. "
             "New links may be older publications. Selected article bodies are checked for explicit contextual UK place references; all extracted excerpts are source-linked and require review."
         ),

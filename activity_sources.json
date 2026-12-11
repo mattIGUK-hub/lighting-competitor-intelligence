@@ -379,6 +379,54 @@
       "scope": "UK when identified",
       "list_format": "signify",
       "listing_feed": "https://www.signify.com/content/signify/en_GB/case-studies/n13-case-studies.feeds.json"
+    },
+    {
+      "brand": "XAL",
+      "name": "arc magazine: XAL UK activity",
+      "domain": "www.arc-magazine.com",
+      "url": "https://www.arc-magazine.com/?s=XAL",
+      "listing_feed": "https://www.arc-magazine.com/wp-json/wp/v2/posts?search=XAL&per_page=15&_fields=link,title,date_gmt,content",
+      "list_format": "trade_press",
+      "paths": [
+        "/"
+      ],
+      "scope": "UK trade coverage"
+    },
+    {
+      "brand": "XAL",
+      "name": "darc magazine: XAL UK activity",
+      "domain": "www.darcmagazine.com",
+      "url": "https://www.darcmagazine.com/?s=XAL",
+      "listing_feed": "https://www.darcmagazine.com/wp-json/wp/v2/posts?search=XAL&per_page=15&_fields=link,title,date_gmt,content",
+      "list_format": "trade_press",
+      "paths": [
+        "/"
+      ],
+      "scope": "UK trade coverage"
+    },
+    {
+      "brand": "ERCO",
+      "name": "arc magazine: ERCO UK activity",
+      "domain": "www.arc-magazine.com",
+      "url": "https://www.arc-magazine.com/?s=ERCO",
+      "listing_feed": "https://www.arc-magazine.com/wp-json/wp/v2/posts?search=ERCO&per_page=15&_fields=link,title,date_gmt,content",
+      "list_format": "trade_press",
+      "paths": [
+        "/"
+      ],
+      "scope": "UK trade coverage"
+    },
+    {
+      "brand": "ERCO",
+      "name": "darc magazine: ERCO UK activity",
+      "domain": "www.darcmagazine.com",
+      "url": "https://www.darcmagazine.com/?s=ERCO",
+      "listing_feed": "https://www.darcmagazine.com/wp-json/wp/v2/posts?search=ERCO&per_page=15&_fields=link,title,date_gmt,content",
+      "list_format": "trade_press",
+      "paths": [
+        "/"
+      ],
+      "scope": "UK trade coverage"
     }
   ]
 }
