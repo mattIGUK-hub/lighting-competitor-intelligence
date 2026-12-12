@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:24:08+00:00",
+  "generated_at": "2026-12-12T08:54:57+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -17,7 +17,7 @@
     {
       "competitor": "Zumtobel",
       "status": "ok",
-      "items_discovered": 10
+      "items_discovered": 9
     },
     {
       "competitor": "XAL",
@@ -36,7 +36,7 @@
     }
   ],
   "counts": {
-    "found": 19,
+    "found": 18,
     "added": 0,
     "retained": 71,
     "failures": 0

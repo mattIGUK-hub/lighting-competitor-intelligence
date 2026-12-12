@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:24:56.431415+00:00",
+  "generated_at": "2026-12-12T08:55:46.926598+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 1,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "ecd2a56a3d5c97cc84a1dce4d53af2e84785c845f914ce496a01f845f27d78ed",
+      "digest": "deca4e7d14f986ddbb72a08f1fc839cd041ccf828b82fed1f27bc9b267658a66",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-11T19:24:50.609196+00:00"
+      "last_changed_at": "2026-12-12T08:55:41.353235+00:00"
     },
     {
       "id": "source-10",
@@ -223,9 +223,9 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "65dfd174b0ed463ed4883e3717186347743f3bc5ebebdc0ef1feb34271bd83c1",
+      "digest": "3e3f5e388664b0677f710bf0205c922e4f284daef6f64c3e9455e9c578c4e622",
       "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-11T09:07:27.204898+00:00"
+      "last_changed_at": "2026-12-12T08:55:41.370352+00:00"
     },
     {
       "id": "source-12",
