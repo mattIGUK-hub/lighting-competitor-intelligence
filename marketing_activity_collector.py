@@ -315,6 +315,28 @@ def fetch_source(source, day):
         }
 
 
+def record_source_health(payload, previous):
+    """Persist successful scan times even across consecutive outages."""
+    for current, prior, fields in (
+        (payload["source_status"], previous.get("source_status", []), ("brand", "url", "name")),
+        (payload["official_video"]["channels"], previous.get("official_video", {}).get("channels", []),
+         ("brand", "platform", "owner")),
+    ):
+        def identity(row):
+            return tuple(row.get(field) for field in fields)
+        history = {identity(row): row for row in prior}
+        for row in current:
+            if row["status"] == "no_verified_channel":
+                continue
+            old = history.get(identity(row), {})
+            if row["status"] == "ok":
+                row["last_success_at"] = payload["generated_at"]
+            else:
+                row["last_success_at"] = (previous.get("generated_at") if old.get("status") == "ok"
+                                          else old.get("last_success_at"))
+                row["unavailable_since"] = old.get("unavailable_since") or payload["generated_at"]
+
+
 def main():
     day = datetime.now(timezone.utc).date().isoformat()
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
@@ -440,6 +462,7 @@ def main():
             (r for r in previous_assets.values() if retain_record(r, cutoff)),
             key=lambda r: (r["first_seen"], r["brand"], r["title"]), reverse=True),
     }
+    record_source_health(payload, previous_payload)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Marketing activity:", payload["counts"])
