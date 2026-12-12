@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:55:46.926598+00:00",
+  "generated_at": "2026-12-12T09:38:51.656075+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 0,
     "new_baselines": 0
   },
   "sources": [
@@ -160,7 +160,7 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "deca4e7d14f986ddbb72a08f1fc839cd041ccf828b82fed1f27bc9b267658a66",
       "characters": 1824,
@@ -223,7 +223,7 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "3e3f5e388664b0677f710bf0205c922e4f284daef6f64c3e9455e9c578c4e622",
       "characters": 2356,
