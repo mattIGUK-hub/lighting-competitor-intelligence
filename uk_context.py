@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from html.parser import HTMLParser
 from html import unescape
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 from urllib.request import Request, urlopen
 from monitoring_dates import publication_metadata
 from project_years import capture_project_year
@@ -185,7 +185,7 @@ def uk_activity_evidence(html, title, source_url, checked_at):
                 continue
             # If headline unambiguously identifies an overseas event, a
             # UK office mention elsewhere must not reassign its geography.
-            if foreign_title and not re.search(
+            if foreign_title and not UK_PLACE.search(title) and not re.search(
                 r"\b(?:UK (?:leg|event|edition|tour|launch)|London (?:edition|event|launch)|(?:separate|second|further) (?:event|launch|exhibition) in (?:the UK|London)|also took place in (?:the UK|London))\b", block, re.I
             ):
                 continue
@@ -222,7 +222,7 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
     path=urlsplit(source).path.strip("/")
     short_project = record.get("discovery_kind") == "project_portfolio" and re.fullmatch(
         r"(?:project|projects|case-studies)/[^/]+", path, re.I)
-    if len(path.split("/"))<3 and not short_project:
+    if len(path.split("/"))<3 and not short_project and not re.fullmatch(r"(?:news|latest-news|blog|insights|articles|stories)/[^/]+",path,re.I):
         return None, "listing_page"
     try:
         req=Request(source,headers={
@@ -239,7 +239,29 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
         page = raw.decode("utf-8", "replace")
         if record.get("discovery_kind") == "project_portfolio" or "Content" in record.get("categories", []):
             capture_project_year(record, page)
+        blocks = extract_blocks(page)
+        record["article_chars"] = sum(len(b) for b in blocks)
+        record["launch_links"] = []
+        for para in re.findall(r"<p\b[^>]*>(.*?)</p>",page,re.I|re.S):
+            visible = re.sub(r"<[^>]*>", "", para)
+            if re.search(r"\b(?:just published|we (?:have )?(?:launched|published|released)|our new|now available)\b.{0,80}\b(?:film|guide|case study|brochure|report|catalogue|video|white paper)\b",visible,re.I):
+                links = re.findall(r"""<a\b[^>]*\bhref=["']([^"']+)["']""",para,re.I)
+                if len(links)==1:
+                    target = urljoin(source,unescape(links[0])).split("#")[0]
+                    if urlsplit(target).hostname == urlsplit(source).hostname:
+                        record["launch_links"].append(target)
         day, date_source = publication_metadata(page)
+        added = set()
+        for d,m,y in re.findall(r"\bAdded:\s*(\d\d?)/(\d\d?)/(\d{4}|\d\d)\b", " ".join(blocks), re.I):
+            try:
+                from datetime import date
+                added.add(date(int(y) if len(y)==4 else 2000+int(y),int(m),int(d)).isoformat())
+            except ValueError:
+                pass
+        if len(added)==1 and not day and date_source=="no_publication_metadata":
+            day, date_source = added.pop(), "explicit_added_date"
+        elif added and added!={day}:
+            day, date_source = None, "conflicting_publication_metadata"
         if day:
             existing = record.get("published_at")
             if not existing:

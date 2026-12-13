@@ -59,7 +59,7 @@ class PublicationMetadata(HTMLParser):
             types = node.get("@type", [])
             if isinstance(types, str):
                 types = [types]
-            if isinstance(types, list) and any(t in {"Article", "NewsArticle", "BlogPosting", "TechArticle", "Report", "ScholarlyArticle"} for t in types):
+            if isinstance(types, list) and any(t in {"Article", "NewsArticle", "BlogPosting", "TechArticle", "Report", "ScholarlyArticle", "WebPage"} for t in types):
                 self.add(node.get("datePublished"), "article_jsonld")
             if "@graph" in node:
                 self.read_graph(node["@graph"])

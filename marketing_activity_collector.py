@@ -22,6 +22,7 @@ from uk_context import fetch_article_evidence, extract_blocks, uk_activity_evide
 from monitoring_dates import RETENTION_DAYS, retain_record
 from official_films import scan as scan_official_films
 from project_years import qualify_project
+from content_coverage import extra_sources, sitemap_links, track_listing, connect_launches
 from asset_discovery import discover_assets
 
 ROOT = Path(__file__).resolve().parent
@@ -255,6 +256,11 @@ def trade_press_rows(posts, source, day):
 def fetch_source(source, day):
     try:
         structured = source.get("list_format")
+        if structured == "sitemap":
+            rows = extract_links(sitemap_links(source, HEADERS, day), source, day)
+            for item in rows:
+                item["discovery_kind"] = "sitemap"
+            return source, rows, dict(brand=source["brand"], name=source["name"], url=source["url"], status="ok", items_found=len(rows), asset_candidates_found=0)
         req = Request(source.get("listing_feed", source["url"]), headers=HEADERS)
         with urlopen(req, timeout=15) as response:
             ctype = response.headers.get("Content-Type", "").lower()
@@ -340,6 +346,7 @@ def record_source_health(payload, previous):
 def main():
     day = datetime.now(timezone.utc).date().isoformat()
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
+    sources += list(extra_sources(sources))
     old = {}
     previous_payload = {}
     previous_assets = {}
@@ -355,13 +362,17 @@ def main():
     counts = {"checked_sources": 0, "unavailable_sources": 0, "newly_seen": 0}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(lambda src: fetch_source(src, day), sources))
+    prior = {(r["brand"],r["url"]):r for r in previous_payload.get("source_status", [])}
     for src, discovered, health in results:
+        track_listing(src, discovered, health, prior.get((src["brand"],src["url"]),{}), day, old)
         for candidate in health.pop("_asset_candidates", []):
             previous_assets.setdefault(candidate["id"], candidate)
         status.append(health)
         counts["checked_sources" if health["status"] == "ok" else "unavailable_sources"] += 1
         for item in discovered:
             ident = item["id"]
+            if src.get("list_format")=="sitemap" and ident in old:
+                continue
             seen.add(ident)
             if ident not in old:
                 old[ident] = item
@@ -374,6 +385,9 @@ def main():
                 previous["scope"] = item["scope"]
                 if item.get("discovery_kind") == "project_portfolio":
                     previous["discovery_kind"] = "project_portfolio"
+                elif previous.get("discovery_kind") == "sitemap":
+                    previous["discovery_kind"] = item["discovery_kind"]
+                    previous["source_name"] = item["source_name"]
                 if item.get("published_at") and not previous.get("published_at"):
                     previous["published_at"] = item["published_at"]
                     previous["date_type"] = "published"
@@ -415,7 +429,10 @@ def main():
         # Empty timestamps (never checked) sort before previous checks.
         brand_rows.sort(key=lambda row: (str(row.get("uk_context_checked_at") or ""),
                         not bool(UK.search(row.get("title", "")))))
-        selected.extend(brand_rows[:18])
+        primary = [r for r in brand_rows if r.get("discovery_kind") != "sitemap"]
+        secondary = [r for r in brand_rows if r.get("discovery_kind") == "sitemap"]
+        selected.extend(primary[:18])
+        selected.extend(secondary[:6])
     reviewed = {"articles_checked": 0, "uk_context_found": 0,
                 "no_uk_context": 0, "articles_unavailable": 0}
     checked_at = datetime.now(timezone.utc).isoformat()
@@ -442,6 +459,7 @@ def main():
     for row in kept:
         if row.get("discovery_kind") == "project_portfolio" or "Content" in row.get("categories", []):
             qualify_project(row, day)
+    connect_launches(kept)
     print("Official article UK context:", reviewed)
     kept.sort(key=lambda r: (r["first_seen"], r["brand"], r["title"]), reverse=True)
     payload = {
