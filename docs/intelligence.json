@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:37:51+00:00",
+  "generated_at": "2026-12-13T00:30:33+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -17,7 +17,7 @@
     {
       "competitor": "Zumtobel",
       "status": "ok",
-      "items_discovered": 9
+      "items_discovered": 10
     },
     {
       "competitor": "XAL",
@@ -36,8 +36,8 @@
     }
   ],
   "counts": {
-    "found": 17,
-    "added": 0,
+    "found": 18,
+    "added": 1,
     "retained": 71,
     "failures": 0
   },
@@ -169,6 +169,22 @@
       "verification": "needs_review",
       "brand_match": true,
       "collected_at": "2026-12-03"
+    },
+    {
+      "id": "4e154f6fb6f6cc99",
+      "competitor": "Zumtobel",
+      "headline": "Building a Distributed Digital Capital across Iberia - Data Centre Solutions",
+      "summary": "Building a Distributed Digital Capital across Iberia Data Centre Solutions",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTko2SjRUZ2NNTG1sbTk4WjdyYzZxcU55RllCQmc3UE9kRnlDRlIxYVFuQjBQaFZxTU92ZnFSTXhxV3gwek1HTjNMeXFnWGdUbGYzZEgwdkpVTkZuUm9SaGJ2bzNVenVXcDNjdVVhck93VURQV2VUOUg4Z2M5cDd6OUNzOExtOXdXSE5JeExLOU4zZDl2RVEwSw?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-13"
     },
     {
       "id": "df3fc10bfedb53b8",

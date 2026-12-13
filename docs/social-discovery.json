@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:55:47.004542+00:00",
+  "generated_at": "2026-12-13T00:31:41.156399+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -17,7 +17,8 @@
     "2026-12-09": 21,
     "2026-12-10": 22,
     "2026-12-11": 22,
-    "2026-12-12": 22
+    "2026-12-12": 22,
+    "2026-12-13": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -27,80 +28,270 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 1
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 4
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 12
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 20
+      "rejected_results": 15
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 14
+      "new_candidates": 1,
+      "rejected_results": 13
     },
     {
       "brand": "TRILUX",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 17
-    },
-    {
-      "brand": "Delta Light",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 15
-    },
-    {
-      "brand": "Phos",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 9
-    },
-    {
-      "brand": "Signify",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 17
-    },
-    {
-      "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 1,
       "rejected_results": 8
     },
     {
+      "brand": "Delta Light",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 2,
+      "rejected_results": 17
+    },
+    {
+      "brand": "Phos",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 2,
+      "rejected_results": 8
+    },
+    {
+      "brand": "Signify",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 2,
+      "rejected_results": 11
+    },
+    {
+      "brand": "Dextra",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 2,
+      "rejected_results": 11
+    },
+    {
       "brand": "Formation",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 20
     }
   ],
   "candidates": [
+    {
+      "id": "a9473438e5973c9cbc2ed14d",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_madeinbritain-ledlighting-retail-activity-7467949924589031425-QfzN",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-03T14:46:49.822+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "79f1f36ec7e5d418b0202a03",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_sustainablelighting-circulareconomy-innovation-activity-7504116561889325056-LFQJ",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-11T10:00:08.098+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "760fbf7ac63afcb660358a00",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_madeinbritian-airportlighting-activity-7466061661477699585-TPPq",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-29T09:43:32.814+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "6240391a311ed0b21babd255",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_signify-q3-2026-highlights-activity-7519291569003302913-OQvB",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-10-23T07:00:11.732+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "58c43e74886ad6800942a1ad",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_architecture-designlighting-architecturallighting-activity-7462083727549132800-lxNH",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-18T10:16:39.459+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "435d9a0bf289870c07768fd2",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_openspaces-lightingdesign-workspacedesign-activity-7478020310303383554-Y_5B",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-01T09:42:56.875+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "3ea6efb9cb82be320afc4c76",
+      "brand": "Phos",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/phoslondon_architecturallighting-linearlighting-lightingdesign-activity-7508423099437035520-3lJw",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "phoslondon",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-23T07:12:46.661+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "366a0d7c147b26c35437d142",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_vietnam-signify-gift-of-light-activity-7505883952436473857-954q",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-16T07:03:06.841+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "0a9cc454a23fff0dc0cf91a7",
+      "brand": "XAL",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/xal_lighting-that-enhances-the-experience-warm-activity-7478371925711527937-LVkr",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "xal",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-07-02T09:00:08.521+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "098d1fa2676410f0f2757cde",
+      "brand": "Phos",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/phoslondon_phos-eyeconicsquare-architecturallighting-activity-7493998317908021248-__Kc",
+      "first_seen": "2026-12-13",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "phoslondon",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-08-14T11:53:50.745+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "ebd0a239c28947d33a4f5e42",
       "brand": "Signify",
@@ -466,9 +657,13 @@
       "estimated_created_at": "2026-08-28T13:16:05.180+00:00",
       "date_method": "linkedin_activity_id_undocumented",
       "date_verified": false,
-      "uk_screen_status": "no_clear_uk_context",
-      "uk_location_terms": [],
-      "uk_activity_terms": [],
+      "uk_screen_status": "possible_uk_activity",
+      "uk_location_terms": [
+        "leeds"
+      ],
+      "uk_activity_terms": [
+        "conference"
+      ],
       "uk_relevance_verified": false
     },
     {
@@ -1263,7 +1458,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 60,
+  "total_retained": 70,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
