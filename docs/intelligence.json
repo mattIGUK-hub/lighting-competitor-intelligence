@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:15:32+00:00",
+  "generated_at": "2026-12-13T16:13:28+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -37,8 +37,8 @@
   ],
   "counts": {
     "found": 18,
-    "added": 1,
-    "retained": 74,
+    "added": 0,
+    "retained": 75,
     "failures": 0
   },
   "records": [
