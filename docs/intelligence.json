@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:30:33+00:00",
+  "generated_at": "2026-12-13T09:06:29+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -37,8 +37,8 @@
   ],
   "counts": {
     "found": 18,
-    "added": 1,
-    "retained": 71,
+    "added": 2,
+    "retained": 72,
     "failures": 0
   },
   "records": [
@@ -201,6 +201,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-12-03"
+    },
+    {
+      "id": "3b5c89d61787801e",
+      "competitor": "Zumtobel",
+      "headline": "Restored Vatican Necropolis Lighting System Is Aided by AkzoNobel Powder - Products Finishing",
+      "summary": "Restored Vatican Necropolis Lighting System Is Aided by AkzoNobel Powder Products Finishing",
+      "published_at": "2026-11-30",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3NZQnBiZlpwSHlMQ3ktRlMzMkhoa1RqWU10Mmtya3FSb2xwQm5CTklPLWxiMkk5YXRBUENPUDZnamQ5dkVfZXpXdUxoX054cU96UXVOaGVVZ2JFQnktTzRfOUVzM0ROSUwyZUdyOGdOUTFZSUROLVh6YXZhVnZHS3dEaW1rVC01ZEp1U3RFVS1JOFRuN1VRQmwtRjVEN3NRc19ZLQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Products",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-13"
     },
     {
       "id": "4695e6b8ff3ac8b1",
@@ -905,6 +921,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-14"
+    },
+    {
+      "id": "ad377fb92e560fdf",
+      "competitor": "Zumtobel",
+      "headline": "New exhibition: \"Triumph by Night\" - Arc de triomphe",
+      "summary": "New exhibition: \"Triumph by Night\" Arc de triomphe",
+      "published_at": "2026-10-16",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkVaZ1NZWGRBd2JSWmlQWVNlNmVIcnplUHR0R3hhTmhsTmV2YWZmRVh2LXpacEduQVd0YjRjWi1HN3pkbHB2Z1dKVGxncngyTnpfM1Vwa3lzZmNmTlFkZDNGM0RwbzV0eXl1NnNNeHhIOHF4dDNGYXM2dkRiSFFOWExjdFZ5MU9xRm9oV2lQdFQ0N3owTHpxNA?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Events",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-13"
     },
     {
       "id": "cc4d5f3c7ae207a9",

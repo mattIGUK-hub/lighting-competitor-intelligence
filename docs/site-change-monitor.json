@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:31:41.075035+00:00",
+  "generated_at": "2026-12-13T09:07:45.988161+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 3,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "4f36022a079457b498be4718eff1f8eafa78a8b58eb289758d9a33d9b4b0d348",
+      "digest": "9d1f8be7fe2888c03b4c8debf6277f029f5bc4498344192895eb7f1e7aea14e0",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-13T00:31:35.816008+00:00"
+      "last_changed_at": "2026-12-13T09:07:38.869153+00:00"
     },
     {
       "id": "source-10",
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "5d858532be91bed7995e71c03cce8c170c21cbb27717eb08106fd1e0937426ed",
+      "digest": "3e3f5e388664b0677f710bf0205c922e4f284daef6f64c3e9455e9c578c4e622",
       "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-13T00:31:36.045735+00:00"
+      "last_changed_at": "2026-12-13T09:07:38.745129+00:00"
     },
     {
       "id": "source-12",
@@ -515,7 +515,7 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
       "characters": 2266,

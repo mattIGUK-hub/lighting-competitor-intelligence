@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:31:33.281156+00:00",
+  "generated_at": "2026-12-13T09:07:35.597597+00:00",
   "retention_days": 400,
   "description": "Direct links from official sources and separately labelled UK trade press leads for review. First-seen date is when this system noticed a link, NOT a publication or event date. New links may be older publications. Selected article bodies are checked for explicit contextual UK place references; all extracted excerpts are source-linked and require review.",
   "counts": {
     "checked_sources": 60,
     "unavailable_sources": 9,
-    "newly_seen": 43,
+    "newly_seen": 2,
     "articles_checked": 173,
-    "uk_context_found": 10,
-    "no_uk_context": 146,
-    "articles_unavailable": 17,
+    "uk_context_found": 11,
+    "no_uk_context": 142,
+    "articles_unavailable": 20,
     "total_retained": 358
   },
   "official_video": {
@@ -22,7 +22,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "iGuzzini",
@@ -31,7 +31,7 @@
         "status": "ok",
         "uploads_checked": 1,
         "qualified": 1,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "XAL",
@@ -40,7 +40,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "XAL",
@@ -55,7 +55,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 1,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "ERCO",
@@ -70,7 +70,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Fagerhult",
@@ -79,7 +79,7 @@
         "status": "ok",
         "uploads_checked": 20,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "TRILUX",
@@ -88,7 +88,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "TRILUX",
@@ -103,7 +103,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Zumtobel",
@@ -112,7 +112,7 @@
         "status": "ok",
         "uploads_checked": 20,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Phos",
@@ -121,7 +121,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 2,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Phos",
@@ -136,7 +136,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Signify",
@@ -145,7 +145,7 @@
         "status": "ok",
         "uploads_checked": 17,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Delta Light",
@@ -154,7 +154,7 @@
         "status": "ok",
         "uploads_checked": 15,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Delta Light",
@@ -163,7 +163,7 @@
         "status": "ok",
         "uploads_checked": 20,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Dextra",
@@ -172,7 +172,7 @@
         "status": "ok",
         "uploads_checked": 4,
         "qualified": 0,
-        "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+        "last_success_at": "2026-12-13T09:07:35.597597+00:00"
       },
       {
         "brand": "Dextra",
@@ -271,7 +271,7 @@
         "ff1592853bc67ed82ff2"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -291,7 +291,7 @@
         "d0587d806f2dce0d6e01"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Fagerhult",
@@ -311,7 +311,7 @@
         "fa882e607b67b2e2b3fa"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Zumtobel",
@@ -341,7 +341,7 @@
         "f567a6b7734c066642c0"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -363,7 +363,7 @@
         "f86808d0a5a3ea0275f0"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "TRILUX",
@@ -381,7 +381,7 @@
         "49b5773f484424ad9e09"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -403,7 +403,7 @@
         "ebfec0ae70abc6ebb01f"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -420,7 +420,7 @@
         "dea6a2e061eb720ce309"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -431,9 +431,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -479,7 +479,7 @@
         "fdb283e2c29b0906f245"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -524,7 +524,7 @@
         "fc0734d25e1e8fbb827c"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -558,7 +558,7 @@
         "fd1f0ba62ea5c52a0fde"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -592,7 +592,7 @@
         "febfa7652a401e808bde"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -628,7 +628,7 @@
         "fdbd09f8ba6d6ab00dbd"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -659,7 +659,7 @@
         "f8d6aff15d9719fefc86"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -696,7 +696,7 @@
         "f9a4ce08bfdbdcc61127"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Fagerhult",
@@ -721,7 +721,7 @@
         "c49a230feb44a07bae2c"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Zumtobel",
@@ -748,7 +748,7 @@
         "e4de5160e0e1ae09b841"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "TRILUX",
@@ -777,7 +777,7 @@
         "f762f39fbd6bdd218043"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -818,7 +818,7 @@
         "fbb61d31f40cb9a4026e"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -841,7 +841,7 @@
         "fd550c18358ceb6444f7"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -864,9 +864,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Zumtobel",
@@ -877,9 +877,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "TRILUX",
@@ -892,7 +892,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -903,9 +903,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -916,9 +916,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Phos",
@@ -951,7 +951,7 @@
         "ea793f01eaa3d928f916"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Signify",
@@ -962,9 +962,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Dextra",
@@ -995,7 +995,7 @@
         "b7e6aae7e4577496432d"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Dextra",
@@ -1006,9 +1006,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Formation",
@@ -1033,7 +1033,7 @@
         "e2bd7513676bfa4bdc9d"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Formation",
@@ -1044,9 +1044,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Signify",
@@ -1072,7 +1072,7 @@
         "dbd92d9992e643d8740c"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -1090,7 +1090,7 @@
         "51e62aa82c66dc3eca66"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -1101,9 +1101,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -1120,7 +1120,7 @@
         "0ac9829b9e6f6753b3a1"
       ],
       "snapshot_day": "2026-12-13",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -1131,9 +1131,9 @@
       "asset_candidates_found": 0,
       "secondary": false,
       "last_productive_at": null,
-      "empty_runs": 2,
+      "empty_runs": 3,
       "coverage": "Investigate",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -1144,9 +1144,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -1157,9 +1157,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Delta Light",
@@ -1182,9 +1182,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Dextra",
@@ -1195,9 +1195,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Dextra",
@@ -1210,7 +1210,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "ERCO",
@@ -1235,7 +1235,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Fagerhult",
@@ -1246,9 +1246,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Fagerhult",
@@ -1271,9 +1271,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Formation",
@@ -1284,9 +1284,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Formation",
@@ -1299,7 +1299,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Phos",
@@ -1310,9 +1310,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Phos",
@@ -1323,9 +1323,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Phos",
@@ -1350,7 +1350,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Signify",
@@ -1361,9 +1361,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Signify",
@@ -1386,9 +1386,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "TRILUX",
@@ -1399,9 +1399,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "TRILUX",
@@ -1414,7 +1414,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "XAL",
@@ -1439,7 +1439,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Zumtobel",
@@ -1450,9 +1450,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "Zumtobel",
@@ -1465,7 +1465,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -1478,7 +1478,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -1489,9 +1489,9 @@
       "asset_candidates_found": 0,
       "secondary": true,
       "last_productive_at": null,
-      "empty_runs": 1,
-      "coverage": "Limited",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "empty_runs": 2,
+      "coverage": "Investigate",
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     },
     {
       "brand": "iGuzzini",
@@ -1516,7 +1516,7 @@
       "last_productive_at": "2026-12-13",
       "empty_runs": 0,
       "coverage": "Healthy",
-      "last_success_at": "2026-12-13T00:31:33.281156+00:00"
+      "last_success_at": "2026-12-13T09:07:35.597597+00:00"
     }
   ],
   "records": [
@@ -1602,7 +1602,7 @@
       "article_chars": 967,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "b4e1d9c9006f147e5f61",
@@ -1626,7 +1626,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "25693105c3867d9612e2",
@@ -1650,7 +1650,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "55e15667343e5b7961ac",
@@ -1674,7 +1674,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "18b8c4b3d303d532a233",
@@ -1746,7 +1746,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "eede9506426c360351b5",
@@ -1859,10 +1859,14 @@
       "source_type": "official_website",
       "scope": "Sitemap discovery",
       "first_seen": "2026-12-13",
-      "published_at": null,
-      "date_type": "first_seen",
-      "publication_date_source": null,
-      "review_status": "source_discovery"
+      "published_at": "2025-05-28",
+      "date_type": "published",
+      "publication_date_source": "article_publication_meta",
+      "review_status": "source_discovery",
+      "article_chars": 0,
+      "launch_links": [],
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "f14b8cc78d3b3b8b99ed",
@@ -1879,10 +1883,14 @@
       "source_type": "official_website",
       "scope": "Sitemap discovery",
       "first_seen": "2026-12-13",
-      "published_at": null,
-      "date_type": "first_seen",
-      "publication_date_source": null,
-      "review_status": "source_discovery"
+      "published_at": "2015-12-10",
+      "date_type": "published",
+      "publication_date_source": "article_publication_meta",
+      "review_status": "source_discovery",
+      "article_chars": 0,
+      "launch_links": [],
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "2aae1ac21f478e7ea00f",
@@ -1899,10 +1907,14 @@
       "source_type": "official_website",
       "scope": "Sitemap discovery",
       "first_seen": "2026-12-13",
-      "published_at": null,
-      "date_type": "first_seen",
-      "publication_date_source": null,
-      "review_status": "source_discovery"
+      "published_at": "2023-09-19",
+      "date_type": "published",
+      "publication_date_source": "article_publication_meta",
+      "review_status": "source_discovery",
+      "article_chars": 0,
+      "launch_links": [],
+      "uk_context_status": "no_uk_context",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "0a29f3607f7703ba6a7e",
@@ -1926,7 +1938,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "0c258ab3eb021c472f4b",
@@ -1950,7 +1962,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "931561569e8cec206b58",
@@ -1974,7 +1986,7 @@
       "article_chars": 0,
       "launch_links": [],
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "39ac6564a5e9cd096fc2",
@@ -2131,7 +2143,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "f01c213dc842ef4f31ee",
@@ -2152,7 +2166,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "8c5033bce54bce083a4a",
@@ -2173,7 +2189,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "66e310e9752ac3321919",
@@ -2194,7 +2212,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "3997a3c48a1377b74e53",
@@ -2215,7 +2235,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "7f04e4009df219da7ea0",
@@ -2236,7 +2258,9 @@
       "published_at": null,
       "date_type": "first_seen",
       "publication_date_source": null,
-      "review_status": "source_discovery"
+      "review_status": "source_discovery",
+      "uk_context_status": "listing_page",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "aa875685e3d4f1d38452",
@@ -2519,7 +2543,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 174,
       "launch_links": []
     },
@@ -2543,7 +2567,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3443,
       "launch_links": []
     },
@@ -2567,7 +2591,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 189,
       "launch_links": []
     },
@@ -2591,7 +2615,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3402,
       "launch_links": []
     },
@@ -2615,7 +2639,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3916,
       "launch_links": []
     },
@@ -2663,7 +2687,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 1934,
+      "launch_links": []
     },
     {
       "id": "750436a070c1d7a78af6",
@@ -2709,7 +2735,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 77,
+      "launch_links": []
     },
     {
       "id": "46790885962adc6c5422",
@@ -2731,7 +2759,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 59,
+      "launch_links": []
     },
     {
       "id": "b4edf286b6d281bdcfb8",
@@ -2753,7 +2783,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 3696,
+      "launch_links": []
     },
     {
       "id": "6db210c96956b17439ee",
@@ -2775,7 +2807,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 3910,
+      "launch_links": []
     },
     {
       "id": "5d5651de3e875a60fa26",
@@ -2797,7 +2831,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 3406,
+      "launch_links": []
     },
     {
       "id": "f7c61dbf2d4db8eea27a",
@@ -2843,7 +2879,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 70,
+      "launch_links": []
     },
     {
       "id": "c8f0cf530aed59191728",
@@ -2865,7 +2903,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 85,
+      "launch_links": []
     },
     {
       "id": "c6cd5ba56730f22b7130",
@@ -2887,7 +2927,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 66,
+      "launch_links": []
     },
     {
       "id": "fbb61d31f40cb9a4026e",
@@ -2909,7 +2951,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 122,
+      "launch_links": []
     },
     {
       "id": "6bfe9fe74d1d47cf7b85",
@@ -2979,7 +3023,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 114,
+      "launch_links": []
     },
     {
       "id": "88d87fb1cae28c2bc8cc",
@@ -3025,7 +3071,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 69,
+      "launch_links": []
     },
     {
       "id": "2e69eea4321722d38b33",
@@ -3047,7 +3095,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 54,
+      "launch_links": []
     },
     {
       "id": "2660cb0b0d130921654c",
@@ -3093,14 +3143,14 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "Signify's partnership with The City of Edinburgh Council has ensured enhanced safety at Baronscourt Park, whilst providing sustainable and reliable lighting",
         "place": "Edinburgh",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.signify.com/en-gb/case-studies/edinburgh-city-council",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 2050,
@@ -3126,14 +3176,14 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…nteract NSG Group Signify partnered with NSG Group, parent company to glass manufacturer Pilkington UK, to deliver a comprehensive lighting system upgrade in the main warehouse and new RP5 textured lineUK6 float-line area[JS1.1], prioritizing decarbonisation and employee/…",
         "place": "UK",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.signify.com/en-gb/case-studies/nsg-group",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 3570,
@@ -3159,7 +3209,7 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3297,
       "launch_links": []
     },
@@ -3183,14 +3233,14 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…tructure. This pilot project, funded by the Department for Transport’s LiveLabs2 program, positions Liverpool as a leader in smart city innovation, with the potential to roll out the system city-wide",
         "place": "Liverpool",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.signify.com/en-gb/case-studies/traffic-adaptive-lighting",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 1965,
@@ -3216,7 +3266,7 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1789,
       "launch_links": []
     },
@@ -3240,14 +3290,14 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…G, world’s largest co-working space company known from Regus and Spaces, recently opened a venue at London’s iconic Battersea Power Station. This resulted in offices without windows in the co-working location. NatureConnect by Signify helped IWG to create spaces with the sens…",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.signify.com/en-gb/case-studies/iwg-battersea-london",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 1104,
@@ -3273,7 +3323,7 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1730,
       "launch_links": []
     },
@@ -3297,7 +3347,7 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1748,
       "launch_links": []
     },
@@ -3321,7 +3371,7 @@
       "publication_date_source": "official_portfolio_publication_field",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1736,
       "launch_links": []
     },
@@ -3345,7 +3395,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3369,7 +3419,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3393,7 +3443,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3417,7 +3467,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3441,7 +3491,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3465,7 +3515,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3489,7 +3539,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3513,7 +3563,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3537,7 +3587,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3561,7 +3611,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3585,7 +3635,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3609,7 +3659,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3633,7 +3683,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3657,7 +3707,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3681,7 +3731,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3705,7 +3755,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -3729,7 +3779,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1177,
       "launch_links": []
     },
@@ -3753,14 +3803,14 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "The completed project at Sixty London Wall delivers an architecturally striking and environmentally responsible lighting solution that fully supports Rabobank’s vision",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://formationlighting.com/project/rabobank/",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 2417,
@@ -3786,14 +3836,14 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…end headquarters refurbishment required a lighting scheme that blended seamlessly with its historic London setting while delivering a bright, modern workplace. Formation luminaires were specified for around 80% of the building, providing a cohesive and high-performance soluti…",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://formationlighting.com/project/global-company-hq/",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 1409,
@@ -3819,7 +3869,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1644,
       "launch_links": []
     },
@@ -3843,7 +3893,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 50,
       "launch_links": []
     },
@@ -3867,14 +3917,14 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "As part of a high-quality Cat B refurbishment of Boston Consulting Group’s 123,000 sq ft London headquarters, Formation collaborated closely with the architects, lighting designers, and main contractor to deliver a distinctive, high-performance lighting scheme acro…",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://formationlighting.com/project/boston-consulting-group/",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 1706,
@@ -3900,7 +3950,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 654,
       "launch_links": []
     },
@@ -3924,7 +3974,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 159,
       "launch_links": []
     },
@@ -3948,7 +3998,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 947,
       "launch_links": []
     },
@@ -3972,7 +4022,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 106,
       "launch_links": []
     },
@@ -3996,7 +4046,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1024,
       "launch_links": []
     },
@@ -4020,7 +4070,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 892,
       "launch_links": []
     },
@@ -4044,7 +4094,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 152,
       "launch_links": []
     },
@@ -4068,7 +4118,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1376,
       "launch_links": []
     },
@@ -4092,7 +4142,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 91,
       "launch_links": []
     },
@@ -4116,7 +4166,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 594,
       "launch_links": []
     },
@@ -4140,7 +4190,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 70,
       "launch_links": []
     },
@@ -4164,7 +4214,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 135,
       "launch_links": []
     },
@@ -4188,7 +4238,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1108,
       "launch_links": []
     },
@@ -4212,7 +4262,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 185,
       "launch_links": []
     },
@@ -4236,7 +4286,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 54,
       "launch_links": []
     },
@@ -4260,7 +4310,7 @@
       "publication_date_source": "article_jsonld",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 83,
       "launch_links": []
     },
@@ -4333,7 +4383,7 @@
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/haus-zum-falken",
       "project_year_quote": "Project date 2025",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 874,
       "launch_links": []
     },
@@ -4357,14 +4407,14 @@
       "publication_date_source": "official_listing_date",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…p between physical and emotional experience. Research presented by Ellie Brown at the University of Warwick highlights how retailers such as John Lewis invested heavily in retail development throughout the twentieth century, creating stores that blended commerce with comfort…",
         "place": "Warwick",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.fagerhult.com/en-GB/news/2026/the-evolution-of-retail-experience-insights-from-professor-laura-ugolini---part-two/",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 6206,
@@ -4434,7 +4484,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "ff1592853bc67ed82ff2",
@@ -6789,7 +6841,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 404,
+      "launch_links": []
     },
     {
       "id": "af65e770a1ea4736b386",
@@ -6811,7 +6865,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 443,
+      "launch_links": []
     },
     {
       "id": "4f8d303b00a1a75cf131",
@@ -6833,7 +6889,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 315,
+      "launch_links": []
     },
     {
       "id": "326a60a662a973d53c05",
@@ -6855,7 +6913,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 338,
+      "launch_links": []
     },
     {
       "id": "bb5903c2bcb25c88d81a",
@@ -6877,7 +6937,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 366,
+      "launch_links": []
     },
     {
       "id": "f8d6aff15d9719fefc86",
@@ -6899,7 +6961,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 211,
+      "launch_links": []
     },
     {
       "id": "7eb09e98feb77c5b2e39",
@@ -6921,7 +6985,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 354,
+      "launch_links": []
     },
     {
       "id": "0268db0c2bd0dfbde8d8",
@@ -6965,7 +7031,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 459,
+      "launch_links": []
     },
     {
       "id": "5299d3f3f4270c7ba971",
@@ -6987,7 +7055,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 444,
+      "launch_links": []
     },
     {
       "id": "c1d5364b47017d2de45d",
@@ -7009,7 +7079,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 397,
+      "launch_links": []
     },
     {
       "id": "ef2d2a49ae0d1ee52b89",
@@ -7053,7 +7125,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 293,
+      "launch_links": []
     },
     {
       "id": "3aac55a1860510a73995",
@@ -7075,7 +7149,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 488,
+      "launch_links": []
     },
     {
       "id": "da9084164b99baf5e348",
@@ -7119,7 +7195,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 321,
+      "launch_links": []
     },
     {
       "id": "ab6e0ab1e4466dbe6eb7",
@@ -7141,7 +7219,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 179,
+      "launch_links": []
     },
     {
       "id": "4d10456bd5869684e251",
@@ -7185,7 +7265,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 196,
+      "launch_links": []
     },
     {
       "id": "b964308e72af04772396",
@@ -7207,7 +7289,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/white-craig-primary-school",
       "project_year_quote": "Project date 2026",
@@ -7235,7 +7317,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/welt-museum-wien",
       "project_year_quote": "Project date 2026",
@@ -7262,7 +7344,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/vatican-necropolis",
       "project_year_quote": "Project date 2026",
@@ -7289,7 +7371,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/spar-alberschwende",
       "project_year_quote": "Project date 2026",
@@ -7316,7 +7398,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/porsche-parts-distribution-centre-tvz-",
       "project_year_quote": "Project date 2026",
@@ -7343,7 +7425,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/orelli-saal",
       "project_year_quote": "Project date 2026",
@@ -7370,7 +7452,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/lyde-green-school",
       "project_year_quote": "Project date 2026",
@@ -7398,7 +7480,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2025,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/hundertwasser-lindau",
       "project_year_quote": "Project date 2025",
@@ -7425,7 +7507,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2025,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/hadley-learning-community-secondary-school",
       "project_year_quote": "Project date 2025",
@@ -7452,10 +7534,12 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "project_year": 2026,
       "project_year_source": "https://www.zumtobel.co.uk/en-gb/cs/four-frankfurt",
-      "project_year_quote": "Project date 2026"
+      "project_year_quote": "Project date 2026",
+      "article_chars": 934,
+      "launch_links": []
     },
     {
       "id": "04f615613395b6fe14a4",
@@ -7571,7 +7655,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "ec953642d51b4a8cbc93",
@@ -7593,7 +7679,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "b61e44c955048ba72799",
@@ -7615,7 +7703,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "35dfd1767540da4780ba",
@@ -7637,7 +7727,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "732b0a067e1fb4ee2b68",
@@ -7659,7 +7751,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "f762f39fbd6bdd218043",
@@ -7681,7 +7775,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "31421f72db260a67706a",
@@ -7703,7 +7799,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "81dc80268dc0565b0bb4",
@@ -7725,7 +7823,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "d503ff147e7f1a7c8f5d",
@@ -7747,7 +7847,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "72196f481773a1ac1fdd",
@@ -7769,7 +7871,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "3c7846d37912fa0726d8",
@@ -7791,7 +7895,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 2949,
       "launch_links": []
     },
@@ -7815,7 +7919,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "1245092a17dbaf7eaf2e",
@@ -7837,7 +7941,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1883,
       "launch_links": []
     },
@@ -7861,7 +7965,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "f9a4ce08bfdbdcc61127",
@@ -7883,7 +7987,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1514,
       "launch_links": []
     },
@@ -7907,7 +8011,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "7ae77ff248c77f51dd7d",
@@ -7929,7 +8033,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1884,
       "launch_links": []
     },
@@ -7953,7 +8057,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "62f68165bf3c0d3d5181",
@@ -7975,7 +8079,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1241,
       "launch_links": []
     },
@@ -7999,7 +8103,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "18a45de9e4ecafb90d04",
@@ -8021,7 +8125,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 2463,
       "launch_links": []
     },
@@ -8045,7 +8149,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "39e0053a80373ff20524",
@@ -8091,7 +8195,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "f5d2ae5f84a81966f725",
@@ -8113,7 +8217,9 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 1593,
+      "launch_links": []
     },
     {
       "id": "7700b7c7d58ccb39ead8",
@@ -8135,7 +8241,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "3114a11f382f38999a8c",
@@ -8157,7 +8263,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3137,
       "launch_links": []
     },
@@ -8181,7 +8287,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3756,
       "launch_links": []
     },
@@ -8205,7 +8311,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 14,
       "launch_links": []
     },
@@ -8229,7 +8335,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 66,
       "launch_links": []
     },
@@ -8253,7 +8359,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1550,
       "launch_links": []
     },
@@ -8277,7 +8383,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1552,
       "launch_links": []
     },
@@ -8301,7 +8407,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 66,
       "launch_links": []
     },
@@ -8325,7 +8431,7 @@
       "publication_date_source": null,
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 72,
       "launch_links": []
     },
@@ -8348,7 +8454,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1206,
       "launch_links": []
     },
@@ -8371,7 +8477,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1872,
       "launch_links": []
     },
@@ -8394,7 +8500,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 2181,
       "launch_links": []
     },
@@ -8417,7 +8523,7 @@
       "publication_date_source": "publication_time_element",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1971,
       "launch_links": []
     },
@@ -8440,7 +8546,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 2582,
       "launch_links": []
     },
@@ -8780,7 +8886,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "1a8c8f31732ecad4b46d",
@@ -8801,7 +8909,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-09T16:22:47.755784+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 2919,
+      "launch_links": []
     },
     {
       "id": "6c93cc8165e51663f50e",
@@ -8845,7 +8955,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 105,
+      "launch_links": []
     },
     {
       "id": "editorial-008",
@@ -8867,7 +8979,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "ecf83081b1fc839c877e",
@@ -8888,7 +9000,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 178,
+      "launch_links": []
     },
     {
       "id": "7e53de4503eedbe9c432",
@@ -8909,7 +9023,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 513,
+      "launch_links": []
     },
     {
       "id": "cdc55794f0b0df5a7870",
@@ -8930,7 +9046,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 105,
+      "launch_links": []
     },
     {
       "id": "f567a6b7734c066642c0",
@@ -8951,7 +9069,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 768,
+      "launch_links": []
     },
     {
       "id": "2fb1f5e8373790c5ff9e",
@@ -8972,7 +9092,9 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 230,
+      "launch_links": []
     },
     {
       "id": "43ac71356a080f704679",
@@ -9268,7 +9390,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 0,
       "launch_links": []
     },
@@ -9290,7 +9412,9 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "editorial-012",
@@ -9312,7 +9436,9 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "editorial-013",
@@ -9378,7 +9504,9 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
+      "article_chars": 0,
+      "launch_links": []
     },
     {
       "id": "a5abfc4675508940e3d7",
@@ -9392,22 +9520,24 @@
       "source_url": "https://www.fagerhult.com/en-GB/news/2026/the-evolution-of-retail-experience-insights-from-professor-laura-ugolini/",
       "source_name": "Fagerhult UK news",
       "source_type": "official_website",
-      "scope": "UK website",
+      "scope": "UK activity evidenced",
       "first_seen": "2026-11-15",
       "published_at": "2026-08-18",
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-12T09:38:05.216741+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "We spoke with Professor Laura Ugolini , Director of the University of Wolverhampton’s Centre for the History of Retailing and Distribution (CHORD), to chart this history of retail stores and the role of lighting with in it",
         "place": "Wolverhampton",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.fagerhult.com/en-GB/news/2026/the-evolution-of-retail-experience-insights-from-professor-laura-ugolini/",
-        "checked_at": "2026-12-12T09:38:05.216741+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
-      }
+      },
+      "article_chars": 6433,
+      "launch_links": []
     },
     {
       "id": "bd4db38541542d629068",
@@ -9451,14 +9581,14 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "uk_evidence": {
         "quote": "…-focused business towards a more specification-led, project-driven model – including creating a new London division focused on high-end residential developments",
         "place": "London",
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://www.fagerhult.com/en-GB/news/2026/new-page/",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 5034,
@@ -9550,7 +9680,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "editorial-004",
@@ -9571,7 +9701,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "editorial-003",
@@ -9593,7 +9723,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 3748,
       "launch_links": []
     },
@@ -9616,7 +9746,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "cf01690160795e667ecc",
@@ -9636,7 +9766,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "uk_evidence_found",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "publication_date_source": "publication_time_element",
       "publication_date_conflict": {
         "existing": "2026-11-11",
@@ -9648,7 +9778,7 @@
         "origin": "official_article_body",
         "evidence_type": "uk_specific_activity",
         "source_url": "https://deltalight.com/en/more-inspiration/news/2026/11/deltalight-is-an-exclusive-partner-of-waf-interiors-2026-",
-        "checked_at": "2026-12-13T00:30:54.865604+00:00",
+        "checked_at": "2026-12-13T09:06:55.517922+00:00",
         "review_status": "automatically_extracted"
       },
       "article_chars": 3994,
@@ -9674,7 +9804,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 331,
       "launch_links": []
     },
@@ -9696,7 +9826,7 @@
       "date_type": "published",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "publication_date_source": "publication_time_element",
       "article_chars": 1868,
       "launch_links": []
@@ -9721,7 +9851,7 @@
       "review_status": "editorially_checked",
       "origin": "editorial_seed",
       "uk_context_status": "listing_page",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "c13ed8fecb1ea4140898",
@@ -9742,7 +9872,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "unavailable_HTTPError",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00"
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00"
     },
     {
       "id": "3537d117d16c61fb126b",
@@ -9763,7 +9893,7 @@
       "date_type": "first_seen",
       "review_status": "source_discovery",
       "uk_context_status": "no_uk_context",
-      "uk_context_checked_at": "2026-12-13T00:30:54.865604+00:00",
+      "uk_context_checked_at": "2026-12-13T09:06:55.517922+00:00",
       "article_chars": 1326,
       "launch_links": []
     }
