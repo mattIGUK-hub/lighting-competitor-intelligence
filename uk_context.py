@@ -10,7 +10,8 @@ import re
 from html.parser import HTMLParser
 from html import unescape
 from urllib.parse import urlsplit, urljoin
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from coverage_extensions import urlopen
 from monitoring_dates import publication_metadata
 from project_years import capture_project_year
 from case_video import record_video_date
@@ -99,16 +100,16 @@ class ArticleBlocks(HTMLParser):
         self.main_seen=any(x[1] for x in self.stack)
 
 
-def extract_blocks(html):
+def extract_blocks(html, limit=24):
     parser=ArticleBlocks()
     parser.feed(html)
     candidates=parser.blocks
     article=[text for text,flag,_,_ in candidates if flag]
     main=[text for text,_,flag,_ in candidates if flag]
     if len(" ".join(article))>=MIN_CHARS:
-        return article[:24]
+        return article[:limit]
     if len(" ".join(main))>=MIN_CHARS:
-        return main[:24]
+        return main[:limit]
     # Some official marketing websites render their story in generic divs,
     # without semantic main/article elements. Take nearby prose after <h1>,
     # excluding navigation, forms, footer and related-page furniture.

@@ -1,9 +1,12 @@
 """Supplementary discovery runs for every brand, including those with no Hub score."""
 import re
+import gzip
+from io import BytesIO
 from datetime import date
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from coverage_extensions import urlopen
 
 
 def extra_sources(sources):
@@ -38,25 +41,87 @@ def sitemap_links(source, headers, day):
         u = urlsplit(link)
         return u.scheme == "https" and u.netloc in {domain, "www."+domain, urlsplit(source["url"]).netloc}
     def read(link):
-        with urlopen(Request(link, headers=headers), timeout=8) as res:
+        with urlopen(Request(link, headers={**headers,"Accept":"application/xml,text/xml,*/*;q=0.1"}), timeout=8) as res:
             if not permitted(res.url):
                 raise ValueError("Unexpected sitemap domain")
             data = res.read(4000001)
+        if len(data)<=4000000 and data.startswith(b"\x1f\x8b"):
+            with gzip.GzipFile(fileobj=BytesIO(data)) as stream:
+                data = stream.read(4000001)
         if len(data)>4000000 or b"<!DOCTYPE" in data.upper() or b"<!ENTITY" in data.upper():
             raise ValueError("Unsupported sitemap")
         root = ElementTree.fromstring(data)
         if root.tag.split("}")[-1] not in {"urlset","sitemapindex"}:
             raise ValueError("Expected sitemap XML")
         return root.tag.endswith("sitemapindex"), [x.text.strip() for x in root.iter() if x.tag.split("}")[-1]=="loc" and x.text and permitted(x.text.strip())]
-    index, urls = read(source["url"])
-    topic = re.compile(r"(project|case-stud|reference|news|blog|article|insight|press|publication|guide|webinar|whitepaper|report|stories|magazine)", re.I)
-    if index:
-        children = sorted(urls, key=lambda u:(not bool(re.search(r"[/_-](gb|uk|en-gb)[/_.-]",u)), not bool(topic.search(u))))
-        urls = []
-        for child in children[:3]:
-            nested, found = read(child)
-            if not nested:
-                urls.extend(found)
+    visited = set()
+    root_url = source["url"]
+    candidates = []
+    if source.get("brand"):
+        try:
+            robots = root_url.rsplit("/",1)[0]+"/robots.txt"
+            with urlopen(Request(robots,headers={**headers,"Accept":"text/plain,*/*;q=0.1"}),timeout=5) as res:
+                if permitted(res.url):
+                    candidates = [s for s in re.findall(r"(?im)^sitemap:\s*(https://[^\s#]+)",res.read(250000).decode("utf8","replace")) if permitted(s)]
+        except Exception:
+            pass
+    if source.get("brand")=="Signify":
+        candidates.append("https://www.signify.com/sitemap-signify-en_GB-web-index.xml")
+    topic = re.compile(r"(project|case-stud|reference|news|blog|article|insight|press|publication|guide|webinar|whitepaper|report|stories|magazine|inspiration)",re.I)
+    def rank(u):
+        return (0 if re.search(r"[/_-](gb|uk|en[-_]gb)[/_.-]",u,re.I) else
+                1 if re.search(r"[/_-]en[/_.-]",u,re.I) else 2, not bool(topic.search(u)))
+    remembered = source.get("remembered")
+    if remembered and permitted(remembered):
+        candidates.insert(0,remembered)
+    candidates = sorted(dict.fromkeys(candidates),key=rank)
+    # Keep the UK root first, then sample another declared root each day.
+    if len(candidates)>2:
+        candidates = [candidates[0],candidates[1+date.fromisoformat(day).toordinal()%(len(candidates)-1)]]
+    roots = list(dict.fromkeys(candidates+[root_url]))
+    urls = []
+    for root in roots:
+        try:
+            index, entries = read(root)
+            if not entries:
+                raise ValueError("No supported sitemap entries")
+            queue = [(index,entries)]
+            budget = 6
+            while queue:
+                nested, children = queue.pop(0)
+                if not nested:
+                    urls.extend(children)
+                    continue
+                children = sorted(set(children), key=rank)
+                rest = children[2:]
+                start = date.fromisoformat(day).toordinal()*4 % max(1,len(rest))
+                for child in children[:2]+(rest[start:]+rest[:start])[:4]:
+                    if not budget:
+                        break
+                    if child in visited:
+                        continue
+                    budget -= 1
+                    visited.add(child)
+                    try:
+                        result = read(child)
+                        if result[0]:
+                            queue.insert(0,(nested,[c for c in children if c not in visited]))
+                            queue.insert(0,result)
+                            break
+                        else:
+                            urls.extend(result[1])
+                    except Exception:
+                        source["partial"] = True
+            if not urls:
+                raise ValueError("No readable child sitemaps")
+            if root != roots[-1] and not any(topic.search(urlsplit(u).path) for u in urls):
+                urls.clear()
+                continue
+            source["resolved_url"] = root
+            break
+        except Exception:
+            if root == roots[-1]:
+                raise
     hits = []
     for link in sorted(set(urls)):
         path = urlsplit(link).path.rstrip("/")
@@ -91,6 +156,10 @@ def track_listing(src, rows, status, prior, day, old):
     status["coverage"] = "Investigate" if drop or streak>=2 else "Healthy" if count else "Limited"
     if drop:
         status["drop_from"] = before
+    if not drop and status.get("search_complete") is True and not count:
+        status.update(coverage="No recent activity", empty_runs=0)
+    elif not drop and (status.get("search_complete") is False or status.get("partial")):
+        status["coverage"] = "Investigate" if streak >= 2 else "Limited"
     if src.get("secondary") or not rows or status["coverage"]!="Healthy" or len(rows)>=85:
         return
     ids = sorted({r["id"] for r in rows})

@@ -15,7 +15,8 @@ from html.parser import HTMLParser
 from html import unescape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from coverage_extensions import urlopen
 
 ROOT = Path(__file__).resolve().parent
 WATCHLIST = ROOT / "monitor_sources.json"

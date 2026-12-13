@@ -17,13 +17,15 @@ from html.parser import HTMLParser
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from coverage_extensions import urlopen
 from uk_context import fetch_article_evidence, extract_blocks, uk_activity_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
 from official_films import scan as scan_official_films
 from project_years import qualify_project
 from content_coverage import extra_sources, sitemap_links, track_listing, connect_launches
-from asset_discovery import discover_assets
+from asset_discovery import discover_assets, card_links
+from coverage_extensions import additional, names, press
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs" / "marketing-activity.json"
@@ -218,20 +220,22 @@ def extract_links(links, source, day):
     return list(best.values())
 
 
-def trade_press_rows(posts, source, day):
+def trade_press_rows(posts, source, day, audit=None):
     """Independent UK coverage is a dated review lead, not a first-party claim."""
     brand = source["brand"]
-    named = re.compile(r"\b" + re.escape(brand) + r"\b", re.I)
+    named = re.compile(r"\b" + "(?:" + "|".join(map(re.escape,names(brand))) + r")\b", re.I)
     cutoff = (datetime.fromisoformat(day).date() - timedelta(days=RETENTION_DAYS)).isoformat()
     rows = []
     for post in posts:
         link = post["link"]
         title = html.unescape(post["title"]["rendered"])
         published = datetime.fromisoformat(post["date_gmt"]).date().isoformat()
-        if not good_link(link, source) or not cutoff <= published <= day:
+        if not good_link(link, {**source,"domain":source["domain"].removeprefix("www.")}) or not cutoff <= published <= day:
             continue
         article = "<article>" + post["content"]["rendered"] + "</article>"
-        blocks = extract_blocks(article)
+        blocks = extract_blocks(article,limit=None)
+        if blocks and audit is not None:
+            audit["readable"] = audit.get("readable",0)+1
         # A search hit alone can be a substring, metadata or an unrelated mention.
         for i, block in enumerate(blocks):
             if not (named.search(title) or named.search(block)):
@@ -260,7 +264,12 @@ def fetch_source(source, day):
             rows = extract_links(sitemap_links(source, HEADERS, day), source, day)
             for item in rows:
                 item["discovery_kind"] = "sitemap"
-            return source, rows, dict(brand=source["brand"], name=source["name"], url=source["url"], status="ok", items_found=len(rows), asset_candidates_found=0)
+            return source, rows, dict(brand=source["brand"], name=source["name"], url=source["url"], status="ok", items_found=len(rows), asset_candidates_found=0,
+                resolved_url=source.get("resolved_url"), partial=bool(source.get("partial")))
+        if structured == "trade_press":
+            rows, summary = press(source,day,HEADERS,trade_press_rows)
+            return source, rows, dict(brand=source["brand"], name=source["name"], url=source["url"],
+                status="ok",items_found=len(rows),asset_candidates_found=0,**summary)
         req = Request(source.get("listing_feed", source["url"]), headers=HEADERS)
         with urlopen(req, timeout=15) as response:
             ctype = response.headers.get("Content-Type", "").lower()
@@ -272,11 +281,6 @@ def fetch_source(source, day):
             items = json.loads(raw)
             if not isinstance(items, list):
                 raise ValueError("Expected a list of project cards")
-            if structured == "trade_press":
-                rows = trade_press_rows(items, source, day)
-                return source, rows, {"brand": source["brand"], "name": source["name"],
-                    "url": source["url"], "status": "ok", "items_found": len(rows),
-                    "asset_candidates_found": 0}
             links = []
             for item in items:
                 if structured == "phos":
@@ -292,9 +296,18 @@ def fetch_source(source, day):
                         pass
         else:
             parser = Links()
-            parser.feed(raw.decode("utf-8", "replace"))
+            page = raw.decode("utf-8", "replace")
+            parser.feed(page)
             links = parser.links
-        candidates = discover_assets(links, source, day)
+        extra = [] if structured else card_links(page)
+        candidates = discover_assets(extra + links, source, day)
+        if not structured and not source.get("project_path") and source["brand"] in {"Dextra","Formation","Signify","Delta Light"}:
+            # Card descriptions aid discovery only. Never treat surrounding dates as publication dates.
+            existing = {urljoin(source["url"],h) for h,t in links if h and len(t)>=17}
+            links = links + [(h,t) for h,t in extra
+                             if h and not h.startswith("#") and urljoin(source["url"],h) not in existing and not listing_publication_date(t)]
+            if source["brand"] in {"Dextra","Formation"} and source["url"].endswith(("/news/","/latest-news/")):
+                source = dict(source, paths=["/latest-news/","/news/","/insights/","/blog/","/articles/"])
         discovered = [] if source.get("asset_only") else extract_links(links, source, day)
         for row in discovered:
             publication = publication_dates.get(row["source_url"])
@@ -315,6 +328,7 @@ def fetch_source(source, day):
         }
     except Exception as exc:
         return source, [], {
+            **({"resolved_url":source["remembered"]} if source.get("remembered") else {}),
             "brand": source["brand"], "name": source["name"],
             "url": source["url"], "status": "unavailable",
             "detail": type(exc).__name__ + ": " + str(exc)[:110],
@@ -347,6 +361,7 @@ def main():
     day = datetime.now(timezone.utc).date().isoformat()
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
     sources += list(extra_sources(sources))
+    sources += list(additional(sources))
     old = {}
     previous_payload = {}
     previous_assets = {}
@@ -357,6 +372,10 @@ def main():
             previous_assets = {r["id"]: r for r in previous_payload.get("asset_candidates", [])}
         except (ValueError, KeyError):
             old = {}
+    remembered = {s["brand"]:s["resolved_url"] for s in previous_payload.get("source_status",[]) if s.get("resolved_url")}
+    for source in sources:
+        if source.get("list_format") == "sitemap":
+            source["remembered"] = remembered.get(source["brand"])
     status = []
     seen = set()
     counts = {"checked_sources": 0, "unavailable_sources": 0, "newly_seen": 0}
@@ -371,6 +390,8 @@ def main():
         counts["checked_sources" if health["status"] == "ok" else "unavailable_sources"] += 1
         for item in discovered:
             ident = item["id"]
+            if src.get("secondary") and ident in seen:
+                continue
             if src.get("list_format")=="sitemap" and ident in old:
                 continue
             seen.add(ident)
@@ -392,6 +413,27 @@ def main():
                     previous["published_at"] = item["published_at"]
                     previous["date_type"] = "published"
                     previous["publication_date_source"] = item["publication_date_source"]
+    # Inspect one unverified HTML resource per brand per run. Never promote it to a scored record.
+    from monitoring_dates import publication_metadata
+    for brand in sorted({a["brand"] for a in previous_assets.values()}):
+        pending = [a for a in previous_assets.values() if a["brand"]==brand and a.get("asset_format")=="html"
+                   and not a.get("reported_publication") and a.get("listing_url") in {s["url"] for s in sources if s["brand"]==brand}]
+        if not pending:
+            continue
+        item = min(pending,key=lambda a:a.get("metadata_checked",""))
+        item["metadata_checked"] = day
+        try:
+            link = item["source_url"]
+            u = urlsplit(link)
+            if u.scheme != "https" or u.username or not any(s["brand"]==brand and (u.hostname==s["domain"] or u.hostname.endswith("."+s["domain"])) for s in sources):
+                continue
+            with urlopen(Request(link,headers=HEADERS),timeout=5) as res:
+                if urlsplit(res.url).hostname == u.hostname and "html" in res.headers.get("Content-Type",""):
+                    stamp, kind = publication_metadata(res.read(600000).decode("utf8","replace"))
+                    if stamp and stamp <= day:
+                        item.update(reported_publication=stamp, metadata_source=kind)
+        except Exception:
+            continue
     # Keep at least the full scoring horizon, plus a buffer for leap years.
     cutoff = (datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)).isoformat()
     kept = [r for r in old.values() if retain_record(r, cutoff)]
