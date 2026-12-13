@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:06:29+00:00",
+  "generated_at": "2026-12-13T14:15:32+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -37,8 +37,8 @@
   ],
   "counts": {
     "found": 18,
-    "added": 2,
-    "retained": 72,
+    "added": 1,
+    "retained": 74,
     "failures": 0
   },
   "records": [
@@ -178,6 +178,22 @@
       "published_at": "2026-12-03",
       "date_precision": "day",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTko2SjRUZ2NNTG1sbTk4WjdyYzZxcU55RllCQmc3UE9kRnlDRlIxYVFuQjBQaFZxTU92ZnFSTXhxV3gwek1HTjNMeXFnWGdUbGYzZEgwdkpVTkZuUm9SaGJ2bzNVenVXcDNjdVVhck93VURQV2VUOUg4Z2M5cDd6OUNzOExtOXdXSE5JeExLOU4zZDl2RVEwSw?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-13"
+    },
+    {
+      "id": "f04bc0d95c8ef8d8",
+      "competitor": "Zumtobel",
+      "headline": "A Handful of Monographs - - World-Architects",
+      "summary": "A Handful of Monographs - World-Architects",
+      "published_at": "2026-12-03",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcE01Q0g0TW1qVlZaakNhS1NmXzgtU1VJeExIS1Y4MmNsUTRuZjhQWFRKeXZ4VURhaVgxclYtbkEweUMwSXVXcWhQTDBFQ2ZQOF9SblA3eVQ1MXV2Z2xlaFFEbzhwVlA2SlVXNlBCV1l2ZXBSbDVhQXp6eF9mOHBqcmFR?oc=5",
       "source_name": "Google News RSS: Zumtobel",
       "category": "Other",
       "geography": "Unconfirmed",

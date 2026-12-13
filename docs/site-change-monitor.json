@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:07:45.988161+00:00",
+  "generated_at": "2026-12-13T14:18:39.803670+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 1,
     "new_baselines": 0
   },
   "sources": [
@@ -19,7 +19,7 @@
       "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "HTTP Error 429: Too Many Requests",
+      "detail": "429 rate limit, deferred until a later scan",
       "digest": null,
       "last_changed_at": null
     },
@@ -67,7 +67,7 @@
       "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "HTTP Error 429: Too Many Requests",
+      "detail": "429 rate limit, deferred until a later scan",
       "digest": null,
       "last_changed_at": null
     },
@@ -101,7 +101,7 @@
       "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "HTTP Error 429: Too Many Requests",
+      "detail": "429 rate limit, deferred until a later scan",
       "digest": null,
       "last_changed_at": null
     },
@@ -134,7 +134,7 @@
       "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "HTTP Error 429: Too Many Requests",
+      "detail": "429 rate limit, deferred until a later scan",
       "digest": null,
       "last_changed_at": null
     },
@@ -148,7 +148,7 @@
       "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "HTTP Error 429: Too Many Requests",
+      "detail": "429 rate limit, deferred until a later scan",
       "digest": null,
       "last_changed_at": null
     },
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "9d1f8be7fe2888c03b4c8debf6277f029f5bc4498344192895eb7f1e7aea14e0",
+      "digest": "e7da14b5393fa4a48c86ddf5f18ab65487df4f94a2b3eaefb034d5fc0f483268",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-13T09:07:38.869153+00:00"
+      "last_changed_at": "2026-12-13T14:18:32.395088+00:00"
     },
     {
       "id": "source-10",
@@ -223,7 +223,7 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "3e3f5e388664b0677f710bf0205c922e4f284daef6f64c3e9455e9c578c4e622",
       "characters": 2356,
