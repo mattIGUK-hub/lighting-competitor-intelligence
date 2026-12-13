@@ -6,7 +6,8 @@ from datetime import date
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree
 from urllib.request import Request
-from coverage_extensions import urlopen
+from coverage_extensions import urlopen, Deferred
+from urllib.error import HTTPError
 
 
 def extra_sources(sources):
@@ -54,17 +55,27 @@ def sitemap_links(source, headers, day):
         if root.tag.split("}")[-1] not in {"urlset","sitemapindex"}:
             raise ValueError("Expected sitemap XML")
         return root.tag.endswith("sitemapindex"), [x.text.strip() for x in root.iter() if x.tag.split("}")[-1]=="loc" and x.text and permitted(x.text.strip())]
+    def stop(exc):
+        if isinstance(exc,Deferred) or isinstance(exc,HTTPError) and exc.code==429:
+            raise exc
     visited = set()
     root_url = source["url"]
     candidates = []
-    if source.get("brand"):
+    erco = source.get("brand") == "ERCO"
+    if erco:
+        # Vary parity each four-day source cycle so both roots get first turn.
+        candidates = [root_url, "https://www.erco.com/legacy/sitemap.xml"]
+        ordinal = date.fromisoformat(day).toordinal()
+        if (ordinal + ordinal // 4) % 2:
+            candidates.reverse()
+    elif source.get("brand"):
         try:
             robots = root_url.rsplit("/",1)[0]+"/robots.txt"
             with urlopen(Request(robots,headers={**headers,"Accept":"text/plain,*/*;q=0.1"}),timeout=5) as res:
                 if permitted(res.url):
                     candidates = [s for s in re.findall(r"(?im)^sitemap:\s*(https://[^\s#]+)",res.read(250000).decode("utf8","replace")) if permitted(s)]
-        except Exception:
-            pass
+        except Exception as exc:
+            stop(exc)
     if source.get("brand")=="Signify":
         candidates.append("https://www.signify.com/sitemap-signify-en_GB-web-index.xml")
     topic = re.compile(r"(project|case-stud|reference|news|blog|article|insight|press|publication|guide|webinar|whitepaper|report|stories|magazine|inspiration)",re.I)
@@ -72,7 +83,7 @@ def sitemap_links(source, headers, day):
         return (0 if re.search(r"[/_-](gb|uk|en[-_]gb)[/_.-]",u,re.I) else
                 1 if re.search(r"[/_-]en[/_.-]",u,re.I) else 2, not bool(topic.search(u)))
     remembered = source.get("remembered")
-    if remembered and permitted(remembered):
+    if not erco and remembered and permitted(remembered):
         candidates.insert(0,remembered)
     candidates = sorted(dict.fromkeys(candidates),key=rank)
     # Keep the UK root first, then sample another declared root each day.
@@ -110,7 +121,8 @@ def sitemap_links(source, headers, day):
                             break
                         else:
                             urls.extend(result[1])
-                    except Exception:
+                    except Exception as exc:
+                        stop(exc)
                         source["partial"] = True
             if not urls:
                 raise ValueError("No readable child sitemaps")
@@ -119,7 +131,8 @@ def sitemap_links(source, headers, day):
                 continue
             source["resolved_url"] = root
             break
-        except Exception:
+        except Exception as exc:
+            stop(exc)
             if root == roots[-1]:
                 raise
     hits = []
@@ -146,7 +159,7 @@ def track_listing(src, rows, status, prior, day, old):
     status["secondary"] = bool(src.get("secondary"))
     status["last_productive_at"] = prior.get("last_productive_at")
     if status["status"] != "ok":
-        status["coverage"] = "Unavailable"
+        status["coverage"] = "Deferred" if status["status"]=="deferred" else "Unavailable"
         return
     if count:
         status["last_productive_at"] = day

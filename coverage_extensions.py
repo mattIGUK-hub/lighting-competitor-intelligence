@@ -16,17 +16,33 @@ _LOCKS = {}
 _NEXT = {}
 _BLOCKED = {}
 
+class Deferred(ValueError):
+    """No request sent because an earlier response imposed a cooldown."""
+
+def restore_erco(until):
+    remaining = float(until or 0) - time.time()
+    if remaining > 0:
+        _BLOCKED["erco.com"] = time.monotonic() + remaining
+        if os.getenv("RUNNER_TEMP"):
+            (Path(os.environ["RUNNER_TEMP"])/"erco-rate-limit").write_text(str(until))
+
+def erco_until():
+    remaining = _BLOCKED.get("erco.com",0) - time.monotonic()
+    return int(time.time()+remaining)+1 if remaining > 0 else None
+
 def urlopen(req, timeout=8):
     host = urlsplit(req.full_url).hostname
     key = 'erco.com' if host == 'erco.com' or host.endswith('.erco.com') else host
     # The change monitor runs in a separate process on the same Actions runner.
     marker = Path(os.environ["RUNNER_TEMP"])/"erco-rate-limit" if key=="erco.com" and os.getenv("RUNNER_TEMP") else None
     with _LOCKS.setdefault(key, threading.Lock()):
-        if (marker and marker.exists()) or time.monotonic() < _BLOCKED.get(key, 0):
-            raise ValueError('429 rate limit, deferred until a later scan')
+        if marker and marker.exists() and float(marker.read_text() or 0) > time.time():
+            raise Deferred('Waiting for ERCO cooldown')
+        if time.monotonic() < _BLOCKED.get(key, 0):
+            raise Deferred('Waiting for rate limit to clear')
         for attempt in range(2):
             time.sleep(max(0, _NEXT.get(key, 0)-time.monotonic()))
-            _NEXT[key] = time.monotonic() + (2 if key == 'erco.com' else .25)
+            _NEXT[key] = time.monotonic() + (5 if key == 'erco.com' else .25)
             try:
                 return _open(req, timeout=timeout)
             except HTTPError as exc:
@@ -38,10 +54,10 @@ def urlopen(req, timeout=8):
                     delay = int(value) if value.isdigit() else parsedate_to_datetime(value).timestamp()-time.time()
                 except (ValueError, TypeError, OverflowError):
                     pass
-                delay = max(5, delay)
+                delay = max(10 if key == 'erco.com' else 5, delay)
                 if attempt or delay > 10:
                     if marker:
-                        marker.touch()
+                        marker.write_text(str(time.time()+max(3600,delay)))
                     _BLOCKED[key] = time.monotonic()+max(3600, delay)
                     raise
                 exc.close()

@@ -167,12 +167,12 @@
     {
       "brand": "ERCO",
       "name": "ERCO reference projects",
-      "url": "https://www.erco.com/en/projects/projects-6200/",
+      "url": "https://www.erco.com/en/inspiration/",
       "domain": "erco.com",
       "paths": [
         "/projects/"
       ],
-      "project_path": "^/en/projects/[^/]+/[^/]+-[0-9]+/?$",
+      "project_path": "^/en/(?:projects/[^/]+/[^/]+-[0-9]+|inspiration/projects/[^/]+)/?$",
       "scope": "Global project portfolio"
     },
     {

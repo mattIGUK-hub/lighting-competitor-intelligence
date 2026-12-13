@@ -16,7 +16,7 @@ from html import unescape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request
-from coverage_extensions import urlopen
+from coverage_extensions import urlopen, Deferred
 
 ROOT = Path(__file__).resolve().parent
 WATCHLIST = ROOT / "monitor_sources.json"
@@ -118,7 +118,7 @@ def check_one(source, previous):
                        else previous.get("last_changed_at")
                    ))
     except (HTTPError, URLError, OSError, TimeoutError, ValueError) as exc:
-        row.update(status="error", detail=str(exc)[:160],
+        row.update(status="deferred" if isinstance(exc,Deferred) else "error", detail=str(exc)[:160],
                    digest=previous.get("digest"),
                    last_changed_at=previous.get("last_changed_at"))
     return row

@@ -18,7 +18,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.request import Request
-from coverage_extensions import urlopen
+from coverage_extensions import urlopen, Deferred, restore_erco, erco_until
 from uk_context import fetch_article_evidence, extract_blocks, uk_activity_evidence
 from monitoring_dates import RETENTION_DAYS, retain_record
 from official_films import scan as scan_official_films
@@ -257,6 +257,109 @@ def trade_press_rows(posts, source, day, audit=None):
     return rows
 
 
+def archive_pages(src, links):
+    """Only follow pagination and full indexes on the same official site."""
+    base = urlsplit(src["url"])
+    for href, _ in links:
+        if not href:
+            continue
+        u = urlsplit(urljoin(src["url"],href))
+        if u.scheme!="https" or u.netloc!=base.netloc or u.fragment:
+            continue
+        root = base.path.rstrip("/") + "/"
+        if (u.path.rstrip("/") == base.path.rstrip("/") and re.fullmatch(r"(?:page|paged|p)=[1-9]\d{0,2}",u.query)
+            or not u.query and u.path.startswith(root) and re.fullmatch(
+                r"(?:page/[1-9]\d{0,2}|all-[a-z-]+-projects-listing|archive|all-projects)/?",u.path[len(root):])):
+            yield u.geturl()
+
+
+def erco_order(sources,day):
+    rows = [s for s in sources if urlsplit(s["url"]).hostname=="www.erco.com"]
+    if rows:
+        offset = datetime.fromisoformat(day).toordinal() % len(rows)
+        return rows[offset:]+rows[:offset]
+    return []
+
+
+def scan_sources(sources,day):
+    # Serialise the rotating ERCO checks, but retain original merge order.
+    ordered = erco_order(sources,day)
+    rest = [s for s in sources if s not in ordered]
+    def erco_batch():
+        return [fetch_source(s,day) for s in ordered]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        batch = pool.submit(erco_batch)
+        results = list(pool.map(lambda s: fetch_source(s,day),rest)) + batch.result()
+    by_url = {(s["brand"],s["url"]):(s,r,h) for s,r,h in results}
+    return [by_url[s["brand"],s["url"]] for s in sources]
+
+
+def archive_fallback(results,old,day):
+    """Reuse official indexes, then check up to two deeper pages per brand.
+    Keep XML health separate. Never assign a listing-change or discovery date as publication.
+    """
+    known = {(r["brand"],r["source_url"].rstrip("/").lower()) for r in old.values()}
+    known.update((r["brand"],r["source_url"].rstrip("/").lower()) for _,rows,_ in results for r in rows)
+    for src, rows, health in results:
+        if src.get("list_format")!="sitemap" or (rows and not health.get("partial")):
+            continue
+        brand = src["brand"]
+        listings = [(s,r,h) for s,r,h in results if s["brand"]==brand and s.get("project_path")]
+        pages = {}
+        found = {}
+        checked = 0
+        def collect(items):
+            for item in items:
+                key = brand,item["source_url"].rstrip("/").lower()
+                if key not in known:
+                    found[key] = item
+        for listing,items,status in listings:
+            if status["status"]=="ok":
+                checked += 1
+                collect(status.get("_overflow",[]))
+                collect(status.get("_cards",[]))
+            for url in status.get("_pages",[]):
+                pages[url]=listing
+            if listing.get("listing_feed"):
+                pages[listing["url"]]=listing
+            if brand=="iGuzzini":
+                sector = listing["url"].rstrip("/").split("/")[-1]
+                if sector in ("urban","working","infrastructure"):
+                    pages[listing["url"]+"all-"+sector+"-projects-listing/"]=listing
+        # Other official editorial archives may also expose older pages.
+        for s,_,h in results:
+            if s["brand"]==brand and not s.get("asset_only") and not s.get("project_path") and not s.get("list_format"):
+                for url in h.get("_pages",[]):
+                    pages.setdefault(url,s)
+        urls=sorted(pages)
+        offset=datetime.fromisoformat(day).toordinal()*2 % max(1,len(urls))
+        attempted=0
+        for url in (urls[offset:]+urls[:offset])[:2]:
+            target=dict(pages[url],url=url,secondary=True,archive=True)
+            target.pop("listing_feed",None)
+            target.pop("list_format",None)
+            _, extra, report=fetch_source(target,day)
+            if report["status"]=="deferred":
+                break
+            attempted+=1
+            if report["status"]=="ok":
+                checked+=1
+                collect(extra+report.get("_overflow",[])+report.get("_cards",[]))
+        health.update(archive_checked=checked,archive_extra_pages=attempted,
+                      archive_links=len(found))
+        for key,item in found.items():
+            item["archive_source"]=True
+            # The dated listing and direct article rules stay unchanged. Never
+            # derive a publication date from an archive card or its crawl time.
+            item.update(published_at=None,date_type="first_seen",publication_date_source=None)
+            known.add(key)
+            rows.append(item)
+    for _,_,health in results:
+        health.pop("_pages",None)
+        health.pop("_overflow",None)
+        health.pop("_cards",None)
+
+
 def fetch_source(source, day):
     try:
         structured = source.get("list_format")
@@ -272,6 +375,8 @@ def fetch_source(source, day):
                 status="ok",items_found=len(rows),asset_candidates_found=0,**summary)
         req = Request(source.get("listing_feed", source["url"]), headers=HEADERS)
         with urlopen(req, timeout=15) as response:
+            if source.get("archive") and urlsplit(response.url).netloc!=urlsplit(source["url"]).netloc:
+                raise ValueError("Unexpected archive redirect")
             ctype = response.headers.get("Content-Type", "").lower()
             if not structured and "html" not in ctype:
                 raise ValueError("Expected an HTML listing")
@@ -300,6 +405,11 @@ def fetch_source(source, day):
             parser.feed(page)
             links = parser.links
         extra = [] if structured else card_links(page)
+        if source.get("cpd_index"):
+            for href,title in links:
+                u = urlsplit(urljoin(source["url"],href))
+                if (u.hostname=="www.erco.com" and re.fullmatch(r"/gb/erco-united-kingdom/(?:lighting-inclusive-spaces|the-ability-of-light-creating-inclusive-spaces|the-art-of-light-museums-conservation)/?",u.path)):
+                    extra.append((href,"CPD course "+u.path.strip("/").split("/")[-1].replace("-"," ")))
         candidates = discover_assets(extra + links, source, day)
         if not structured and not source.get("project_path") and source["brand"] in {"Dextra","Formation","Signify","Delta Light"}:
             # Card descriptions aid discovery only. Never treat surrounding dates as publication dates.
@@ -325,12 +435,15 @@ def fetch_source(source, day):
             **({"project_portfolio": True} if source.get("project_path") else {}),
             "asset_candidates_found": len(candidates),
             "_asset_candidates": candidates[:85],
+            "_cards": extract_links(extra,source,day) if source.get("project_path") else [],
+            "_overflow": discovered[85:] if source.get("project_path") else [],
+            "_pages": [] if structured else list(archive_pages(source,links))[:80],
         }
     except Exception as exc:
         return source, [], {
             **({"resolved_url":source["remembered"]} if source.get("remembered") else {}),
             "brand": source["brand"], "name": source["name"],
-            "url": source["url"], "status": "unavailable",
+            "url": source["url"], "status": "deferred" if isinstance(exc,Deferred) else "unavailable",
             "detail": type(exc).__name__ + ": " + str(exc)[:110],
         }
 
@@ -354,7 +467,8 @@ def record_source_health(payload, previous):
             else:
                 row["last_success_at"] = (previous.get("generated_at") if old.get("status") == "ok"
                                           else old.get("last_success_at"))
-                row["unavailable_since"] = old.get("unavailable_since") or payload["generated_at"]
+                if row["status"]!="deferred":
+                    row["unavailable_since"] = old.get("unavailable_since") or payload["generated_at"]
 
 
 def main():
@@ -362,6 +476,9 @@ def main():
     sources = json.loads(CONFIG.read_text(encoding="utf-8"))["sources"]
     sources += list(extra_sources(sources))
     sources += list(additional(sources))
+    sources.append(dict(brand="ERCO",name="ERCO UK CPD courses",domain="erco.com",
+        url="https://www.erco.com/gb/erco-united-kingdom/erco-lighting-uk-cpd-courses/",
+        secondary=True,cpd_index=True,asset_only=True,asset_uk_focus=True,paths=[],scope="UK education leads"))
     old = {}
     previous_payload = {}
     previous_assets = {}
@@ -379,15 +496,17 @@ def main():
     status = []
     seen = set()
     counts = {"checked_sources": 0, "unavailable_sources": 0, "newly_seen": 0}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(lambda src: fetch_source(src, day), sources))
+    restore_erco(previous_payload.get("erco_retry_after"))
+    results = scan_sources(sources,day)
+    archive_fallback(results,old,day)
+    counts["deferred_sources"]=0
     prior = {(r["brand"],r["url"]):r for r in previous_payload.get("source_status", [])}
     for src, discovered, health in results:
         track_listing(src, discovered, health, prior.get((src["brand"],src["url"]),{}), day, old)
         for candidate in health.pop("_asset_candidates", []):
             previous_assets.setdefault(candidate["id"], candidate)
         status.append(health)
-        counts["checked_sources" if health["status"] == "ok" else "unavailable_sources"] += 1
+        counts[{"ok":"checked_sources","deferred":"deferred_sources"}.get(health["status"],"unavailable_sources")] += 1
         for item in discovered:
             ident = item["id"]
             if src.get("secondary") and ident in seen:
@@ -485,6 +604,10 @@ def main():
         scans = list(pool.map(inspect, selected))
     for row, proof, state in scans:
         reviewed["articles_checked"] += 1
+        if state=="unavailable_Deferred":
+            reviewed["articles_checked"]-=1
+            reviewed["articles_deferred"]=reviewed.get("articles_deferred",0)+1
+            continue
         row["uk_context_status"] = state
         row["uk_context_checked_at"] = checked_at
         if proof:
@@ -522,6 +645,8 @@ def main():
             (r for r in previous_assets.values() if retain_record(r, cutoff)),
             key=lambda r: (r["first_seen"], r["brand"], r["title"]), reverse=True),
     }
+    if erco_until():
+        payload["erco_retry_after"]=erco_until()
     record_source_health(payload, previous_payload)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
