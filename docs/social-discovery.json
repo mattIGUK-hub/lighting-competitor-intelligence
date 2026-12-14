@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:31:41.156399+00:00",
+  "generated_at": "2026-12-14T09:50:03.523114+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -18,7 +18,8 @@
     "2026-12-10": 22,
     "2026-12-11": 22,
     "2026-12-12": 22,
-    "2026-12-13": 22
+    "2026-12-13": 22,
+    "2026-12-14": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -28,70 +29,70 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 1
+      "rejected_results": 15
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 4
+      "rejected_results": 14
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 11
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 18
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "rejected_results": 13
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 8
+      "new_candidates": 0,
+      "rejected_results": 16
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 17
+      "new_candidates": 0,
+      "rejected_results": 19
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 8
+      "new_candidates": 0,
+      "rejected_results": 9
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 11
+      "new_candidates": 1,
+      "rejected_results": 16
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 11
+      "new_candidates": 0,
+      "rejected_results": 12
     },
     {
       "brand": "Formation",
@@ -102,6 +103,25 @@
     }
   ],
   "candidates": [
+    {
+      "id": "12a1505e839198438a65a40a",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_towards-a-circular-economy-in-lighting-with-activity-7516041707918966784-nc-K",
+      "first_seen": "2026-12-14",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-10-14T07:46:24.470+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "a9473438e5973c9cbc2ed14d",
       "brand": "Dextra",
@@ -1458,7 +1478,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 70,
+  "total_retained": 71,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,

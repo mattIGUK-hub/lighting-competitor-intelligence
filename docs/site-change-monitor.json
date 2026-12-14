@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T16:17:04.725446+00:00",
+  "generated_at": "2026-12-14T09:50:03.471575+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "28a3d73a75487b955f143145c0b0baf8a414ee2f30f5768e9e402f9ab914a15e",
+      "digest": "1b7e26ed8e0d7618c43d6010fef7f676d944046e42eb1870b6919ee5f27988e6",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-13T16:16:53.791875+00:00"
+      "last_changed_at": "2026-12-14T09:49:54.328269+00:00"
     },
     {
       "id": "source-10",
@@ -223,7 +223,7 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "5d858532be91bed7995e71c03cce8c170c21cbb27717eb08106fd1e0937426ed",
       "characters": 2356,
@@ -515,10 +515,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "75782d53ecb4c10d36a6291947ea54ef0454aa18e8d6ea9e7275af7249850d07",
-      "characters": 2266,
+      "digest": "c3c9a6073e2ce94d2041be4cd7f979c61c642e6c1457d759ef8e51fec710d1b9",
+      "characters": 2044,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-13T00:31:39.390636+00:00"
+      "last_changed_at": "2026-12-14T09:50:00.315717+00:00"
     },
     {
       "id": "source-23",
