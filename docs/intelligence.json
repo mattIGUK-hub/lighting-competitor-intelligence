@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:47:02+00:00",
+  "generated_at": "2026-12-15T09:17:12+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 4
     },
     {
       "competitor": "Delta Light",
@@ -36,12 +36,28 @@
     }
   ],
   "counts": {
-    "found": 18,
-    "added": 0,
+    "found": 19,
+    "added": 1,
     "retained": 75,
     "failures": 0
   },
   "records": [
+    {
+      "id": "576a4a60ed9dbd46",
+      "competitor": "TRILUX",
+      "headline": "Shaping the customer experience with lighting from Trilux - Trending Now Sustainable Construction",
+      "summary": "Shaping the customer experience with lighting from Trilux Trending Now Sustainable Construction",
+      "published_at": "2026-12-14",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTBjVi1MY04zOVRXMFA2eTdWeU5YTTBQTXVqM0NCb25fQzZwWHNPNzl2NWI4bHM3UXlySjZ4UnNJWXUwa2hPbVp4NFlpU3QyeFBpNmZZYnZXZ3VPRzNmZU9XeU5mSzBCb1pxWWU2RDh2cXNmN0l1U3BHSHllM2FpdFdIUlVqQ0lUNDJoZkhZUUFYTjN0Y3c4Y0RqTHliTXYwN3AtRUNpZVFhVG1NcmZmYmVJZXFnY2c?oc=5",
+      "source_name": "Google News RSS: TRILUX",
+      "category": "Sustainability",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-15"
+    },
     {
       "id": "03636074a7f24e9b",
       "competitor": "Zumtobel",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:50:03.523114+00:00",
+  "generated_at": "2026-12-15T09:20:40.941206+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -19,7 +19,8 @@
     "2026-12-11": 22,
     "2026-12-12": 22,
     "2026-12-13": 22,
-    "2026-12-14": 22
+    "2026-12-14": 22,
+    "2026-12-15": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -29,70 +30,70 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 19
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 18
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
+      "new_candidates": 4,
       "rejected_results": 11
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 18
+      "new_candidates": 2,
+      "rejected_results": 13
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 17
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 16
+      "new_candidates": 1,
+      "rejected_results": 15
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 19
+      "rejected_results": 14
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 9
+      "rejected_results": 16
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 16
+      "new_candidates": 3,
+      "rejected_results": 11
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 12
+      "new_candidates": 1,
+      "rejected_results": 10
     },
     {
       "brand": "Formation",
@@ -103,6 +104,219 @@
     }
   ],
   "candidates": [
+    {
+      "id": "ed0daa0c2c893c172c55ee01",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_zumtobel-thelight-orgatec2026-activity-7526557457867857920-LFPO",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-11-12T08:12:14.631+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "df8a76ad23a2bedb7be2cd0c",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_experiences-at-euroshop-2026-activity-7428030227974438935-HcCe",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-02-13T11:00:12.477+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "add00c2e921a283d248e7480",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_signifyinnovationday-circulareconomy-advancingsustainability-activity-7472936080296775682-0cos",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-17T09:00:01.981+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "933da0a240224357ebedfa46",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_connectedlighting-customerexperience-lightingdesigner-activity-7496506406284517376-6skQ",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-08-21T10:00:05.612+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "8ac11c97cf7909d616551d7d",
+      "brand": "Fagerhult",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/fagerhult_clerkenwelldesignweek-cdw2026-designlondon-activity-7462444650059014144-nXan",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "fagerhult",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-19T10:10:50.091+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "7a779573aa23aab6edc77800",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_zumtobel-thelight-impactacoustic-activity-7504184311240204288-rAbR",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-11T14:29:20.802+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "6aa663bf61cbb954d85f578a",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_retaillighting-lightingdesign-retailinnovation-activity-7441755760008708097-4vR-",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-23T08:00:34.322+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "possible_uk_activity",
+      "uk_location_terms": [
+        "uk"
+      ],
+      "uk_activity_terms": [
+        "project"
+      ],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "438acb24036d80e37b16261e",
+      "brand": "Fagerhult",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/fagerhult_were-proud-to-shine-a-light-on-our-collaboration-activity-7440717263269302272-MAnv",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "fagerhult",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-20T11:13:57.405+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "2efa3a5dac770399ff616b62",
+      "brand": "Fagerhult",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/fagerhult_lighting-the-way-to-epbdpdf-activity-7508163811418271744-PERg",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "fagerhult",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-22T14:02:27.580+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "2e1c7382dc34a77b95378ae4",
+      "brand": "Fagerhult",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/fagerhult_premium-grade-led-and-sustainabilitypdf-activity-7462351437654667264-gGSe",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "fagerhult",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-19T04:00:26.522+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "0033279d0736f180151a9492",
+      "brand": "Dextra",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/dextra-group-plc_chery-is-a-global-automotive-manufacturer-activity-7523786238089318401-EQuP",
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "dextra-group-plc",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-11-04T16:40:24.349+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "12a1505e839198438a65a40a",
       "brand": "Signify",
@@ -1478,7 +1692,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 71,
+  "total_retained": 82,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
