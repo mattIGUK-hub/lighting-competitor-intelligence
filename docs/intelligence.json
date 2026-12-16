@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:17:12+00:00",
+  "generated_at": "2026-12-16T17:58:48+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 1
     },
     {
       "competitor": "Zumtobel",
@@ -36,12 +36,28 @@
     }
   ],
   "counts": {
-    "found": 19,
+    "found": 18,
     "added": 1,
-    "retained": 75,
+    "retained": 76,
     "failures": 0
   },
   "records": [
+    {
+      "id": "ee294a7fdfe25543",
+      "competitor": "Zumtobel",
+      "headline": "Stock List: Research Stocks from Around the World - GuruFocus",
+      "summary": "Stock List: Research Stocks from Around the World GuruFocus",
+      "published_at": "2026-12-15",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VeFN4NlFobXAxT0pWcTFIVkFpOE5tYzVJdU9pQTlLOHVzVUtqWkZjUzlpdk5EcHUtQ0NWZWtIemxlc1dNM3FmTzIzcVo5WGFIcXdrcWg3TjIxMENWMXJCb01n?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-16"
+    },
     {
       "id": "576a4a60ed9dbd46",
       "competitor": "TRILUX",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:20:40.941206+00:00",
+  "generated_at": "2026-12-16T18:02:10.824881+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -20,7 +20,8 @@
     "2026-12-12": 22,
     "2026-12-13": 22,
     "2026-12-14": 22,
-    "2026-12-15": 22
+    "2026-12-15": 22,
+    "2026-12-16": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -30,27 +31,27 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 19
+      "rejected_results": 14
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 18
+      "new_candidates": 1,
+      "rejected_results": 3
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 4,
-      "rejected_results": 11
+      "new_candidates": 1,
+      "rejected_results": 15
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 2,
+      "new_candidates": 1,
       "rejected_results": 13
     },
     {
@@ -58,14 +59,14 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 15
+      "new_candidates": 0,
+      "rejected_results": 8
     },
     {
       "brand": "Delta Light",
@@ -79,21 +80,21 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 14
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 3,
-      "rejected_results": 11
+      "new_candidates": 0,
+      "rejected_results": 12
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 10
+      "new_candidates": 0,
+      "rejected_results": 9
     },
     {
       "brand": "Formation",
@@ -104,6 +105,63 @@
     }
   ],
   "candidates": [
+    {
+      "id": "c240315f84f1ae7502fdc1f9",
+      "brand": "Fagerhult",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/fagerhult_finding-the-right-lightpdf-activity-7470448524204335104-exqY",
+      "first_seen": "2026-12-16",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "fagerhult",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-06-10T12:15:22.392+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "aa5298c220645d1c2a701f2b",
+      "brand": "ERCO",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/erco_erco-sustainabilityunfiltered-sustainablelighting-activity-7508871392386285569-QImz",
+      "first_seen": "2026-12-16",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "erco",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-24T12:54:08.029+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "62335738c4876e7e9013b090",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_aue2026-highereducation-educationlighting-activity-7503739196763713538-Q99k",
+      "first_seen": "2026-12-16",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-09-10T09:00:37.241+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "ed0daa0c2c893c172c55ee01",
       "brand": "Zumtobel",
@@ -1692,7 +1750,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 82,
+  "total_retained": 85,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
