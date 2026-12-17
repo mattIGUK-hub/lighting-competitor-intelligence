@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:58:48+00:00",
+  "generated_at": "2026-12-17T14:23:57+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 1
+      "items_discovered": 3
     },
     {
       "competitor": "Zumtobel",
@@ -36,12 +36,28 @@
     }
   ],
   "counts": {
-    "found": 18,
+    "found": 20,
     "added": 1,
-    "retained": 76,
+    "retained": 77,
     "failures": 0
   },
   "records": [
+    {
+      "id": "b84e0d8eaa075750",
+      "competitor": "Zumtobel",
+      "headline": "Troffer Lights Market Demand to Grow Through 2035 as LED Retrofits Replace Fluorescent Fixtures - IndexBox",
+      "summary": "Troffer Lights Market Demand to Grow Through 2035 as LED Retrofits Replace Fluorescent Fixtures IndexBox",
+      "published_at": "2026-12-17",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmE3SHkwRW1YemlEODdtMzNUeGxZTHloWEJQNVVNS1lwcE1jRHpKM3kwRl9EM3FYVkNGTDhTeHJDM1hKV2FoNDVEc0twSVJxcElGZFdSYklEZl90Yll4WjhzanBKZ2NJd0J6YmxGMl9ybF9DR1lSY1BMTUh3R0RrdWdGc2VmcnhlLWxlcVVuZlh0SmI5ZXVSR0tid1V0YU1LbDdVTjgzR1BhOU9CMmRCcjZNUUkyUV9ncTdxLW95OEc3Y1E?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Products",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-17"
+    },
     {
       "id": "ee294a7fdfe25543",
       "competitor": "Zumtobel",

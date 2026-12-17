@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:02:10.824881+00:00",
+  "generated_at": "2026-12-17T14:27:19.771554+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -21,7 +21,8 @@
     "2026-12-13": 22,
     "2026-12-14": 22,
     "2026-12-15": 22,
-    "2026-12-16": 22
+    "2026-12-16": 22,
+    "2026-12-17": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -31,70 +32,70 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 19
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 3
+      "new_candidates": 0,
+      "rejected_results": 17
     },
     {
       "brand": "Fagerhult",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 15
-    },
-    {
-      "brand": "Zumtobel",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 13
-    },
-    {
-      "brand": "XAL",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 16
-    },
-    {
-      "brand": "TRILUX",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 8
-    },
-    {
-      "brand": "Delta Light",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 14
-    },
-    {
-      "brand": "Phos",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 14
-    },
-    {
-      "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
       "rejected_results": 12
     },
     {
+      "brand": "Zumtobel",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 0,
+      "rejected_results": 15
+    },
+    {
+      "brand": "XAL",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 0,
+      "rejected_results": 17
+    },
+    {
+      "brand": "TRILUX",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 1,
+      "rejected_results": 13
+    },
+    {
+      "brand": "Delta Light",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 1,
+      "rejected_results": 15
+    },
+    {
+      "brand": "Phos",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 0,
+      "rejected_results": 17
+    },
+    {
+      "brand": "Signify",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 0,
+      "rejected_results": 14
+    },
+    {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 9
+      "rejected_results": 8
     },
     {
       "brand": "Formation",
@@ -105,6 +106,44 @@
     }
   ],
   "candidates": [
+    {
+      "id": "ac94d0254b2f4582334e5c37",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_deltalight-nightoflight-lightingdesign-activity-7457084372853121026-Y5OK",
+      "first_seen": "2026-12-17",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-05-04T15:11:00.416+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "8fb7a70fc153e7e5ee5ad5d0",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_lightbuilding2026-trilux-lightspacesdialogue-activity-7437564019638550528-s_T3",
+      "first_seen": "2026-12-17",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-11T18:24:05.539+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "c240315f84f1ae7502fdc1f9",
       "brand": "Fagerhult",
@@ -1750,7 +1789,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 85,
+  "total_retained": 87,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
