@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:27:19.771554+00:00",
+  "generated_at": "2026-12-18T13:58:17.420451+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -22,7 +22,8 @@
     "2026-12-14": 22,
     "2026-12-15": 22,
     "2026-12-16": 22,
-    "2026-12-17": 22
+    "2026-12-17": 22,
+    "2026-12-18": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -39,7 +40,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 15
     },
     {
       "brand": "Fagerhult",
@@ -52,43 +53,43 @@
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 15
+      "new_candidates": 1,
+      "rejected_results": 12
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 13
+      "new_candidates": 0,
+      "rejected_results": 14
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 1,
-      "rejected_results": 15
+      "rejected_results": 11
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 14
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 16
     },
     {
       "brand": "Dextra",
@@ -106,6 +107,44 @@
     }
   ],
   "candidates": [
+    {
+      "id": "ec16ca2e7b3d7b303a25e301",
+      "brand": "Delta Light",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/delta-light_euroshop2026-retail-lightingsolutions-activity-7433171628240302081-_PX7",
+      "first_seen": "2026-12-18",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "delta-light",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-02-27T15:30:17.823+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "bba6ab551769ac8fb0d57218",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_zumtobel-thelight-sustainability-activity-7533473786306723840-1FrV",
+      "first_seen": "2026-12-18",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-12-01T10:15:15.830+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "ac94d0254b2f4582334e5c37",
       "brand": "Delta Light",
@@ -1789,7 +1828,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 87,
+  "total_retained": 89,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,

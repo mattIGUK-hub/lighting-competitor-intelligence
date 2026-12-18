@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:27:19.685646+00:00",
+  "generated_at": "2026-12-18T13:58:17.356296+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 4,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "deca4e7d14f986ddbb72a08f1fc839cd041ccf828b82fed1f27bc9b267658a66",
+      "digest": "611e751cd413cd80a29631216bef25c0d30d6ffc40e673ad8e3c5618e4314557",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-17T14:27:09.885833+00:00"
+      "last_changed_at": "2026-12-18T13:58:09.100086+00:00"
     },
     {
       "id": "source-10",
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "d685c2ad3541bc137546629ffa31957760488c6819bce80bb584712c25431ea1",
+      "digest": "6623a222dd9ff265e341c5f433c023e534343e3d0b0783b6a97d6c1bca2c488c",
       "characters": 2356,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-17T14:27:09.995668+00:00"
+      "last_changed_at": "2026-12-18T13:58:08.993077+00:00"
     },
     {
       "id": "source-12",
@@ -515,10 +515,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "c3c9a6073e2ce94d2041be4cd7f979c61c642e6c1457d759ef8e51fec710d1b9",
-      "characters": 2044,
+      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
+      "characters": 2085,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-16T18:02:08.661282+00:00"
+      "last_changed_at": "2026-12-18T13:58:15.190767+00:00"
     },
     {
       "id": "source-23",
@@ -626,10 +626,10 @@
         "Website"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "20362ff4376e1f339e5d639d23cd346d477b06a1c7f5a904df257f8458ebd74f",
-      "characters": 2187,
+      "digest": "efd1ac08009d170daca1305b3973f23f662717a5f015282c3feb29167865fb48",
+      "characters": 2259,
       "block_hashes": [
         "4c9bdd66772cbd8d",
         "407ccb1696547f34",
@@ -651,7 +651,7 @@
         "0fa216456f619158"
       ],
       "change_snippets": [],
-      "last_changed_at": null
+      "last_changed_at": "2026-12-18T13:58:16.802634+00:00"
     },
     {
       "id": "website-formation",

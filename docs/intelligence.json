@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:23:57+00:00",
+  "generated_at": "2026-12-18T13:55:22+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 5
     },
     {
       "competitor": "Zumtobel",
@@ -36,12 +36,44 @@
     }
   ],
   "counts": {
-    "found": 20,
-    "added": 1,
-    "retained": 77,
+    "found": 22,
+    "added": 2,
+    "retained": 78,
     "failures": 0
   },
   "records": [
+    {
+      "id": "8502e3cb39c53e69",
+      "competitor": "Fagerhult",
+      "headline": "Aktiespararna sees predominantly downside in Fagerhult, recommends sell - www.marketscreener.com",
+      "summary": "Aktiespararna sees predominantly downside in Fagerhult, recommends sell www.marketscreener.com",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMlhtcmtIOWZaOFpsanJHNGcwempZa3FsSXJUV1Fud2xNUjZjeDBZQW1YUXI4a2VUdXpuZkdtRWlUSHhxMXhrV2J3dkN3cElESUJCc2otanVMaWpHM2JUTk5ObXRTWlpmbmdkcnB0cWcyei1SZlB1UGVialp1N1l6WGp6LVVlT1NzMkhrME9aQnZmMi10ZlpsbUJZeVQ1Q2paa2NIRF9pWndkMUVDcTdSN1phYUVYZThlZ0ViR0dmRXU?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-18"
+    },
+    {
+      "id": "72dfb674aaeb2c2a",
+      "competitor": "Fagerhult",
+      "headline": "EFN and Di continue to see issuance risk at Fagerhult - www.marketscreener.com",
+      "summary": "EFN and Di continue to see issuance risk at Fagerhult www.marketscreener.com",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXRmOGZFNFpoMXlvT0xNNUdBVkhQQ1RLbG80WkE4dXhnNXdqYV96UXc1d3B5Z2piMUhRYzM3aldFR1QwRjgyN0dUbGhGRXA4OTgwS1phUWRuQ1RrSEpHOENnajVYeUFZTmhjM01mbzVEQTVkZFpLcXptaXNmSmFNdlVEX21IRlhBVnBvQWVMa0p5MlBCQmRhUVBKanpSTHRGUWlDV1k1emU4UQ?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-18"
+    },
     {
       "id": "b84e0d8eaa075750",
       "competitor": "Zumtobel",
