@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:55:22+00:00",
+  "generated_at": "2026-12-19T13:15:26+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -22,7 +22,7 @@
     {
       "competitor": "XAL",
       "status": "ok",
-      "items_discovered": 1
+      "items_discovered": 0
     },
     {
       "competitor": "TRILUX",
@@ -32,13 +32,13 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 5
     }
   ],
   "counts": {
-    "found": 22,
-    "added": 2,
-    "retained": 78,
+    "found": 24,
+    "added": 3,
+    "retained": 80,
     "failures": 0
   },
   "records": [
@@ -73,6 +73,22 @@
       "verification": "needs_review",
       "brand_match": true,
       "collected_at": "2026-12-18"
+    },
+    {
+      "id": "1558f487cd1b2aaa",
+      "competitor": "Delta Light",
+      "headline": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation - Dezeen",
+      "summary": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation Dezeen",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVVHQ2dRWEYzeVRJMF8tU2tXSi1OMGpkVDhqZXpxM1hodzdSZFRmQnE0Nl84YTF2Z3EtZi0xSWdaVF82M0owWnRvQXJ2SlJrQW1Cd0hRVW96SDZhUmpYVjY1cHJ4X2ZNWTkxanF0bDQtVkFQYl9rWTk3M1JsWWJZSU1qZ1ZRRm1pc2pITmNBTHp2TFE?oc=5",
+      "source_name": "Google News RSS: Delta Light",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-19"
     },
     {
       "id": "b84e0d8eaa075750",
@@ -297,6 +313,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-12-03"
+    },
+    {
+      "id": "1576a2088824a92f",
+      "competitor": "Zumtobel",
+      "headline": "As AI demand soars, is sustainable data centre growth still possible? - Data Centre Solutions",
+      "summary": "As AI demand soars, is sustainable data centre growth still possible? Data Centre Solutions",
+      "published_at": "2026-12-02",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHhaZ0dDUFltQnRUNnZWaVBLdi1TdU9FbTdzVlBnTTRUbldwQWd2QkxEUkJNUnpWR1VJTERHUnJmOEdkaXpDcTZYVGZwLXZ3RFo0REJrVWRLdTRCSF9YSVhFTVdZMFllNWVLZ2hVd1AwLVNzX3pFeFNZQ0RsX0dhN0dwWlQtb3JINzk3UHF6SG1xc0NoTF83OHdNWU1URXd2cjBQUUs4cmowWnBfM3pDYmU5aXdFNUl4N3c?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Sustainability",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-19"
     },
     {
       "id": "3b5c89d61787801e",
@@ -713,6 +745,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-12-06"
+    },
+    {
+      "id": "05a47c0fa7a13487",
+      "competitor": "Delta Light",
+      "headline": "Belgian Design Makes Its U.S. Debut in California, Nov. 11–13 - Milwaukee Journal Sentinel",
+      "summary": "Belgian Design Makes Its U.S. Debut in California, Nov. 11–13 Milwaukee Journal Sentinel",
+      "published_at": "2026-11-11",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUpBYVZReXZDS1ZoLVREV3JrWDlMU1FtZDg1QW40SEw3aEF5QlJzcE1PRXRLTUZkSFE5MnFtUVJudWdUM0xqc2tuaER5dU1DVGVCX1hsTnFlbjZyQ2M3RkN3dnUwTEVRek9GWkJFLTA3SmhsVUJob1IxbFAydTAxMi0ycTZyWm5DUEg1eXpLUWlGaFhWZ0UxWTFmdExUcnBDNDMwaWZNRWhIS0h3eHg2SA?oc=5",
+      "source_name": "Google News RSS: Delta Light",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-19"
     },
     {
       "id": "cc0e012d03fd6a9d",

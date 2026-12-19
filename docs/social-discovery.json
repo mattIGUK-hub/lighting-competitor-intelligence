@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:58:17.420451+00:00",
+  "generated_at": "2026-12-19T13:18:03.463259+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -23,7 +23,8 @@
     "2026-12-15": 22,
     "2026-12-16": 22,
     "2026-12-17": 22,
-    "2026-12-18": 22
+    "2026-12-18": 22,
+    "2026-12-19": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -32,15 +33,15 @@
       "brand": "iGuzzini",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 19
+      "new_candidates": 1,
+      "rejected_results": 17
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 17
     },
     {
       "brand": "Fagerhult",
@@ -54,49 +55,49 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 1,
-      "rejected_results": 12
+      "rejected_results": 14
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 14
+      "new_candidates": 1,
+      "rejected_results": 13
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 11
+      "new_candidates": 0,
+      "rejected_results": 15
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 17
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 8
+      "rejected_results": 9
     },
     {
       "brand": "Formation",
@@ -107,6 +108,63 @@
     }
   ],
   "candidates": [
+    {
+      "id": "a23c8bde6ec7120724a877e8",
+      "brand": "TRILUX",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/trilux_efficiency-refurbishment-sustainability-activity-7417536248170450944-ywIu",
+      "first_seen": "2026-12-19",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "trilux",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-01-15T12:00:52.723+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "49fee243d4c60789d1f598ea",
+      "brand": "iGuzzini",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/iguzzini_iguzzini-lightthatmoves-activity-7536473836377243648-gODO",
+      "first_seen": "2026-12-19",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "iguzzini",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-12-09T16:56:23.505+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
+    {
+      "id": "18760379b5e6626dc42f44a3",
+      "brand": "Zumtobel",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/zumtobel-lighting_zumtobel-thelight-energysavingawards-activity-7536415385588260864-WBxA",
+      "first_seen": "2026-12-19",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "zumtobel-lighting",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-12-09T13:04:07.751+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "ec16ca2e7b3d7b303a25e301",
       "brand": "Delta Light",
@@ -1828,7 +1886,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 89,
+  "total_retained": 92,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
