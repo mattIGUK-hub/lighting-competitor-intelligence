@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:18:03.463259+00:00",
+  "generated_at": "2026-12-20T13:24:58.403415+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -24,7 +24,8 @@
     "2026-12-16": 22,
     "2026-12-17": 22,
     "2026-12-18": 22,
-    "2026-12-19": 22
+    "2026-12-19": 22,
+    "2026-12-20": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -33,29 +34,29 @@
       "brand": "iGuzzini",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 17
+      "new_candidates": 0,
+      "rejected_results": 18
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 14
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 14
+      "new_candidates": 0,
+      "rejected_results": 10
     },
     {
       "brand": "XAL",
@@ -68,7 +69,7 @@
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "rejected_results": 13
     },
     {
@@ -76,28 +77,28 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 13
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 14
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 15
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 9
+      "rejected_results": 8
     },
     {
       "brand": "Formation",
