@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:22:28+00:00",
+  "generated_at": "2026-12-21T16:53:29+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 6
+      "items_discovered": 5
     },
     {
       "competitor": "Zumtobel",
@@ -36,8 +36,8 @@
     }
   ],
   "counts": {
-    "found": 24,
-    "added": 0,
+    "found": 23,
+    "added": 2,
     "retained": 83,
     "failures": 0
   },
@@ -1003,6 +1003,22 @@
       "collected_at": "2026-11-23"
     },
     {
+      "id": "fc0018d751ca4a31",
+      "competitor": "Zumtobel",
+      "headline": "San Dinh S.T.U.D.I.O Talk #01 × Snøhetta: Where Culture Shapes the Architecture of Tomorrow - Sun Group",
+      "summary": "San Dinh S.T.U.D.I.O Talk #01 × Snøhetta: Where Culture Shapes the Architecture of Tomorrow Sun Group",
+      "published_at": "2026-10-29",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFo5bWJZNlNTdDNKTEdRcGJJM2Nwb1ZTcDh5Ukk2aFNnUktSaUNZc3I0NWxJRThSZUp2aEd2ODJVYW1aNDRqQk5CaXBOdlgxcjNZRDNndHF0bWxFb3JOT0RJc2R0N1RPUkU0NXdDdzlXMlN5MktyR0pYNG9UZnNiTmFPMlVZdWVZTm01QmdhYmprNzdvRnhOQmJncjNFcjNHTlZGRXhPQUhVS2FpdlNfa3JvREhXaERWLXZyRi1ZYzQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-21"
+    },
+    {
       "id": "eee380e651236f02",
       "competitor": "Fagerhult",
       "headline": "Interim Report Q3 January – September 2026 - TradingView",
@@ -1129,6 +1145,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-29"
+    },
+    {
+      "id": "a2bbed5205268488",
+      "competitor": "Zumtobel",
+      "headline": "Smart Lighting Industry worth $20.50 billion by 2032 - MarketsandMarkets",
+      "summary": "Smart Lighting Industry worth $20.50 billion by 2032 MarketsandMarkets",
+      "published_at": "2026-10-13",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13UXVCRXZpOFp2Rkt1UTlxcHBfekFuWjBLTlUwU1pwMTFjQjE3TEo2d1VGQ1JyaE9yMjU0Ui13QTRjQlpuRGFxSE40TG5yUnJiczBlR0NZdWVrT203eGlKekhQQ05lVWc3WDNqZ2FJMkJJa1RQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-21"
     },
     {
       "id": "3912707f7875859b",
