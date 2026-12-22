@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:55:54.805016+00:00",
+  "generated_at": "2026-12-22T15:03:37.608968+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -26,7 +26,8 @@
     "2026-12-18": 22,
     "2026-12-19": 22,
     "2026-12-20": 22,
-    "2026-12-21": 22
+    "2026-12-21": 22,
+    "2026-12-22": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -43,7 +44,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "Fagerhult",
@@ -64,42 +65,42 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 12
+      "new_candidates": 0,
+      "rejected_results": 13
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 15
     },
     {
       "brand": "Phos",
-      "status": "ok",
-      "searches_attempted": 2,
-      "new_candidates": 2,
-      "rejected_results": 12
-    },
-    {
-      "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
       "rejected_results": 15
     },
     {
+      "brand": "Signify",
+      "status": "ok",
+      "searches_attempted": 2,
+      "new_candidates": 1,
+      "rejected_results": 16
+    },
+    {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 8
+      "rejected_results": 10
     },
     {
       "brand": "Formation",
@@ -110,6 +111,25 @@
     }
   ],
   "candidates": [
+    {
+      "id": "9f913ab2bbc531eab22e73ec",
+      "brand": "Signify",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/signifycompany_datacentreinfrastructure-dcpoweredlighting-activity-7435610146074071040-9VYU",
+      "first_seen": "2026-12-22",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "signifycompany",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-03-06T09:00:05.780+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "e7940f1a474ddb0a2b75d2cb",
       "brand": "Phos",
@@ -1945,7 +1965,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 95,
+  "total_retained": 96,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,
