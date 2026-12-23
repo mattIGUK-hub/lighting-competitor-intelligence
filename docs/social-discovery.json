@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:03:37.608968+00:00",
+  "generated_at": "2026-12-23T11:58:08.713453+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -27,7 +27,8 @@
     "2026-12-19": 22,
     "2026-12-20": 22,
     "2026-12-21": 22,
-    "2026-12-22": 22
+    "2026-12-22": 22,
+    "2026-12-23": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -37,7 +38,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 18
     },
     {
       "brand": "ERCO",
@@ -51,21 +52,21 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 14
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 11
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 0,
-      "rejected_results": 17
+      "new_candidates": 1,
+      "rejected_results": 16
     },
     {
       "brand": "TRILUX",
@@ -79,28 +80,28 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 13
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 11
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
-      "rejected_results": 16
+      "new_candidates": 0,
+      "rejected_results": 15
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 10
+      "rejected_results": 8
     },
     {
       "brand": "Formation",
@@ -111,6 +112,25 @@
     }
   ],
   "candidates": [
+    {
+      "id": "17a55dbb0b5089a2331a8df3",
+      "brand": "XAL",
+      "platform": "LinkedIn",
+      "source_url": "https://www.linkedin.com/posts/xal_more-light-less-energy-the-architecturally-activity-7513976522953650176-7_iv",
+      "first_seen": "2026-12-23",
+      "published_at": null,
+      "review_status": "unverified_social_candidate",
+      "publisher_check": "official_account_url_prefix_match",
+      "publisher_account": "xal",
+      "discovery_method": "public_search",
+      "estimated_created_at": "2026-10-08T15:00:06.005+00:00",
+      "date_method": "linkedin_activity_id_undocumented",
+      "date_verified": false,
+      "uk_screen_status": "no_clear_uk_context",
+      "uk_location_terms": [],
+      "uk_activity_terms": [],
+      "uk_relevance_verified": false
+    },
     {
       "id": "9f913ab2bbc531eab22e73ec",
       "brand": "Signify",
@@ -1965,7 +1985,7 @@
       "uk_relevance_verified": false
     }
   ],
-  "total_retained": 96,
+  "total_retained": 97,
   "publisher_filter": "exact_company_post_slug",
   "date_estimation_version": 1,
   "uk_screen_version": 1,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:00:29+00:00",
+  "generated_at": "2026-12-23T11:55:19+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 4
     },
     {
       "competitor": "Delta Light",
@@ -36,12 +36,28 @@
     }
   ],
   "counts": {
-    "found": 22,
+    "found": 23,
     "added": 1,
-    "retained": 85,
+    "retained": 86,
     "failures": 0
   },
   "records": [
+    {
+      "id": "7ebf16ad606a9d0f",
+      "competitor": "Zumtobel",
+      "headline": "Recessed Lights Market Demand to Advance by 2035 as LED Retrofits and Construction Sustain Investment - IndexBox",
+      "summary": "Recessed Lights Market Demand to Advance by 2035 as LED Retrofits and Construction Sustain Investment IndexBox",
+      "published_at": "2026-12-23",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQemhHRkp5azhWWG9SX1M4dDRpYzZFNk81amZRalVlcERZam11RGl0STV4Y2xxRnRiLXVTYnlLeTBOb0VBVWVsdE80eUpfZ2JodDN2UDlwd0htTVZPWHVLV2d4QXJISkl5cWo5OXNCdkJNYllOamZTLUdQZ0pYcENlb1h3cG91T1RuV2stQU0yNGVVdlRkdHhlY0NrcHF2VE44NW9NeGJocGI4Q0xCWjNMT1dBNXljbTZaUjNuWTNkT3Roei1jN2YtUmdlRQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Products",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-23"
+    },
     {
       "id": "8502e3cb39c53e69",
       "competitor": "Fagerhult",
