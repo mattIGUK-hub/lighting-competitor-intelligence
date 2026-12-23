@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:55:19+00:00",
+  "generated_at": "2026-12-23T14:54:54+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -11,8 +11,8 @@
     },
     {
       "competitor": "Fagerhult",
-      "status": "ok",
-      "items_discovered": 5
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "Zumtobel",
@@ -36,10 +36,10 @@
     }
   ],
   "counts": {
-    "found": 23,
+    "found": 18,
     "added": 1,
-    "retained": 86,
-    "failures": 0
+    "retained": 87,
+    "failures": 1
   },
   "records": [
     {
@@ -52,6 +52,22 @@
       "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQemhHRkp5azhWWG9SX1M4dDRpYzZFNk81amZRalVlcERZam11RGl0STV4Y2xxRnRiLXVTYnlLeTBOb0VBVWVsdE80eUpfZ2JodDN2UDlwd0htTVZPWHVLV2d4QXJISkl5cWo5OXNCdkJNYllOamZTLUdQZ0pYcENlb1h3cG91T1RuV2stQU0yNGVVdlRkdHhlY0NrcHF2VE44NW9NeGJocGI4Q0xCWjNMT1dBNXljbTZaUjNuWTNkT3Roei1jN2YtUmdlRQ?oc=5",
       "source_name": "Google News RSS: Zumtobel",
       "category": "Products",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-23"
+    },
+    {
+      "id": "0234db038ff008f0",
+      "competitor": "Zumtobel",
+      "headline": "Smart Lighting Market Size, AI, IoT Trends & Forecast 2032 - MarketsandMarkets",
+      "summary": "Smart Lighting Market Size, AI, IoT Trends & Forecast 2032 MarketsandMarkets",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1J4UUc5c2FpM3ktTGZlbGhVTW9YUFlYMHBlWXAzYlRWdWZSZjFHOEY2Sjh2VTQ3eGZoNUhfVWc1ZnZTSjM3NEExdWhWSDNKcjBVWmQ3MUR0TGtzYlNwRlJqTGtZZFVWNTZpMVdUS2lVNVZYSGQ3akU1YzNjOXFtV1FsUkNyUQ?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
       "geography": "Unconfirmed",
       "origin": "automated_discovery",
       "verification": "needs_review",
