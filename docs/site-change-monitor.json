@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:26:33.294688+00:00",
+  "generated_at": "2026-12-24T20:50:20.221464+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -160,7 +160,7 @@
         "Content"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "cc80fb550b56bcf58db81e4f7119a64644677364515e8125e2e3a1c8910bbbf1",
       "characters": 1824,
@@ -223,9 +223,9 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "6d714f6aa4d5b6b4ef0b4e111a9f81e402c3c88c406db17592867b135f50177f",
+      "digest": "0ea50939cca3d11594201aa4e893e83ed9fdc005609f5b3b013f63691993f6b2",
       "characters": 2358,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-24T13:28:48.443671+00:00"
+      "last_changed_at": "2026-12-24T20:50:12.598177+00:00"
     },
     {
       "id": "source-12",
