@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:52:39.532456+00:00",
+  "generated_at": "2026-12-24T14:56:02.116568+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
-    "checked": 17,
-    "unavailable": 10,
+    "checked": 18,
+    "unavailable": 9,
     "changed": 0,
     "new_baselines": 0
   },
@@ -159,11 +159,18 @@
       "categories": [
         "Content"
       ],
-      "status": "error",
+      "status": "ok",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "The read operation timed out",
       "digest": "cc80fb550b56bcf58db81e4f7119a64644677364515e8125e2e3a1c8910bbbf1",
+      "characters": 1824,
+      "block_hashes": [
+        "d7e764dab9b79ba2",
+        "c54e6209f986c9b7",
+        "48db0ba01794b15e",
+        "09068ee382366045"
+      ],
+      "change_snippets": [],
       "last_changed_at": "2026-12-24T13:29:01.876191+00:00"
     },
     {
