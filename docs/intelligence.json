@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:52:11+00:00",
+  "generated_at": "2026-12-24T16:48:33+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -31,15 +31,15 @@
     },
     {
       "competitor": "Delta Light",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 4
     }
   ],
   "counts": {
-    "found": 17,
+    "found": 21,
     "added": 0,
     "retained": 89,
-    "failures": 1
+    "failures": 0
   },
   "records": [
     {
