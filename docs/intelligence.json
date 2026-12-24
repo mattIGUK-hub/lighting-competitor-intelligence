@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:54:54+00:00",
+  "generated_at": "2026-12-24T11:42:20+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -11,8 +11,8 @@
     },
     {
       "competitor": "Fagerhult",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 4
     },
     {
       "competitor": "Zumtobel",
@@ -36,10 +36,10 @@
     }
   ],
   "counts": {
-    "found": 18,
+    "found": 22,
     "added": 1,
-    "retained": 87,
-    "failures": 1
+    "retained": 88,
+    "failures": 0
   },
   "records": [
     {
@@ -361,6 +361,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-12-19"
+    },
+    {
+      "id": "0c04fb1cc9fadabc",
+      "competitor": "Zumtobel",
+      "headline": "As AI demand soars, is sustainable data centre growth still possible? - Data Centre Solutions",
+      "summary": "As AI demand soars, is sustainable data centre growth still possible? Data Centre Solutions",
+      "published_at": "2026-12-02",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEc1OS03ZFdQcTFVdFJvWTg0R1BQalo1RVpwVThhT0JFcUpDWWh5c1RKREFUeGdtaUlOanVhQ1RaTXhPdF9xc0ZPSmpncnAzeThDRkVzSS12Ym9oUDhmM1prOWhZM0l6R1hBNEtOYWZmRl9yNW8xR3I5bDU2b0sxRmszUW5uX3ktMWlZNU14eERTNkc0R2VKQUJxdVZQbVVzcV9oXzRZWFp1MUg1?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Sustainability",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-24"
     },
     {
       "id": "3b5c89d61787801e",

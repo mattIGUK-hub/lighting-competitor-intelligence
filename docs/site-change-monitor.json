@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:57:49.499494+00:00",
+  "generated_at": "2026-12-24T11:47:07.901206+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "a07261906338363c0f2c112e2618909ac3938a946587dc84744e599ddc50a64b",
+      "digest": "cc80fb550b56bcf58db81e4f7119a64644677364515e8125e2e3a1c8910bbbf1",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-23T14:57:42.402367+00:00"
+      "last_changed_at": "2026-12-24T11:47:07.438762+00:00"
     },
     {
       "id": "source-10",
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "d0aa7e1bc07b672a8bfb88d83e818af4ce9f878d2261071e4d20f916c8eda293",
+      "digest": "f09a1edbc3a605981de2a9b3162deab6f2c44f6818de441e6a338c72b9ff7df3",
       "characters": 2358,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-23T14:57:42.242812+00:00"
+      "last_changed_at": "2026-12-24T11:46:55.173258+00:00"
     },
     {
       "id": "source-12",
@@ -517,8 +517,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
-      "characters": 2085,
+      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
+      "characters": 2307,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-23T14:57:47.673369+00:00"
+      "last_changed_at": "2026-12-24T11:47:05.145617+00:00"
     },
     {
       "id": "source-23",
