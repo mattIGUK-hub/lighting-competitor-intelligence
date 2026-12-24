@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import concurrent.futures
 import hashlib
+from time import monotonic
 import html
 import json
 import re
@@ -281,15 +282,33 @@ def erco_order(sources,day):
     return []
 
 
+def parallel_sites(items, site, work, phase):
+    """Keep each site's queue serial, overlap independent sites, restore input order."""
+    started = monotonic()
+    queues = {}
+    output = [None] * len(items)
+    for i, item in enumerate(items):
+        host = (urlsplit(site(item)).hostname or "").lower()
+        key = "erco.com" if host == "erco.com" or host.endswith(".erco.com") else host
+        queues.setdefault(key, []).append((i, item))
+
+    def visit(queue):
+        for i, item in queue:
+            output[i] = work(item)
+
+    # Existing coverage_extensions cooldowns apply to every request, including redirects.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        list(pool.map(visit, sorted(queues.values(), key=len, reverse=True)))
+    print(f"{phase}: {len(items)} checks, {len(queues)} sites, {monotonic()-started:.1f}s")
+    return output
+
+
 def scan_sources(sources,day):
     # Serialise the rotating ERCO checks, but retain original merge order.
     ordered = erco_order(sources,day)
     rest = [s for s in sources if s not in ordered]
-    def erco_batch():
-        return [fetch_source(s,day) for s in ordered]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        batch = pool.submit(erco_batch)
-        results = list(pool.map(lambda s: fetch_source(s,day),rest)) + batch.result()
+    results = parallel_sites(ordered + rest, lambda s: s["url"],
+                             lambda s: fetch_source(s, day), "Official sources")
     by_url = {(s["brand"],s["url"]):(s,r,h) for s,r,h in results}
     return [by_url[s["brand"],s["url"]] for s in sources]
 
@@ -534,25 +553,31 @@ def main():
                     previous["publication_date_source"] = item["publication_date_source"]
     # Inspect one unverified HTML resource per brand per run. Never promote it to a scored record.
     from monitoring_dates import publication_metadata
+    pending_assets = []
     for brand in sorted({a["brand"] for a in previous_assets.values()}):
         pending = [a for a in previous_assets.values() if a["brand"]==brand and a.get("asset_format")=="html"
                    and not a.get("reported_publication") and a.get("listing_url") in {s["url"] for s in sources if s["brand"]==brand}]
         if not pending:
             continue
         item = min(pending,key=lambda a:a.get("metadata_checked",""))
+        pending_assets.append(item)
+
+    def check_asset(item):
+        brand = item["brand"]
         item["metadata_checked"] = day
         try:
             link = item["source_url"]
             u = urlsplit(link)
             if u.scheme != "https" or u.username or not any(s["brand"]==brand and (u.hostname==s["domain"] or u.hostname.endswith("."+s["domain"])) for s in sources):
-                continue
+                return
             with urlopen(Request(link,headers=HEADERS),timeout=5) as res:
                 if urlsplit(res.url).hostname == u.hostname and "html" in res.headers.get("Content-Type",""):
                     stamp, kind = publication_metadata(res.read(600000).decode("utf8","replace"))
                     if stamp and stamp <= day:
                         item.update(reported_publication=stamp, metadata_source=kind)
         except Exception:
-            continue
+            return
+    parallel_sites(pending_assets, lambda a: a.get("source_url") or "", check_asset, "Asset metadata")
     # Keep at least the full scoring horizon, plus a buffer for leap years.
     cutoff = (datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)).isoformat()
     kept = [r for r in old.values() if retain_record(r, cutoff)]
@@ -600,8 +625,8 @@ def main():
     def inspect(row):
         proof, state = fetch_article_evidence(row, allowed_domains, checked_at, timeout=11)
         return row, proof, state
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        scans = list(pool.map(inspect, selected))
+    scans = parallel_sites(selected, lambda r: r.get("source_url") or "",
+                           inspect, "Article evidence")
     for row, proof, state in scans:
         reviewed["articles_checked"] += 1
         if state=="unavailable_Deferred":
