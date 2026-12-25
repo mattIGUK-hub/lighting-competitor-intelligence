@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:50:07.650174+00:00",
+  "generated_at": "2026-12-25T21:41:20.420182+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
-    "checked": 18,
-    "unavailable": 9,
+    "checked": 15,
+    "unavailable": 12,
     "changed": 2,
     "new_baselines": 0
   },
@@ -31,30 +31,11 @@
         "Messaging",
         "Website"
       ],
-      "status": "ok",
+      "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
+      "detail": "The read operation timed out",
       "digest": "99b616dedaca1b190d6a0dccae1b05890e3c11db6a55751440a8999422a47af6",
-      "characters": 2492,
-      "block_hashes": [
-        "6b594ce75f6267e8",
-        "ee2af1d7864c9274",
-        "ab22815fef7d7498",
-        "4b8c61fd448962a6",
-        "c0f524f85293d8c6",
-        "1d446dbf2daa6a5d",
-        "ecd5cb2d68108b5c",
-        "5ce142bf49625574",
-        "9e6715adf307a7a8",
-        "8883d32916a0ac5b",
-        "8323f07eabe653fd",
-        "4b8e7b4650ede645",
-        "a99e6882eca96c58",
-        "5c5c2a3df51d9624",
-        "48db0ba01794b15e",
-        "09068ee382366045"
-      ],
-      "change_snippets": [],
       "last_changed_at": "2026-11-21T08:20:32.891528+00:00"
     },
     {
@@ -112,16 +93,11 @@
       "categories": [
         "Events"
       ],
-      "status": "ok",
+      "status": "error",
       "changed_in_latest_scan": false,
       "baseline": false,
+      "detail": "The read operation timed out",
       "digest": "2b9cb11dc9e8750c8f5e87a4342f3fe4734e11fa193f6c01614182fc08b34b70",
-      "characters": 2821,
-      "block_hashes": [
-        "48db0ba01794b15e",
-        "09068ee382366045"
-      ],
-      "change_snippets": [],
       "last_changed_at": "2026-11-30T08:57:52.458770+00:00"
     },
     {
@@ -159,18 +135,11 @@
       "categories": [
         "Content"
       ],
-      "status": "ok",
-      "changed_in_latest_scan": true,
+      "status": "error",
+      "changed_in_latest_scan": false,
       "baseline": false,
+      "detail": "The read operation timed out",
       "digest": "4447eedf20f1bf2aeb3aa729fb7809f736e66c2646a2ec28b4492000fd5ceae3",
-      "characters": 1824,
-      "block_hashes": [
-        "d7e764dab9b79ba2",
-        "c54e6209f986c9b7",
-        "48db0ba01794b15e",
-        "09068ee382366045"
-      ],
-      "change_snippets": [],
       "last_changed_at": "2026-12-25T14:49:59.716339+00:00"
     },
     {
@@ -223,9 +192,9 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "444292be7743dff6df0cd4dc7d57494f0bf7f057ce39bc73f1bc0584a2be6b82",
+      "digest": "0568bf56e6807d50be4977f0f21c311b6f17000cff2d738a3ae9e7aee57d3d9b",
       "characters": 2358,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +204,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-25T07:38:32.727977+00:00"
+      "last_changed_at": "2026-12-25T21:40:52.922194+00:00"
     },
     {
       "id": "source-12",
@@ -517,8 +486,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
-      "characters": 2307,
+      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
+      "characters": 2085,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +505,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-25T14:50:05.076514+00:00"
+      "last_changed_at": "2026-12-25T21:41:04.958987+00:00"
     },
     {
       "id": "source-23",

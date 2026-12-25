@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:48:30+00:00",
+  "generated_at": "2026-12-25T21:35:55+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -16,8 +16,8 @@
     },
     {
       "competitor": "Zumtobel",
-      "status": "ok",
-      "items_discovered": 10
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "XAL",
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 3
     },
     {
       "competitor": "Delta Light",
@@ -36,10 +36,10 @@
     }
   ],
   "counts": {
-    "found": 21,
+    "found": 10,
     "added": 0,
     "retained": 89,
-    "failures": 0
+    "failures": 1
   },
   "records": [
     {
