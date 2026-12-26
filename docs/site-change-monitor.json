@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:57:57.017176+00:00",
+  "generated_at": "2026-12-26T09:11:16.770381+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "cc80fb550b56bcf58db81e4f7119a64644677364515e8125e2e3a1c8910bbbf1",
+      "digest": "f2f80efd78ca4ae3d75023fecc443278bdb506c672f134e7647b323239e3b7ff",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T07:57:49.672341+00:00"
+      "last_changed_at": "2026-12-26T09:11:09.956325+00:00"
     },
     {
       "id": "source-10",
@@ -225,7 +225,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "49cb165738724a9a8c2ba8fcc156f70218445772850050ffc4cf35513fbc3695",
+      "digest": "602b7185acd84100e2045594754e01b611821286f426d5cb1b6d61082d1e4f24",
       "characters": 2358,
       "block_hashes": [
         "d852737eb2d33f4e",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T07:57:49.438909+00:00"
+      "last_changed_at": "2026-12-26T09:11:09.790161+00:00"
     },
     {
       "id": "source-12",

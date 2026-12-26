@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:54:43+00:00",
+  "generated_at": "2026-12-26T09:08:24+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
     {
       "competitor": "ERCO",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 0
     },
     {
       "competitor": "Fagerhult",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 3
     },
     {
       "competitor": "Zumtobel",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 10
     },
     {
       "competitor": "XAL",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 0
     },
     {
       "competitor": "TRILUX",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 3
     },
     {
       "competitor": "Delta Light",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "items_discovered": 4
     }
   ],
   "counts": {
-    "found": 0,
-    "added": 0,
+    "found": 20,
+    "added": 1,
     "retained": 89,
-    "failures": 6
+    "failures": 0
   },
   "records": [
     {
@@ -1257,6 +1257,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-11-21"
+    },
+    {
+      "id": "c9b7b185e228ed83",
+      "competitor": "Zumtobel",
+      "headline": "New LED Lighting for the Paul VI Audience Hall - vaticanstate.va",
+      "summary": "New LED Lighting for the Paul VI Audience Hall vaticanstate.va",
+      "published_at": "2026-10-08",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXZMOGxGM0ttSVR2R3ZBZ3FpMTVGLWxMSDNiX245Zms2anZBZjZOSnBQVGkwX1ZsUmlkckhVMWd2XzVSZ1Vtd29xR2FId2YzSHlaeDNRQjZiQ3VuN091QUhKeXFyNUc1SjhyR1VRVU01anJRV3hvYTQyUXFsZ2xtY2hOVkotNkQ3bVZXOS1aY1ZhMURhSXQyWDNLT0VyTG1wUTRMRWJSanNnNGtzNmNyWjc5aTROX2VuSDJYUkdMY3h5Zw?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Products",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2026-12-26"
     },
     {
       "id": "6b48b14c556608f6",
