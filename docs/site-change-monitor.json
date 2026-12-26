@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:00:26.517029+00:00",
+  "generated_at": "2026-12-26T11:32:07.361623+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
-    "checked": 17,
-    "unavailable": 10,
-    "changed": 1,
+    "checked": 18,
+    "unavailable": 9,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -112,11 +112,16 @@
       "categories": [
         "Events"
       ],
-      "status": "error",
+      "status": "ok",
       "changed_in_latest_scan": false,
       "baseline": false,
-      "detail": "The read operation timed out",
       "digest": "2b9cb11dc9e8750c8f5e87a4342f3fe4734e11fa193f6c01614182fc08b34b70",
+      "characters": 2821,
+      "block_hashes": [
+        "48db0ba01794b15e",
+        "09068ee382366045"
+      ],
+      "change_snippets": [],
       "last_changed_at": "2026-11-30T08:57:52.458770+00:00"
     },
     {
@@ -157,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "cc80fb550b56bcf58db81e4f7119a64644677364515e8125e2e3a1c8910bbbf1",
+      "digest": "4f36022a079457b498be4718eff1f8eafa78a8b58eb289758d9a33d9b4b0d348",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -166,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T10:00:25.426040+00:00"
+      "last_changed_at": "2026-12-26T11:31:58.805686+00:00"
     },
     {
       "id": "source-10",
@@ -510,10 +515,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
-      "characters": 2085,
+      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
+      "characters": 2307,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -531,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-25T21:41:04.958987+00:00"
+      "last_changed_at": "2026-12-26T11:32:05.948934+00:00"
     },
     {
       "id": "source-23",
