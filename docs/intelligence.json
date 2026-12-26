@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:46:43+00:00",
+  "generated_at": "2026-12-26T12:04:10+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
     {
       "competitor": "ERCO",
-      "status": "ok",
-      "items_discovered": 0
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "competitor": "Fagerhult",
@@ -39,7 +39,7 @@
     "found": 20,
     "added": 0,
     "retained": 90,
-    "failures": 0
+    "failures": 1
   },
   "records": [
     {
