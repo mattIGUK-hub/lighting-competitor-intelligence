@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:05:22.942203+00:00",
+  "generated_at": "2026-12-26T12:16:37.047125+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "3ef50520189704a1cabee949dd4e6aff2a240c7db886208492271b03401eeafb",
+      "digest": "611e751cd413cd80a29631216bef25c0d30d6ffc40e673ad8e3c5618e4314557",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T12:05:14.367869+00:00"
+      "last_changed_at": "2026-12-26T12:16:29.200922+00:00"
     },
     {
       "id": "source-10",
@@ -223,7 +223,7 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "602b7185acd84100e2045594754e01b611821286f426d5cb1b6d61082d1e4f24",
       "characters": 2358,
@@ -234,10 +234,7 @@
         "97856960509f6770",
         "1a346c3ea7139313"
       ],
-      "change_snippets": [
-        "By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy ,",
-        "Create your free account or sign in to continue your search"
-      ],
+      "change_snippets": [],
       "last_changed_at": "2026-12-26T12:05:14.381422+00:00"
     },
     {
@@ -518,10 +515,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
-      "characters": 2307,
+      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
+      "characters": 2085,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -539,7 +536,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T11:32:05.948934+00:00"
+      "last_changed_at": "2026-12-26T12:16:35.620401+00:00"
     },
     {
       "id": "source-23",
