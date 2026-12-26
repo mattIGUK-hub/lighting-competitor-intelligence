@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:32:07.361623+00:00",
+  "generated_at": "2026-12-26T11:48:14.223829+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "4f36022a079457b498be4718eff1f8eafa78a8b58eb289758d9a33d9b4b0d348",
+      "digest": "611e751cd413cd80a29631216bef25c0d30d6ffc40e673ad8e3c5618e4314557",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T11:31:58.805686+00:00"
+      "last_changed_at": "2026-12-26T11:48:06.174152+00:00"
     },
     {
       "id": "source-10",
@@ -223,19 +223,17 @@
         "Branding"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "602b7185acd84100e2045594754e01b611821286f426d5cb1b6d61082d1e4f24",
-      "characters": 2358,
+      "digest": "0704abb20b806dbd4ff9d0a140bee3da647f336fa16f17b97dec1f6355ac42fc",
+      "characters": 1848,
       "block_hashes": [
-        "d852737eb2d33f4e",
         "95275c458cbec058",
         "1472144643c1c68a",
-        "97856960509f6770",
-        "1a346c3ea7139313"
+        "97856960509f6770"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T09:11:09.790161+00:00"
+      "last_changed_at": "2026-12-26T11:48:06.274238+00:00"
     },
     {
       "id": "source-12",
@@ -515,7 +513,7 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
       "characters": 2307,
