@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:35:55+00:00",
+  "generated_at": "2026-12-26T07:54:43+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
     {
       "competitor": "ERCO",
-      "status": "ok",
-      "items_discovered": 0
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "competitor": "Fagerhult",
-      "status": "ok",
-      "items_discovered": 3
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "competitor": "Zumtobel",
       "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "competitor": "XAL",
-      "status": "ok",
-      "items_discovered": 0
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "competitor": "TRILUX",
-      "status": "ok",
-      "items_discovered": 3
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "competitor": "Delta Light",
-      "status": "ok",
-      "items_discovered": 4
+      "status": "error",
+      "detail": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
   "counts": {
-    "found": 10,
+    "found": 0,
     "added": 0,
     "retained": 89,
-    "failures": 1
+    "failures": 6
   },
   "records": [
     {
