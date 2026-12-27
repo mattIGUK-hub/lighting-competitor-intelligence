@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:36:37+00:00",
+  "generated_at": "2026-12-27T15:54:57+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,7 +12,7 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 4
     },
     {
       "competitor": "Zumtobel",
@@ -27,7 +27,7 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 3
+      "items_discovered": 2
     },
     {
       "competitor": "Delta Light",
