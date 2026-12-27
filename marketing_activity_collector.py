@@ -24,6 +24,7 @@ from uk_context import fetch_article_evidence, extract_blocks, uk_activity_evide
 from monitoring_dates import RETENTION_DAYS, retain_record
 from official_films import scan as scan_official_films
 from project_years import qualify_project
+from discovery571 import sample, recovery
 from content_coverage import extra_sources, sitemap_links, track_listing, connect_launches
 from asset_discovery import discover_assets, card_links
 from coverage_extensions import additional, names, press
@@ -611,19 +612,25 @@ def main():
     selected = []
     for brand in sorted(allowed_domains):
         brand_rows = [row for row in kept if row["brand"] == brand and row.get("source_type") != "trade_press"]
-        # Rotate the bounded sample so older discoveries are not starved.
-        # Empty timestamps (never checked) sort before previous checks.
-        brand_rows.sort(key=lambda row: (str(row.get("uk_context_checked_at") or ""),
-                        not bool(UK.search(row.get("title", "")))))
         primary = [r for r in brand_rows if r.get("discovery_kind") != "sitemap"]
         secondary = [r for r in brand_rows if r.get("discovery_kind") == "sitemap"]
-        selected.extend(primary[:18])
-        selected.extend(secondary[:6])
+        selected.extend(sample(primary, 18))
+        selected.extend(sample(secondary, 6))
+    revisit = recovery(kept)
+    retry_ids = {r["id"] for r in revisit}
+    selected = revisit + [r for r in selected if r["id"] not in retry_ids]
+    started_review = monotonic()
     reviewed = {"articles_checked": 0, "uk_context_found": 0,
                 "no_uk_context": 0, "articles_unavailable": 0}
     checked_at = datetime.now(timezone.utc).isoformat()
     def inspect(row):
-        proof, state = fetch_article_evidence(row, allowed_domains, checked_at, timeout=11)
+        retry = row["id"] in retry_ids
+        if retry and monotonic() - started_review > 110:
+            return row, None, "unavailable_Deferred"
+        proof, state = fetch_article_evidence(row, allowed_domains, checked_at, timeout=7 if retry else 11)
+        if retry and state != "unavailable_Deferred":
+            row["rechecked571"] = checked_at
+
         return row, proof, state
     scans = parallel_sites(selected, lambda r: r.get("source_url") or "",
                            inspect, "Article evidence")

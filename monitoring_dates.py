@@ -34,9 +34,10 @@ class PublicationMetadata(HTMLParser):
             self.jsonld = []
         if tag == "meta":
             key = (a.get("property") or a.get("name") or a.get("itemprop") or "").lower()
-            if key in {"article:published_time", "datepublished", "citation_publication_date", "dc.date.issued"}:
+            if key in {"article:published_time", "datepublished", "citation_publication_date", "dc.date.issued", "dcterms.issued", "og:published_time", "rnews:datepublished"}:
                 self.add(a.get("content"), "article_publication_meta")
-        if tag == "time" and (a.get("itemprop") or "").lower() == "datepublished":
+        if tag == "time" and ((a.get("itemprop") or "").lower() == "datepublished" or
+                              "dt-published" in (a.get("class") or "").split()):
             self.add(a.get("datetime"), "publication_time_element")
 
     def handle_data(self, value):
@@ -66,9 +67,19 @@ class PublicationMetadata(HTMLParser):
             if "mainEntity" in node:
                 self.read_graph(node["mainEntity"])
 
-def publication_metadata(page):
+def publication_metadata(page, trilux_blog=False):
     parser = PublicationMetadata()
     parser.feed(page)
+    # Only read a dateline directly beneath a TRILUX blog heading, never
+    # dates embedded in prose, project completion years or related links.
+    if trilux_blog:
+        heading = re.search(r"<h1\b[^>]*>.*?</h1>", page, re.I | re.S)
+        if heading:
+            intro = page[heading.end():heading.end()+1400]
+            match = re.match(r"(?:\s|<[^>]+>)*?(?:<h2\b[^>]*>[^<]{1,200}</h2>)?(?:\s|<[^>]+>)*(\d{2})\.(\d{2})\.(\d{4})\s*<", intro, re.I)
+            if match:
+                d,m,y = match.groups()
+                parser.add(f"{y}-{m}-{d}", "official_blog_dateline")
     distinct = {day for day, _ in parser.values}
     if len(distinct) == 1:
         return parser.values[0]

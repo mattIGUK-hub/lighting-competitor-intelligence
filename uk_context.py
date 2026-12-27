@@ -23,7 +23,7 @@ UK_PLACE = re.compile(
     r"Paddington|Canary Wharf|Battersea|Business Design Centre|"
     r"Manchester|Birmingham|Leeds|Liverpool|Sheffield|Bristol|"
     r"Newcastle(?: upon Tyne)?|Nottingham|Leicester|Coventry|"
-    r"Brighton|Oxford|Cambridge|Bath|York|"
+    r"Brighton|Oxford|Cambridge|Bath|York|Port Regis School|Colchester|Dorset|Shaftesbury|Cambridgeshire|Plymouth Life Centre|"
     r"Glasgow|Edinburgh|Cardiff|Belfast|"
     r"Surrey|Kent|Essex|Hampshire|Berkshire|Devon|Cornwall|"
     r"Hertfordshire|Buckinghamshire|Oxfordshire|Greater Manchester|"
@@ -211,6 +211,13 @@ def uk_activity_evidence(html, title, source_url, checked_at):
     return None
 
 
+def short_case(record):
+    path = urlsplit(record.get("source_url", "")).path.strip("/")
+    if record.get("source_type") != "official_website":
+        return False
+    return bool(re.fullmatch(
+        r"(?:case-studies|projects?)/(?!page$|archive$|all$|categories?$|tags?$|index(?:\.html)?$|feed$|[0-9]+$)[a-z0-9]+(?:-[a-z0-9]+)+", path, re.I))
+
 def fetch_article_evidence(record, domains, checked_at, timeout=12):
     """Restrict article reads to known, HTTPS, first-party brand domains."""
     source=record.get("source_url") or ""
@@ -223,7 +230,7 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
     path=urlsplit(source).path.strip("/")
     short_project = record.get("discovery_kind") == "project_portfolio" and re.fullmatch(
         r"(?:project|projects|case-studies)/[^/]+", path, re.I)
-    if len(path.split("/"))<3 and not short_project and not re.fullmatch(r"(?:news|latest-news|blog|insights|articles|stories)/[^/]+",path,re.I):
+    if len(path.split("/"))<3 and not short_project and not short_case(record) and not re.fullmatch(r"(?:news|latest-news|blog|insights|articles|stories)/[^/]+",path,re.I):
         return None, "listing_page"
     try:
         req=Request(source,headers={
@@ -251,7 +258,7 @@ def fetch_article_evidence(record, domains, checked_at, timeout=12):
                     target = urljoin(source,unescape(links[0])).split("#")[0]
                     if urlsplit(target).hostname == urlsplit(source).hostname:
                         record["launch_links"].append(target)
-        day, date_source = publication_metadata(page)
+        day, date_source = publication_metadata(page, trilux_blog=record.get("brand") == "TRILUX" and path.startswith("gb/blog/"))
         added = set()
         for d,m,y in re.findall(r"\bAdded:\s*(\d\d?)/(\d\d?)/(\d{4}|\d\d)\b", " ".join(blocks), re.I):
             try:
