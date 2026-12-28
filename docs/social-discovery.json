@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:38:14.267328+00:00",
+  "generated_at": "2026-12-28T17:54:36.524728+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -32,7 +32,8 @@
     "2026-12-24": 22,
     "2026-12-25": 22,
     "2026-12-26": 22,
-    "2026-12-27": 22
+    "2026-12-27": 22,
+    "2026-12-28": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -42,21 +43,21 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 18
+      "rejected_results": 17
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 13
     },
     {
       "brand": "Zumtobel",
@@ -69,7 +70,7 @@
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "rejected_results": 16
     },
     {
@@ -77,21 +78,21 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 13
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 10
+      "rejected_results": 15
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 11
+      "rejected_results": 14
     },
     {
       "brand": "Signify",
@@ -105,7 +106,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 8
+      "rejected_results": 9
     },
     {
       "brand": "Formation",

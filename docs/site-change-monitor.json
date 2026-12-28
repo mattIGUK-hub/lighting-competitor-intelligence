@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:17:28.139570+00:00",
+  "generated_at": "2026-12-28T17:54:36.448489+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 3,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "9e71e7f9351f3764752da44fc43f9a94e8fb94a831b48105dd02c3c09911ca06",
+      "digest": "f2f80efd78ca4ae3d75023fecc443278bdb506c672f134e7647b323239e3b7ff",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-27T17:17:19.750723+00:00"
+      "last_changed_at": "2026-12-28T17:54:27.582200+00:00"
     },
     {
       "id": "source-10",
@@ -225,17 +225,15 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "6d714f6aa4d5b6b4ef0b4e111a9f81e402c3c88c406db17592867b135f50177f",
-      "characters": 2358,
+      "digest": "7c3cd61dc349aa8f9d28067e9182f57c72c971368f80563ad040772079d2f22a",
+      "characters": 1887,
       "block_hashes": [
-        "d852737eb2d33f4e",
         "95275c458cbec058",
         "1472144643c1c68a",
-        "97856960509f6770",
-        "1a346c3ea7139313"
+        "97856960509f6770"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-27T17:17:19.709437+00:00"
+      "last_changed_at": "2026-12-28T17:54:27.532501+00:00"
     },
     {
       "id": "source-12",
@@ -515,10 +513,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
-      "characters": 2085,
+      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
+      "characters": 2307,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -536,7 +534,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-26T12:16:35.620401+00:00"
+      "last_changed_at": "2026-12-28T17:54:33.859537+00:00"
     },
     {
       "id": "source-23",
