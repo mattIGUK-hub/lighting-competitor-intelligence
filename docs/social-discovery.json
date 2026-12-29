@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T17:54:36.524728+00:00",
+  "generated_at": "2026-12-29T15:50:08.195464+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -33,7 +33,8 @@
     "2026-12-25": 22,
     "2026-12-26": 22,
     "2026-12-27": 22,
-    "2026-12-28": 22
+    "2026-12-28": 22,
+    "2026-12-29": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -43,7 +44,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 19
     },
     {
       "brand": "ERCO",
@@ -57,21 +58,21 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 14
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 12
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 17
     },
     {
       "brand": "TRILUX",
@@ -85,28 +86,28 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 12
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 11
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 17
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 9
+      "rejected_results": 7
     },
     {
       "brand": "Formation",

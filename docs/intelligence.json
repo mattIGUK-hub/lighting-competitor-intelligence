@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T17:52:37+00:00",
+  "generated_at": "2026-12-29T15:48:20+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -12,12 +12,12 @@
     {
       "competitor": "Fagerhult",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 6
     },
     {
       "competitor": "Zumtobel",
       "status": "ok",
-      "items_discovered": 9
+      "items_discovered": 8
     },
     {
       "competitor": "XAL",
@@ -32,16 +32,32 @@
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 3
     }
   ],
   "counts": {
     "found": 19,
-    "added": 0,
+    "added": 2,
     "retained": 90,
     "failures": 0
   },
   "records": [
+    {
+      "id": "b3de988dfff93113",
+      "competitor": "Fagerhult",
+      "headline": "General Purpose Lighting Equipment Market to Surpass US$ 95 Billion by 2032 | Cooper, Cree, Fagerhult, GE Lighting - openPR.com",
+      "summary": "General Purpose Lighting Equipment Market to Surpass US$ 95 Billion by 2032 | Cooper, Cree, Fagerhult, GE Lighting openPR.com",
+      "published_at": "2026-12-29",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTNZWFR2YVU4UmRta19hVGlmZFB0Tkx6R2lNSlh6MG1Hc1EteThFRWNpN1BhZUhwTG1iVl8ySFh4REl4MVFqNVlGYUZpSEZBVHI4SFp4dERfVHNZLWYyd01heTBSUFRQSDlYcC0xWGxyTVVacF9kdnlJSGNUMGphV3RfYkhuRVJTaXpmYzZQbGt6Qk0zT3NldEFR?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-29"
+    },
     {
       "id": "7ebf16ad606a9d0f",
       "competitor": "Zumtobel",
@@ -57,6 +73,22 @@
       "verification": "needs_review",
       "brand_match": false,
       "collected_at": "2026-12-23"
+    },
+    {
+      "id": "f7eca156966e4a2b",
+      "competitor": "Fagerhult",
+      "headline": "Fagerhult AB (LSE: 0RQH) Stock Price, News & Analysis - kalkine.ca",
+      "summary": "Fagerhult AB (LSE: 0RQH) Stock Price, News & Analysis kalkine.ca",
+      "published_at": "2026-12-23",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMSm1aVlRsUWVEcDBIVHpiTGxlYVRYSW1VXzZHVU9fbVNGMlZJdndCNDVZc1VYWFFqeWw5dXVnNEc3eldVSi1oZlQ1THY?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2026-12-29"
     },
     {
       "id": "0234db038ff008f0",
