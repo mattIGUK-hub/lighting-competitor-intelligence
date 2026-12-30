@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:50:08.112456+00:00",
+  "generated_at": "2026-12-30T15:15:32.063687+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 2,
+    "changed": 3,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "4f36022a079457b498be4718eff1f8eafa78a8b58eb289758d9a33d9b4b0d348",
+      "digest": "f2f80efd78ca4ae3d75023fecc443278bdb506c672f134e7647b323239e3b7ff",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-29T15:50:00.376055+00:00"
+      "last_changed_at": "2026-12-30T15:15:23.375248+00:00"
     },
     {
       "id": "source-10",
@@ -225,15 +225,20 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "20954d8eda8c99f8c0e9dff001ce0fa443679373828cd5b312e9eb8146a35871",
-      "characters": 1848,
+      "digest": "1a3de62b101d1d9b208968c54078adca657115c7543c2ca058c3cedd9b077518",
+      "characters": 2358,
       "block_hashes": [
+        "d852737eb2d33f4e",
         "95275c458cbec058",
         "1472144643c1c68a",
-        "97856960509f6770"
+        "97856960509f6770",
+        "1a346c3ea7139313"
       ],
-      "change_snippets": [],
-      "last_changed_at": "2026-12-29T15:50:00.344114+00:00"
+      "change_snippets": [
+        "By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy ,",
+        "Create your free account or sign in to continue your search"
+      ],
+      "last_changed_at": "2026-12-30T15:15:23.315051+00:00"
     },
     {
       "id": "source-12",
@@ -513,10 +518,10 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": false,
+      "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "aa0c2933adb4b5a5dc8c95f871db554ecdaabdbdd5b2fa8d02e93807baf12b8e",
-      "characters": 2307,
+      "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
+      "characters": 2085,
       "block_hashes": [
         "a1b4e5b8ad92392d",
         "6cf89a3b154527e0",
@@ -534,7 +539,7 @@
         "558585652e5ffc0a"
       ],
       "change_snippets": [],
-      "last_changed_at": "2026-12-28T17:54:33.859537+00:00"
+      "last_changed_at": "2026-12-30T15:15:29.558657+00:00"
     },
     {
       "id": "source-23",

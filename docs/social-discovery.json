@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:50:08.195464+00:00",
+  "generated_at": "2026-12-30T15:15:32.140025+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -34,7 +34,8 @@
     "2026-12-26": 22,
     "2026-12-27": 22,
     "2026-12-28": 22,
-    "2026-12-29": 22
+    "2026-12-29": 22,
+    "2026-12-30": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -44,49 +45,49 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 19
+      "rejected_results": 18
     },
     {
       "brand": "ERCO",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "Fagerhult",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 14
+      "rejected_results": 13
     },
     {
       "brand": "Zumtobel",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 14
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 13
+      "rejected_results": 12
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 11
     },
     {
       "brand": "Phos",
@@ -100,14 +101,14 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 16
     },
     {
       "brand": "Dextra",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 7
+      "rejected_results": 8
     },
     {
       "brand": "Formation",
