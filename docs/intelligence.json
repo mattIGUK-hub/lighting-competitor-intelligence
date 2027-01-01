@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:19:06+00:00",
+  "generated_at": "2027-01-01T15:50:51+00:00",
   "feed_type": "public_research_discovery",
   "note": "Automatically discovered public headlines. Every record requires source and claim verification.",
   "source_status": [
@@ -11,8 +11,8 @@
     },
     {
       "competitor": "Fagerhult",
-      "status": "error",
-      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items_discovered": 7
     },
     {
       "competitor": "Zumtobel",
@@ -27,21 +27,85 @@
     {
       "competitor": "TRILUX",
       "status": "ok",
-      "items_discovered": 2
+      "items_discovered": 1
     },
     {
       "competitor": "Delta Light",
       "status": "ok",
-      "items_discovered": 4
+      "items_discovered": 6
     }
   ],
   "counts": {
-    "found": 14,
-    "added": 0,
+    "found": 22,
+    "added": 5,
     "retained": 92,
-    "failures": 1
+    "failures": 0
   },
   "records": [
+    {
+      "id": "9757c7a286d1e620",
+      "competitor": "Zumtobel",
+      "headline": "Contemporary Amperex Technology Co., Limited (CTATF) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "summary": "Contemporary Amperex Technology Co., Limited (CTATF) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+      "published_at": "2027-01-01",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiSmhMSWdmdWc0WEdnLWlXNHpqWHIwaXBrcml1M2NqdFRXMjh0OWkwdGNGODZlYUVha2w4NUJnOGt6Y3hmLXJRR1otUG9xcVBKZHVvbHZlR3p0SnFuOGwwa19KYw?oc=5",
+      "source_name": "Google News RSS: Zumtobel",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2027-01-01"
+    },
+    {
+      "id": "afba1f1905d150dd",
+      "competitor": "Fagerhult",
+      "headline": "Filip Sauer - Chairman, Harvest Moon and Co-founder, Above - yespress.io",
+      "summary": "Filip Sauer - Chairman, Harvest Moon and Co-founder, Above yespress.io",
+      "published_at": "2026-12-31",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1wd2E1TWpNQzdUNTIyR28tT0lIT0Nobm5NODVPcENSNGYzUDgtS3lGUVhMTUhBSkFyYU5jQnBELURTSExfYmc?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2027-01-01"
+    },
+    {
+      "id": "84d4faa80c9c878d",
+      "competitor": "Delta Light",
+      "headline": "Lighting People: On the Move | December 2026 - Inside Lighting",
+      "summary": "Lighting People: On the Move | December 2026 Inside Lighting",
+      "published_at": "2026-12-31",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tZm9DV1RRbm51NmdzUklGTmJ1NnphM0ZFV01EZmI3b3dzZG95RGJJay1oQW5FS0lFa3ZCd1V6NW9QOWw1aHl5NGpjVjREOTlreTFUQzI1Z29rN09Odi12WG8wYnRWUUdxUFZaQ2w3eW1aQmxqS2t0ZQ?oc=5",
+      "source_name": "Google News RSS: Delta Light",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": false,
+      "collected_at": "2027-01-01"
+    },
+    {
+      "id": "a284fc8d500c62db",
+      "competitor": "Fagerhult",
+      "headline": "Fagerhult chairman buys shares for SEK342,000 - www.marketscreener.com",
+      "summary": "Fagerhult chairman buys shares for SEK342,000 www.marketscreener.com",
+      "published_at": "2026-12-30",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEVBUHAzS211SnVpM2hrNm9YTldIWGpsc0JCLXdNN2RaRi05dXJKc3oxdW0xM1VRVzVocWN2Z1ZHdFBRcDhpbFVLdDBVM2NNVU41ZE52b2t3dHVjRHFLdXA5ak1zRFdlX2dON3h4Q0dCeV83RTc5U1pKWFZkUUNVZjlMTUlqMlRFb2h6bVZOeWVVODFtTlRCNHd4T1oxODQ?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2027-01-01"
+    },
     {
       "id": "b3de988dfff93113",
       "competitor": "Fagerhult",
@@ -57,6 +121,22 @@
       "verification": "needs_review",
       "brand_match": true,
       "collected_at": "2026-12-29"
+    },
+    {
+      "id": "25f4a7bd43334bc0",
+      "competitor": "Fagerhult",
+      "headline": "Fagerhult Group AB (publ.) (OM:FAG) - Stock Analysis - Simply Wall St",
+      "summary": "Fagerhult Group AB (publ.) (OM:FAG) - Stock Analysis Simply Wall St",
+      "published_at": "2026-12-28",
+      "date_precision": "day",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOFA1Z0hjRXp1X3dDNG1Zb0diNEVUVFpsNnloRE9zRnBBOEFSSEpfYTNZTkRxTHlzTDVnT1VlNmtpMjFySDBIeHd5elV1ZWR6QjVHWHUxOHZrOERpalJMbkhsZ0N3bndPQWp0QkN1eVMxeDFhNWlSMVhiV2ctMGdQUzZOUWRlUl9mZFZtUw?oc=5",
+      "source_name": "Google News RSS: Fagerhult",
+      "category": "Other",
+      "geography": "Unconfirmed",
+      "origin": "automated_discovery",
+      "verification": "needs_review",
+      "brand_match": true,
+      "collected_at": "2027-01-01"
     },
     {
       "id": "7ebf16ad606a9d0f",

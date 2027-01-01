@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:20:57.299808+00:00",
+  "generated_at": "2027-01-01T15:52:28.298615+00:00",
   "status": "ok",
   "coverage": "partial_public_index_only",
   "search_attempts_by_day": {
@@ -36,7 +36,8 @@
     "2026-12-28": 22,
     "2026-12-29": 22,
     "2026-12-30": 22,
-    "2026-12-31": 22
+    "2026-12-31": 22,
+    "2027-01-01": 22
   },
   "daily_limit": 22,
   "monthly_limit": 1000,
@@ -46,7 +47,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 17
+      "rejected_results": 18
     },
     {
       "brand": "ERCO",
@@ -67,41 +68,41 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 12
     },
     {
       "brand": "XAL",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 16
+      "rejected_results": 18
     },
     {
       "brand": "TRILUX",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 12
+      "rejected_results": 11
     },
     {
       "brand": "Delta Light",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 12
     },
     {
       "brand": "Phos",
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 15
+      "rejected_results": 11
     },
     {
       "brand": "Signify",
       "status": "ok",
       "searches_attempted": 2,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "rejected_results": 16
     },
     {
@@ -109,7 +110,7 @@
       "status": "ok",
       "searches_attempted": 2,
       "new_candidates": 0,
-      "rejected_results": 10
+      "rejected_results": 8
     },
     {
       "brand": "Formation",
