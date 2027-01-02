@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:52:28.241815+00:00",
+  "generated_at": "2027-01-02T14:32:39.605085+00:00",
   "method": "Selected public server-HTML text only, checked daily; changes are unreviewed signals. Social networks excluded. Some sites block automated reading or rely on JavaScript.",
   "counts": {
     "checked": 18,
     "unavailable": 9,
-    "changed": 3,
+    "changed": 2,
     "new_baselines": 0
   },
   "sources": [
@@ -162,7 +162,7 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "deca4e7d14f986ddbb72a08f1fc839cd041ccf828b82fed1f27bc9b267658a66",
+      "digest": "f2f80efd78ca4ae3d75023fecc443278bdb506c672f134e7647b323239e3b7ff",
       "characters": 1824,
       "block_hashes": [
         "d7e764dab9b79ba2",
@@ -171,7 +171,7 @@
         "09068ee382366045"
       ],
       "change_snippets": [],
-      "last_changed_at": "2027-01-01T15:52:20.213427+00:00"
+      "last_changed_at": "2027-01-02T14:32:31.323421+00:00"
     },
     {
       "id": "source-10",
@@ -225,8 +225,8 @@
       "status": "ok",
       "changed_in_latest_scan": true,
       "baseline": false,
-      "digest": "4b34e89b7331cfadafebf3af4a048a3272dfbeb4a67235b7d437a2da406be085",
-      "characters": 2358,
+      "digest": "9e61138f51659afb4b74557bdf914cc3213c5915076f5ed87356b27ce81f91d0",
+      "characters": 2359,
       "block_hashes": [
         "d852737eb2d33f4e",
         "95275c458cbec058",
@@ -235,7 +235,7 @@
         "1a346c3ea7139313"
       ],
       "change_snippets": [],
-      "last_changed_at": "2027-01-01T15:52:20.299807+00:00"
+      "last_changed_at": "2027-01-02T14:32:31.411401+00:00"
     },
     {
       "id": "source-12",
@@ -515,7 +515,7 @@
         "Events"
       ],
       "status": "ok",
-      "changed_in_latest_scan": true,
+      "changed_in_latest_scan": false,
       "baseline": false,
       "digest": "89275bbb28988d39860f957cbced41592404360b822072c47fa21f24ec609074",
       "characters": 2085,
@@ -613,7 +613,7 @@
         "5294b614cd69a445",
         "e2accf77d8ddbda7",
         "1ea652b9af554cda",
-        "3d2a648fe049070b"
+        "ee83e99e0e4d32a6"
       ],
       "change_snippets": [],
       "last_changed_at": null
